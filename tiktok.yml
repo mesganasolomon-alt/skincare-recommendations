@@ -1,0 +1,73 @@
+# Gets new skincare TikToks twice a day and saves them in videos.json
+name: Update TikToks
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # once in the morning (US Eastern)
+    - cron: "17 23 * * *"   # once in the evening (US Eastern)
+  workflow_dispatch:         # adds a "Run workflow" button
+
+permissions:
+  contents: write            # lets this robot save videos.json
+
+concurrency: tiktok
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get videos from Apify
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          cat > /tmp/get.mjs <<'SCRIPT'
+          import fs from 'node:fs';
+
+          // CHANGE THESE: hashtags to follow. The robot uses one per run, in turn.
+          const TAGS = ['skincaretips', 'skincareroutine', 'dermatologist', 'skincare'];
+          const PER_RUN = 15;    // videos per run. 15 twice a day fits the free $5.
+          const KEEP = 60;       // videos to keep on the site
+
+          // Videos that mention these stay off the site.
+          const RISKY = /lemon|toothpaste|baking soda|mole remov|skin (whiten|bleach)|mercury|derma ?roll|micro ?needl|\btca\b|melanotan|nasal tan|hydrogen peroxide/i;
+          const SKIN = /skin|\bface\b|acne|spf|sunscreen|serum|moistur|cleans|toner|retin|derm|pore|exfol|niacinamide|hyaluronic/i;
+
+          const token = process.env.APIFY_TOKEN;
+          if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
+          const now = new Date(), run = Math.floor(now / 86400000) * 2 + (now.getUTCHours() >= 18 ? 1 : 0);
+          const tag = TAGS[run % TAGS.length];
+
+          // maxTotalChargeUsd stops one run from spending more than 7.5 cents.
+          const r = await fetch('https://api.apify.com/v2/acts/clockworks~tiktok-hashtag-scraper/run-sync-get-dataset-items?timeout=280&maxTotalChargeUsd=0.075', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
+            body: JSON.stringify({ hashtags: [tag], resultsPerPage: PER_RUN, shouldDownloadVideos: false, shouldDownloadCovers: false, shouldDownloadSubtitles: false, shouldDownloadSlideshowImages: false }),
+          });
+          if (!r.ok) throw new Error(`Apify said ${r.status}: ${(await r.text()).slice(0, 300)}`);
+          const got = await r.json();
+
+          const fresh = got
+            .filter(v => /^https:\/\/www\.tiktok\.com\/@[^/]+\/video\/\d+/.test(v.webVideoUrl || '') && !v.isAd)
+            .filter(v => SKIN.test(v.text || '') && !RISKY.test(v.text))
+            .map(v => ({ id: String(v.id), url: v.webVideoUrl, who: '@' + (v.authorMeta?.name || ''), text: String(v.text).slice(0, 600), plays: v.playCount || 0, likes: v.diggCount || 0, date: v.createTimeISO || '', tag }));
+
+          let old = [];
+          try { old = JSON.parse(fs.readFileSync('videos.json', 'utf8')).videos || []; } catch {}
+          const seen = new Set();
+          const videos = [...fresh, ...old].filter(v => !seen.has(v.id) && seen.add(v.id)).slice(0, KEEP);
+          console.log(`#${tag}: Apify sent ${got.length}, kept ${fresh.length}, site now has ${videos.length}.`);
+          if (!fresh.length) { console.log('Nothing new to save.'); process.exit(0); }
+          fs.writeFileSync('videos.json', JSON.stringify({ updated: new Date().toISOString(), videos }, null, 1) + '\n');
+          SCRIPT
+          node /tmp/get.mjs
+      - name: Save the new list
+        run: |
+          git config user.name "tiktok-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A videos.json 2>/dev/null || true
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update TikToks"
+          git pull --rebase
+          git push
