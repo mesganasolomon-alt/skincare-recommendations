@@ -1,12 +1,15 @@
 # Skincare recommendations
 
-A page with my morning and evening routine, products and tips.
+Korean skincare education centered on Black and brown skin. It teaches a simple routine, checks products for white cast and helps people find care.
 
 ## Files
 
 - `index.html` is the page.
 - `products.json` is the list of products and tips.
 - `videos.json` is the TikTok list. The robot makes it.
+- `ai.json` holds the web address of the AI helper.
+- `skin-ai-worker.js` is the code for the AI helper. It runs on Cloudflare.
+- `links.json` is the last link check. The link robot makes it.
 - `feed.html` is an optional spot for a widget.
 - `THEME.md` describes the colors and drawing style.
 
@@ -39,7 +42,7 @@ One item looks like this:
 }
 ```
 
-`kind` is `product`, `tip`, `page` (a TikTok page) or `review` (a checked video, made by the Claude page).
+`kind` is `product`, `tip`, `page` (a TikTok page), `miscu` (one of Miscu's picks, with a `cat` for its category), `miscunote` (Miscu's advice) or `review` (a checked video, made by the Claude page).
 `step` is `cleanser`, `toner`, `treatment`, `serum`, `moisturizer`, `sunscreen`, `eye` or `makeup`.
 `when` is `am`, `pm` or `both`.
 `concerns` can use `acne`, `dark`, `dry`, `oily`, `red`, `sensitive`, `lines`, `dull`, `pores`, `texture`, `eyes` and `sun`.
@@ -59,17 +62,63 @@ The matcher does not diagnose skin conditions.
 
 `.github/workflows/tiktok.yml` is a robot that runs twice a day.
 
-1. It asks Apify for new videos from one skincare hashtag.
+1. It asks Apify for new videos from Korean beauty, melanin-rich skin, doctor and skin concern hashtags. In the evening it also reads up to 10 comments on a sunscreen video and keeps the ones about white cast, without usernames.
 2. It removes ads, off-topic videos and risky home remedies.
 3. It saves the links and captions in `videos.json`.
 4. The page reads `videos.json` and shows the videos in TikTok's player.
 
 The Apify key lives in Settings, Secrets and variables, Actions, under the name `APIFY_TOKEN`. Never put the key in a file.
 
-To change hashtags, edit the `TAGS` line in `tiktok.yml`.
+To change hashtags, edit the `TAGS` lists in `tiktok.yml`.
 
 If you prefer a no-code widget, paste its embed code into `feed.html`.
+
+## The skin AI chat
+
+1. A visitor clicks "Ask AI about this" on a video.
+2. The page sends the caption and the question to the helper on Cloudflare.
+3. The helper asks an open AI model (Llama 3.3) and sends the answer back.
+
+The address of the helper is in `ai.json`. Only this site may use it. There is no key to hide.
 
 ## The video checker
 
 It runs on the Claude version of the page. Save a result there, then use "Copy for GitHub" to show it here.
+
+## The skin type quiz
+
+The quiz is modeled on the GoodRx skin type quiz by Sarah Gupta, MD, reviewed by Maria Robinson, MD, MBA. The wording and drawings here are original, and GoodRx did not make or approve this version. The quiz scores answers in the browser and keeps the result there. Care tips follow American Academy of Dermatology pages, which are linked on the result.
+
+## The white cast check
+
+- Everyone gets a label check. It looks for mineral filters, iron oxides and tone-up claims. It runs in the browser.
+- On the Claude page, Claude also searches for reviews from people with brown and deep skin. Save a result there, then use "Copy for GitHub" to show it here.
+- A product gets a warning when several people with brown or deep skin report an obvious cast. Fewer than 3 reviews always shows as unclear.
+
+## The comment sorter
+
+After the evening run, a Hugging Face model sorts new comments by topic: `Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7` (MIT license, works in Korean and English). It runs on GitHub for free. To change the topics, edit the `TOPICS` list in `tiktok.yml`. No training is needed.
+
+## The link checker
+
+`.github/workflows/links.yml` checks product links on the 3rd of each month. Open the run on the Actions tab to see the report. If an Amazon page is gone, the button on the site searches Amazon instead. It never changes `products.json`.
+
+## Sources
+
+Every source is listed on the site's Sources tab with what it was used for. When you add advice from a new source, add it to the `SRC` list in `index.html`.
+
+## Product photos
+
+Put photos in the `photos` folder. Use JPG, PNG or WebP. Name each file with at least two words from the product name, such as `round lab dokdo.jpg`. The site finds the match and shows it. Products without a photo keep their drawing.
+
+Use your own photos, or ones you have permission to use.
+
+The link robot also looks for free photos on Open Beauty Facts (CC BY-SA), then Wikimedia Commons, and saves them in `free-photos.json`. Your own photo always wins.
+
+Do not copy photos from Amazon. Its rules allow them only through its Associates tools.
+
+## Who to follow
+
+Edit the `WHO` list for creators and the `BR` list for brands in `index.html`. Circles show initials. If a creator gives you permission to use a photo, add it to the `photos` folder as `creator` plus their TikTok name, such as `creator drjennyliu.jpg`.
+
+To choose the TikTok for a product, add a `video` line with its full TikTok address to that product in `products.json`.

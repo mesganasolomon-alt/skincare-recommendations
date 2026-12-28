@@ -2,6 +2,10 @@
 
 Paste this file into a new AI chat before you ask for a change or a new graphic.
 
+## Purpose
+
+Teach Korean skincare, center Black and brown skin, and improve access to care. Say when a product may leave a white cast and how to make it work. Never promote skin lightening.
+
 ## Feel
 
 Soft, girly, clean and easy to scan. It should look like a pretty skincare infographic someone would save. Short text beside a drawing, never long paragraphs.

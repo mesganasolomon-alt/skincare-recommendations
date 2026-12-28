@@ -1,1 +1,701 @@
-[]
+[
+ {
+  "id": "m-01",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "",
+  "note": "Miscu's first tip: never use more than 5 or 6 products at a time, not counting cleanser.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-02",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Night routine",
+  "note": "Miscu's night order\n1. Cleanser\n2. Everyday toner\n3. Hyaluronic acid serum\n4. Night cream or one of the serums. On a retinol night, use only the niacinamide serum with it\n5. Eye cream\n6. Night moisturizer",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-03",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Cleansers",
+  "note": "Pick one, and change it with the season. In cold weather, choose a more moisturizing cleanser. If you sweat a lot, choose one that exfoliates. Leave it on for at least 1 minute before you rinse.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-04",
+  "kind": "miscu",
+  "name": "ROUND LAB 1025 Dokdo Cleanser",
+  "cat": "Cleansers",
+  "use": "Every day",
+  "note": "Good for moisture in the cold seasons.",
+  "url": "https://a.co/d/4KJ8pTf",
+  "step": "cleanser",
+  "when": "both",
+  "concerns": [
+   "dry"
+  ],
+  "video": "https://www.tiktok.com/@kristingl/video/7347755840528583978"
+ },
+ {
+  "id": "m-05",
+  "kind": "miscu",
+  "name": "CeraVe Renewing SA Cleanser",
+  "cat": "Cleansers",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B08CQ9T6KN",
+  "step": "cleanser",
+  "when": "both",
+  "concerns": [
+   "texture"
+  ]
+ },
+ {
+  "id": "m-06",
+  "kind": "miscu",
+  "name": "La Roche-Posay Toleriane Hydrating Gentle Face Cleanser",
+  "cat": "Cleansers",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B01N7T7JKJ",
+  "step": "cleanser",
+  "when": "both",
+  "concerns": [
+   "dry",
+   "sensitive"
+  ]
+ },
+ {
+  "id": "m-07",
+  "kind": "miscu",
+  "name": "celimax Noni Bubble Cleanser",
+  "cat": "Cleansers",
+  "use": "Every day",
+  "note": "Good for humid weather. It exfoliates strongly. If you have dry skin, don't double cleanse with this.",
+  "url": "https://a.co/d/9znRBZI",
+  "step": "cleanser",
+  "when": "both",
+  "concerns": [
+   "oily"
+  ]
+ },
+ {
+  "id": "m-08",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Toners",
+  "note": "Pick 2.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-09",
+  "kind": "miscu",
+  "name": "TIRTIR Milk Skin Rice Toner",
+  "cat": "Toners",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B0CG1H8YRS",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "dry"
+  ],
+  "video": "https://www.tiktok.com/@hannahchengbradshaw/video/7352799854621412615"
+ },
+ {
+  "id": "m-10",
+  "kind": "miscu",
+  "name": "Anua Heartleaf 77 Soothing Toner",
+  "cat": "Toners",
+  "use": "Every day",
+  "note": "Calming and hydrating.",
+  "url": "https://www.amazon.com/dp/B08CMS8P67",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "sensitive",
+   "red"
+  ],
+  "video": "https://www.tiktok.com/@kristingl/video/7308529758579461419"
+ },
+ {
+  "id": "m-11",
+  "kind": "miscu",
+  "name": "ISNTREE Hyaluronic Acid Toner",
+  "cat": "Toners",
+  "use": "Every day",
+  "note": "",
+  "url": "https://a.co/d/egW7cbH",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "dry"
+  ]
+ },
+ {
+  "id": "m-12",
+  "kind": "miscu",
+  "name": "EQQUALBERRY Swimming Pool Toner",
+  "cat": "Toners",
+  "use": "Every day",
+  "note": "A gentle exfoliating toner. Great if you struggle with texture, whiteheads or milia.",
+  "url": "https://a.co/d/fGHeQj5",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "texture",
+   "pores"
+  ],
+  "video": "https://www.tiktok.com/@seewyen/video/7366230706336320769"
+ },
+ {
+  "id": "m-13",
+  "kind": "miscu",
+  "name": "I'm From Mugwort Essence",
+  "cat": "Toners",
+  "use": "Every day",
+  "note": "",
+  "url": "https://a.co/d/i9d4qDn",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "sensitive",
+   "red"
+  ],
+  "video": "https://www.tiktok.com/@taylorspry2/video/7542974868724141367"
+ },
+ {
+  "id": "m-14",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Exfoliating toners",
+  "note": "For texture. Never use these on the same day as retinol.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-15",
+  "kind": "miscu",
+  "name": "Paula's Choice 2% BHA Liquid Exfoliant",
+  "cat": "Exfoliating toners",
+  "use": "2 to 3 times a week",
+  "note": "For blackheads and enlarged pores.",
+  "url": "https://www.amazon.com/dp/B07C5SS6YD",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "pores",
+   "texture"
+  ]
+ },
+ {
+  "id": "m-16",
+  "kind": "miscu",
+  "name": "Celimax Noni Moisture Balancing Toner",
+  "cat": "Exfoliating toners",
+  "use": "2 to 3 times a week",
+  "note": "Hydrating and exfoliating.",
+  "url": "https://www.amazon.com/dp/B0861XSGLF",
+  "step": "toner",
+  "when": "both",
+  "concerns": [
+   "dry",
+   "texture"
+  ]
+ },
+ {
+  "id": "m-17",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Vitamin C serums",
+  "note": "Only in the morning.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-18",
+  "kind": "miscu",
+  "name": "Dear, Klairs Freshly Juiced Vitamin Drop",
+  "cat": "Vitamin C serums",
+  "use": "Every morning",
+  "note": "5% vitamin C.",
+  "url": "https://www.amazon.com/dp/B010FOFSH0",
+  "step": "serum",
+  "when": "am",
+  "concerns": [
+   "dull",
+   "dark"
+  ]
+ },
+ {
+  "id": "m-19",
+  "kind": "miscu",
+  "name": "numbuzin No.5+ Vitamin Concentrated Serum",
+  "cat": "Vitamin C serums",
+  "use": "Every morning",
+  "note": "",
+  "url": "https://a.co/d/dZMAkD2",
+  "step": "serum",
+  "when": "am",
+  "concerns": [
+   "dull",
+   "dark"
+  ],
+  "video": "https://www.tiktok.com/@kristingl/video/7481348238298107179"
+ },
+ {
+  "id": "m-20",
+  "kind": "miscu",
+  "name": "EQQUALBERRY Vitamin Illuminating Serum",
+  "cat": "Vitamin C serums",
+  "use": "Every morning",
+  "note": "",
+  "url": "https://a.co/d/fjx3mpd",
+  "step": "serum",
+  "when": "am",
+  "concerns": [
+   "dull"
+  ],
+  "video": "https://www.tiktok.com/@nikimoraleso/video/7430503763334532357"
+ },
+ {
+  "id": "m-21",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Hyaluronic acid serums",
+  "note": "Put these on a damp face. It helps lock in the moisture.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-22",
+  "kind": "miscu",
+  "name": "Torriden DIVE-IN Low-Molecular Hyaluronic Acid Serum",
+  "cat": "Hyaluronic acid serums",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B07WZ2YTDP",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "dry"
+  ],
+  "video": "https://www.tiktok.com/@_itsjing/video/7444394644215024926"
+ },
+ {
+  "id": "m-23",
+  "kind": "miscu",
+  "name": "numbuzin No.6 Deep Sleep Mask Serum",
+  "cat": "Hyaluronic acid serums",
+  "use": "Every day, morning or night",
+  "note": "A heavier serum, best in the cold months. It's sold as a nighttime mask, but it really helped me in DC when it got cold and my skin was very dry.",
+  "url": "https://a.co/d/f8wkTRo",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "dry"
+  ]
+ },
+ {
+  "id": "m-24",
+  "kind": "miscu",
+  "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+  "cat": "Niacinamide serum",
+  "use": "Every other day or night",
+  "note": "Pair it with retinol at night.",
+  "url": "https://www.sephora.com/product/the-ordinary-deciem-niacinamide-10-zinc-1-P427417",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "oily",
+   "pores"
+  ]
+ },
+ {
+  "id": "m-25",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Serums as needed",
+  "note": "Serums work differently, so you don't need them all at once. Use 2 or 3 a day, or only when you need them, and rotate through the week.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-26",
+  "kind": "miscu",
+  "name": "AXIS-Y Dark Spot Correcting Glow Serum",
+  "cat": "Serums for dark spots",
+  "use": "Every other day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B08Z7CVLV8",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "dark"
+  ],
+  "video": "https://www.tiktok.com/@fatimasskin/video/7650571511207709966"
+ },
+ {
+  "id": "m-27",
+  "kind": "miscu",
+  "name": "numbuzin No.5 Goodbye Blemish Serum",
+  "cat": "Serums for dark spots",
+  "use": "Every other day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B09158RQ79",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "dark"
+  ]
+ },
+ {
+  "id": "m-28",
+  "kind": "miscu",
+  "name": "Good Molecules Discoloration Correcting Serum",
+  "cat": "Serums for dark spots",
+  "use": "Every other day",
+  "note": "",
+  "url": "https://www.goodmolecules.com/products/discoloration-correcting-serum?variant=40398185693284",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "dark"
+  ]
+ },
+ {
+  "id": "m-29",
+  "kind": "miscu",
+  "name": "numbuzin No.3 Skin Softening Serum",
+  "cat": "Serums for texture and breakouts",
+  "use": "Every other day",
+  "note": "For pores and textured skin.",
+  "url": "https://www.amazon.com/dp/B0915K6WD3",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "texture",
+   "pores"
+  ],
+  "video": "https://www.tiktok.com/@meikrr.ugc/video/7281219308125048082"
+ },
+ {
+  "id": "m-30",
+  "kind": "miscu",
+  "name": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+  "cat": "Serums for texture and breakouts",
+  "use": "Whenever needed",
+  "note": "So good for fighting persistent breakouts during humid weather.",
+  "url": "https://a.co/d/9IDL0C8",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "acne",
+   "red"
+  ]
+ },
+ {
+  "id": "m-31",
+  "kind": "miscu",
+  "name": "PURITO Centella Unscented Serum",
+  "cat": "Serum for redness",
+  "use": "Every other day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B0CST174J1",
+  "step": "serum",
+  "when": "both",
+  "concerns": [
+   "red",
+   "sensitive"
+  ]
+ },
+ {
+  "id": "m-32",
+  "kind": "miscu",
+  "name": "COSRX Snail Mucin 92 Repair Cream",
+  "cat": "Moisturizers",
+  "use": "Morning",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B01LEJ5MSK",
+  "step": "moisturizer",
+  "when": "am",
+  "concerns": [
+   "dry"
+  ],
+  "video": "https://www.tiktok.com/@kristingl/video/7348555496862895403"
+ },
+ {
+  "id": "m-33",
+  "kind": "miscu",
+  "name": "CeraVe Moisturizing Cream",
+  "cat": "Moisturizers",
+  "use": "Night, or lightly in the morning",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B00TTD9BRC",
+  "step": "moisturizer",
+  "when": "both",
+  "concerns": [
+   "dry"
+  ]
+ },
+ {
+  "id": "m-34",
+  "kind": "miscu",
+  "name": "AESTURA Atobarrier Cream",
+  "cat": "Moisturizers",
+  "use": "Morning or night",
+  "note": "The pricey option.",
+  "url": "https://a.co/d/3zNPJWi",
+  "step": "moisturizer",
+  "when": "both",
+  "concerns": [
+   "dry",
+   "sensitive"
+  ],
+  "video": "https://www.tiktok.com/@drmadalyn/video/7471439694707051822"
+ },
+ {
+  "id": "m-35",
+  "kind": "miscu",
+  "name": "Embryolisse Lait-Crème Concentré",
+  "cat": "Moisturizers",
+  "use": "With makeup",
+  "note": "",
+  "url": "https://a.co/d/aMTWg5X",
+  "step": "moisturizer",
+  "when": "am",
+  "concerns": [
+   "dry"
+  ]
+ },
+ {
+  "id": "m-36",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Sunscreens",
+  "note": "The most important step. Use one every day, and always SPF 30 or higher. These are my favorites because they don't leave a white cast!",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-37",
+  "kind": "miscu",
+  "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF50+",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://skin1004.com/products/hyalu-cica-water-fit-sun-serum-spf50-pa",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none",
+  "video": "https://www.tiktok.com/@chinaluu_/video/7462448255582932229"
+ },
+ {
+  "id": "m-38",
+  "kind": "miscu",
+  "name": "ROUND LAB Birch Juice Moisturizing Sunscreen SPF50+",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B09DGPRM22",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none",
+  "video": "https://www.tiktok.com/@jasminnlily_/video/7357311388496301344"
+ },
+ {
+  "id": "m-39",
+  "kind": "miscu",
+  "name": "Black Girl Sunscreen",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B0CV9R8DTK",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none",
+  "video": "https://www.tiktok.com/@celinakama/video/7182569359531871493"
+ },
+ {
+  "id": "m-40",
+  "kind": "miscu",
+  "name": "EltaMD UV Sheer Face Sunscreen SPF 50+",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B09XJHK59B",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none"
+ },
+ {
+  "id": "m-41",
+  "kind": "miscu",
+  "name": "ISNTREE Hyaluronic Acid Daily Sun Gel",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://a.co/d/c2o4Asa",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none"
+ },
+ {
+  "id": "m-42",
+  "kind": "miscu",
+  "name": "innisfree Daily UV Defense Sunscreen SPF 36",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://a.co/d/1dYpMQN",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none"
+ },
+ {
+  "id": "m-43",
+  "kind": "miscu",
+  "name": "Anua Heartleaf Silky Moisture Mild Sunscreen SPF 50+",
+  "cat": "Sunscreens",
+  "use": "Every day",
+  "note": "",
+  "url": "https://a.co/d/e4DyWhC",
+  "step": "sunscreen",
+  "when": "am",
+  "concerns": [
+   "sun"
+  ],
+  "said": "none"
+ },
+ {
+  "id": "m-44",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Eye creams",
+  "note": "Pick one. Best tip: keep it in the fridge so it's cold when you use it. You can also use your regular moisturizer, as long as you cover under your eyes every morning.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-45",
+  "kind": "miscu",
+  "name": "Good Molecules Yerba Mate Wake Up Eye Gel",
+  "cat": "Eye creams",
+  "use": "Every day, morning or night, when needed",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B091NJQ29P",
+  "step": "eye",
+  "when": "pm",
+  "concerns": [
+   "eyes"
+  ]
+ },
+ {
+  "id": "m-46",
+  "kind": "miscu",
+  "name": "The INKEY List Caffeine Eye Cream",
+  "cat": "Eye creams",
+  "use": "Every day or when needed",
+  "note": "",
+  "url": "https://www.amazon.com/dp/B07GLNN427",
+  "step": "eye",
+  "when": "pm",
+  "concerns": [
+   "eyes"
+  ]
+ },
+ {
+  "id": "m-47",
+  "kind": "miscu",
+  "name": "Topicals Faded Brightening & Clearing Serum",
+  "cat": "Creams for dark spots",
+  "use": "2 to 3 times a week",
+  "note": "For marks after breakouts. It smells horrible, but it works great.",
+  "url": "https://www.amazon.com/dp/B0BMZF7H3P",
+  "step": "treatment",
+  "when": "pm",
+  "concerns": [
+   "dark"
+  ],
+  "video": "https://www.tiktok.com/@seangarrette/video/7239511779942993195"
+ },
+ {
+  "id": "m-48",
+  "kind": "miscunote",
+  "name": "",
+  "cat": "Retinol",
+  "note": "Only at night. Start with once a week, then work up to 2 and then 3 times a week. Prescription tretinoin is stronger. Ask a doctor, or a licensed online clinic, if it is right for you.\n\nSafety note from this site: do not use retinol or tretinoin if you are pregnant or trying to be. They can irritate skin and make it burn faster in the sun, so wear sunscreen every day.",
+  "url": "",
+  "concerns": []
+ },
+ {
+  "id": "m-51",
+  "kind": "miscu",
+  "name": "Tretinoin from Nurx (prescription)",
+  "cat": "Retinol",
+  "use": "Night only, as your prescriber says",
+  "note": "An online clinic Miscu suggests if you can't get to a doctor's office. You still need a prescription, and a provider decides if it is safe for you. Do not use it if you are pregnant or trying to be.",
+  "url": "https://www.nurx.com/retinoid/tretinoin-anti-aging-cream-025-retin-a",
+  "step": "treatment",
+  "when": "pm",
+  "concerns": [
+   "lines",
+   "acne",
+   "texture"
+  ]
+ },
+ {
+  "id": "m-49",
+  "kind": "miscu",
+  "name": "RoC Retinol Correxion Deep Wrinkle Night Cream",
+  "cat": "Retinol",
+  "use": "Night only, 1 to 3 times a week",
+  "note": "Over the counter.",
+  "url": "https://www.amazon.com/dp/B00027DMI8",
+  "step": "treatment",
+  "when": "pm",
+  "concerns": [
+   "lines",
+   "texture"
+  ]
+ },
+ {
+  "id": "m-50",
+  "kind": "miscu",
+  "name": "RoC Retinol Correxion Deep Wrinkle Face Serum",
+  "cat": "Retinol",
+  "use": "Night only, 1 to 3 times a week",
+  "note": "Over the counter.",
+  "url": "https://www.amazon.com/dp/B00387F42G",
+  "step": "treatment",
+  "when": "pm",
+  "concerns": [
+   "lines",
+   "texture"
+  ]
+ }
+]

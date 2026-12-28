@@ -1,0 +1,138 @@
+# Checks every product link once a month and looks for free photos
+name: Check links and photos
+
+on:
+  schedule:
+    - cron: "43 14 3 * *"    # the 3rd of each month
+  workflow_dispatch:         # adds a "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency: save-to-repo
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check the links
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          cat > /tmp/links.mjs <<'SCRIPT'
+          import fs from 'node:fs';
+          const token = process.env.APIFY_TOKEN;
+          if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
+          const BATCH = 10;     // products per request
+
+          const products = JSON.parse(fs.readFileSync('products.json', 'utf8')).filter(p => p.id && p.url && !p.url.includes('/s?'));
+          const asinOf = u => (String(u).match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/) || [])[1] || '';
+          const isAmazon = u => /(^|\.)(amazon\.com|a\.co|amzn\.to)$/.test(new URL(u).hostname);
+          const agent = { 'user-agent': 'Mozilla/5.0 (link checker)' };
+
+          // Follow a short link such as a.co/d/abc to the real product number (ASIN).
+          async function findAsin(u) {
+            for (let i = 0; i < 5; i++) {
+              if (asinOf(u)) return asinOf(u);
+              const r = await fetch(u, { redirect: 'manual', headers: agent, signal: AbortSignal.timeout(20000) });
+              const to = r.headers.get('location');
+              if (!to) return '';
+              u = new URL(to, u).href;
+            }
+            return asinOf(u);
+          }
+
+          // Does the Amazon title look like our product? Counts shared words.
+          const words = t => new Set(String(t).toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'for', 'with', 'spf', 'serum', 'cream', 'toner', 'cleanser', 'sunscreen'].includes(w)));
+          const sameProduct = (a, b) => { const x = [...words(a)], y = words(b); return !x.length || x.filter(w => y.has(w)).length / x.length >= 0.4; };
+
+          const out = {}, jobs = [];
+          for (const p of products) {
+            out[p.id] = { state: 'unknown', name: p.name };
+            try {
+              if (isAmazon(p.url)) { const asin = await findAsin(p.url); if (asin) { out[p.id].asin = asin; jobs.push({ id: p.id, asin, name: p.name }); } }
+              else { const r = await fetch(p.url, { headers: agent, signal: AbortSignal.timeout(20000) }); out[p.id].state = r.ok ? 'ok' : r.status === 404 || r.status === 410 ? 'gone' : 'unknown'; }
+            } catch (e) { console.log(p.name, 'could not be opened:', e.message); }
+          }
+
+          for (let i = 0; i < jobs.length; i += BATCH) {
+            const set = jobs.slice(i, i + BATCH), max = (set.length * 0.005 + 0.01).toFixed(3);
+            try {
+              const r = await fetch(`https://api.apify.com/v2/acts/junglee~amazon-crawler/run-sync-get-dataset-items?timeout=280&maxTotalChargeUsd=${max}`, {
+                method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
+                body: JSON.stringify({ categoryOrProductUrls: set.map(j => ({ url: `https://www.amazon.com/dp/${j.asin}` })), maxItemsPerStartUrl: 1, countryCode: 'US' }),
+              });
+              if (!r.ok) throw new Error(`Apify said ${r.status}: ${(await r.text()).slice(0, 200)}`);
+              const rows = await r.json();
+              for (const j of set) {
+                const row = rows.find(x => x.asin === j.asin || x.originalAsin === j.asin) || rows.find(x => JSON.stringify([x.url, x.input, x.startUrl, x.loadedUrl]).includes(j.asin)), o = out[j.id];
+                if (!row) continue;
+                if (row.error || !row.title) { if (/not.?found|404|does.?not.?exist/i.test(JSON.stringify([row.error, row.errorDescription, row.message]))) o.state = 'gone'; continue; }
+                o.title = String(row.title).slice(0, 160);
+                o.state = !sameProduct(j.name, row.title) ? 'different' : row.inStock === false ? 'out' : row.inStock === true ? 'ok' : 'unknown';
+              }
+            } catch (e) { console.log('Batch skipped:', e.message); }
+          }
+
+          fs.writeFileSync('links.json', JSON.stringify({ checked: new Date().toISOString(), items: out }, null, 1) + '\n');
+          const say = { ok: 'Works', out: 'Out of stock', gone: 'Page is gone', different: 'May be a different product', unknown: 'Could not check' }, order = ['gone', 'different', 'out', 'unknown', 'ok'];
+          const rows = Object.values(out).sort((a, b) => order.indexOf(a.state) - order.indexOf(b.state));
+          const report = ['| Product | Result | Amazon title |', '|---|---|---|', ...rows.map(r => `| ${r.name} | ${say[r.state]} | ${(r.title || '').replace(/\|/g, '/')} |`)].join('\n');
+          console.log(rows.map(r => `${say[r.state]}: ${r.name}`).join('\n'));
+          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n');
+          SCRIPT
+          node /tmp/links.mjs
+      - name: Look for free product photos
+        continue-on-error: true
+        run: |
+          cat > /tmp/photos.mjs <<'SCRIPT'
+          import fs from 'node:fs';
+          // Open Beauty Facts shares product photos under CC BY-SA. A photo is used only when the brand and name match closely.
+          const products = JSON.parse(fs.readFileSync('products.json', 'utf8')).filter(p => p.id && p.name && ['miscu', 'product'].includes(p.kind) && !/prescription/i.test(p.name));
+          let old = {}; try { old = JSON.parse(fs.readFileSync('free-photos.json', 'utf8')).items || {}; } catch {}
+          const words = t => [...new Set(String(t).toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w.length > 1 && !['the', 'and', 'for', 'with', 'of', 'spf50', 'spf'].includes(w)))];
+          const items = {};
+          const agent = { headers: { 'user-agent': 'SkincareRecommendations/1.0 (github.com/mesganasolomon-alt/skincare-recommendations)' } };
+          const kinds = l => l.filter(k => /^(cleanser|toner|serum|cream|sunscreen|essence|gel|exfoliant|drop)$/.test(k)).sort().join();
+          // Second choice: Wikimedia Commons, where volunteers check that each photo is really free to use.
+          async function commons(p, mine) {
+            const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrnamespace: '6', gsrlimit: '10', gsrsearch: p.name.replace(/[^\p{L}\p{N}' ]+/gu, ' '), prop: 'imageinfo', iiprop: 'url|mime|extmetadata', iiurlwidth: '500' });
+            const r = await fetch('https://commons.wikimedia.org/w/api.php?' + q, { ...agent, signal: AbortSignal.timeout(30000) });
+            if (!r.ok) return null;
+            for (const f of Object.values((await r.json()).query?.pages || {})) {
+              const i = f.imageinfo?.[0], m = i?.extmetadata || {}, w = words(f.title), license = m.LicenseShortName?.value || '';
+              if (!i || !/^image\/(jpeg|png|webp)$/.test(i.mime) || !/^(CC0|CC BY|Public domain)/i.test(license) || /NC|ND/.test(license)) continue;
+              if (!w.includes(mine[0]) || kinds(mine) !== kinds(w) || mine.filter(x => w.includes(x)).length / mine.length < 0.7) continue;
+              const by = String(m.Artist?.value || '').replace(/<[^>]*>/g, '').trim().slice(0, 80);
+              return { name: p.name, src: i.thumburl || i.url, page: i.descriptionurl, title: f.title, by: (by ? by + ', ' : '') + 'Wikimedia Commons', license };
+            }
+            return null;
+          }
+          for (const p of products) {
+            if (old[p.id]?.name === p.name) { items[p.id] = old[p.id]; continue; }
+            const mine = words(p.name), q = new URLSearchParams({ search_terms: p.name.replace(/[^\p{L}\p{N}' ]+/gu, ' '), search_simple: '1', action: 'process', json: '1', page_size: '10', fields: 'code,product_name,brands,image_front_url' });
+            try {
+              const r = await fetch('https://world.openbeautyfacts.org/cgi/search.pl?' + q, { headers: { 'user-agent': 'SkincareRecommendations/1.0 (github.com/mesganasolomon-alt/skincare-recommendations)' }, signal: AbortSignal.timeout(30000) });
+              const list = r.ok ? (await r.json()).products || [] : [];
+              const best = list.filter(x => x.image_front_url && x.brands).map(x => { const w = words(x.brands + ' ' + x.product_name); return { x, type: kinds(mine) === kinds(w), brand: words(x.brands.split(',')[0]).every(b => mine.join('').includes(b)), s: mine.filter(m => w.includes(m)).length / mine.length }; }).filter(m => m.brand && m.type && m.s >= 0.7).sort((a, b) => b.s - a.s)[0];
+              if (best) items[p.id] = { name: p.name, src: best.x.image_front_url, page: 'https://world.openbeautyfacts.org/product/' + best.x.code, title: `${best.x.brands}: ${best.x.product_name}` };
+              else { const c = await commons(p, mine); if (c) items[p.id] = c; }
+              console.log(items[p.id] ? 'Found:   ' + p.name + '  =>  ' + items[p.id].title : 'No photo: ' + p.name);
+            } catch (e) { console.log('Skipped: ' + p.name + ' ' + e.message); }
+            await new Promise(d => setTimeout(d, Number(process.env.WAIT ?? 7000)));   // be polite: under 10 searches a minute
+          }
+          fs.writeFileSync('free-photos.json', JSON.stringify({ checked: new Date().toISOString(), items }, null, 1) + '\n');
+          SCRIPT
+          node /tmp/photos.mjs
+      - name: Save the result
+        run: |
+          git config user.name "link-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add links.json
+          [ -f free-photos.json ] && git add free-photos.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Check product links"
+          git pull --rebase
+          git push
