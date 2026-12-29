@@ -1,1023 +1,1175 @@
 [
- {
-  "id": "m-03",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Cleansers",
-  "note": "Pick one, then switch it up with the weather 🌦️\n❄️ Cold out? Go for a more moisturizing cleanser.\n🥵 Sweating a lot? Go for one that exfoliates.\n⏱️ Leave it on for at least 1 minute before you rinse. Let it do its job!",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-04",
-  "kind": "miscu",
-  "name": "ROUND LAB 1025 Dokdo Cleanser",
-  "cat": "Cleansers",
-  "use": "Every day",
-  "note": "My cold weather cleanser ❄️\nIt's so good for moisture when the air gets dry. If your face feels tight after washing in winter, start here.",
-  "url": "https://a.co/d/4KJ8pTf",
-  "step": "cleanser",
-  "when": "both",
-  "concerns": [
-   "dry"
-  ],
-  "video": "https://www.tiktok.com/@kristingl/video/7347755840528583978",
-  "about": "A gentle, low-pH foam cleanser with deep sea water, hyaluronic acid and ceramide. Made for daily use, even on sensitive skin.",
-  "how": "Lather a pea-sized amount with wet hands. Massage onto your face morning and night, then rinse with lukewarm water.",
-  "src": [
-   "Round Lab",
-   "https://roundlab.com/products/1025-dokdo-cleanser"
-  ]
- },
- {
-  "id": "m-05",
-  "kind": "miscu",
-  "name": "CeraVe Renewing SA Cleanser",
-  "cat": "Cleansers",
-  "use": "Every day",
-  "note": "For my bumpy skin girlies ✨\nIt has salicylic acid, which smooths rough texture while you wash, plus ceramides to help your skin barrier. If your skin feels dry after, use it less and swap in a gentler cleanser.",
-  "url": "https://www.amazon.com/dp/B08CQ9T6KN",
-  "step": "cleanser",
-  "when": "both",
-  "concerns": [
-   "texture"
-  ],
-  "about": "A foaming cleanser with salicylic acid that smooths rough skin. Ceramides, hyaluronic acid and niacinamide support your skin barrier. It works on face and body.",
-  "how": "Wet your skin with lukewarm water, massage in gentle circles, then rinse.",
-  "src": [
-   "CeraVe",
-   "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
-  ]
- },
- {
-  "id": "m-06",
-  "kind": "miscu",
-  "name": "La Roche-Posay Toleriane Hydrating Gentle Face Cleanser",
-  "cat": "Cleansers",
-  "use": "Every day",
-  "note": "The gentle one 🫶🏾\nIt cleans without that tight, squeaky feeling. Reach for it when your skin is dry, sensitive or just having a week.",
-  "url": "https://www.amazon.com/dp/B01N7T7JKJ",
-  "step": "cleanser",
-  "when": "both",
-  "concerns": [
-   "dry",
-   "sensitive"
-  ],
-  "about": "A daily face wash for normal to dry, sensitive skin. It has thermal spring water, niacinamide and ceramide.",
-  "how": "Use morning and evening. Massage onto a wet face in circles, rinse, then pat dry.",
-  "src": [
-   "La Roche-Posay",
-   "https://www.laroche-posay.us/our-products/face/face-wash/toleriane-hydrating-gentle-facial-cleanser-tolerianehydratinggentlefacialcleanser.html"
-  ]
- },
- {
-  "id": "m-07",
-  "kind": "miscu",
-  "name": "celimax The Real Noni Acne Bubble Cleanser",
-  "cat": "Cleansers",
-  "use": "Every day",
-  "note": "My humid weather and post workout cleanser 🥵🫧\nGreat for oily skin. It's a strong one though, and it can be very stripping.\n⚠️ Dry skin? Don't double cleanse with this.",
-  "url": "https://a.co/d/9znRBZI",
-  "step": "cleanser",
-  "when": "both",
-  "concerns": [
-   "oily"
-  ],
-  "about": "A bubble foam with noni extract and 0.5% salicylic acid. It clears oil and dead skin on acne-prone skin.",
-  "how": "Pump 1 to 2 times onto a wet face, massage gently, then rinse with lukewarm water. Skip it if your skin reacts to salicylic acid.",
-  "src": [
-   "celimax",
-   "https://celimax.com/products/celimax-the-real-noni-acne-bubble-cleanser-155ml"
-  ]
- },
- {
-  "id": "m-53",
-  "kind": "miscu",
-  "name": "beplain Mung Bean pH-Balanced Cleansing Foam",
-  "cat": "Cleansers",
-  "use": "Every day",
-  "note": "So moisturizing for a cleanser 🫛💚\nIt's a gentle foam with mung bean and green tea, and it won't leave your face feeling stripped. A sweet pick for sensitive skin.\n🥈 Real talk: I like it, but my ROUND LAB cleanser still wins.\n💄 Wearing makeup or heavy SPF? Take that off first, then use this.",
-  "url": "https://www.amazon.com/dp/B0DR8W36FL",
-  "step": "cleanser",
-  "when": "both",
-  "concerns": [
-   "dry",
-   "sensitive"
-  ],
-  "about": "A low-pH foam with mung bean and green tea powder, which gently buff your skin. Centella and ceramide help keep it calm.",
-  "how": "Sold as an everyday cleanser. The page I found lists no steps, so follow the tube.",
-  "src": [
-   "Olive Young",
-   "https://global.oliveyoung.com/product/detail?prdtNo=GA210001977"
-  ]
- },
- {
-  "id": "m-08",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Toners",
-  "note": "Pick 2 and you're set ✌🏾\nStart with one that calms or hydrates. Add the second if your skin wants more. You can use these every day.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-09",
-  "kind": "miscu",
-  "name": "TIRTIR Milk Skin Rice Toner",
-  "cat": "Toners",
-  "use": "Every day",
-  "note": "Milk for your face 🥛🍚\nRice bran, niacinamide and ceramides in one bottle. It's a hydrating one, so it's lovely if your skin runs dry. Pat it in with your hands and skip the cotton pad.",
-  "url": "https://www.amazon.com/dp/B0CG1H8YRS",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "dry"
-  ],
-  "video": "https://www.tiktok.com/@hannahchengbradshaw/video/7352799854621412615",
-  "about": "A milky hydrating toner with rice bran extract, 2% niacinamide, ceramide and panthenol.",
-  "how": "After cleansing, pat onto your face and neck with your palms or a cotton pad. Avoid your eyes. Use morning and night, then serum and moisturizer.",
-  "src": [
-   "TIRTIR",
-   "https://tirtir.global/products/milk-skin-toner"
-  ]
- },
- {
-  "id": "m-10",
-  "kind": "miscu",
-  "name": "Anua Heartleaf 77 Soothing Toner",
-  "cat": "Toners",
-  "use": "Every day",
-  "note": "The calm down toner 🌿\nIt soothes, hydrates and feels so refreshing. The pH is 5.5, which is close to your skin's own. Reach for it when your face is irritated or acting up.",
-  "url": "https://www.amazon.com/dp/B08CMS8P67",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "sensitive",
-   "red"
-  ],
-  "video": "https://www.tiktok.com/@kristingl/video/7308529758579461419",
-  "about": "A light, calming toner with 77% heartleaf and hyaluronic acid. Made to ease the look of redness.",
-  "how": "After cleansing, pat it on with your fingertips or a cotton pad. Use morning and night.",
-  "src": [
-   "Anua",
-   "https://anua.com/products/heartleaf-77-soothing-toner"
-  ]
- },
- {
-  "id": "m-11",
-  "kind": "miscu",
-  "name": "ISNTREE Hyaluronic Acid Toner",
-  "cat": "Toners",
-  "use": "Every day",
-  "note": "A big drink of water for your face 💧\nIt's all about hyaluronic acid, which pulls in moisture. Put your moisturizer on right after so it stays there.",
-  "url": "https://a.co/d/egW7cbH",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "dry"
-  ],
-  "about": "A watery toner with several types of hyaluronic acid. It adds moisture and does not feel sticky.",
-  "how": "Wipe over your face with a soaked cotton pad. For extra care, leave the soaked pads on dry spots for a while.",
-  "src": [
-   "YesStyle",
-   "https://www.yesstyle.com/en/isntree-hyaluronic-acid-toner-200ml/info.html/pid.1113252153"
-  ]
- },
- {
-  "id": "m-12",
-  "kind": "miscu",
-  "name": "EQQUALBERRY Swimming Pool Toner",
-  "cat": "Toners",
-  "use": "Every day",
-  "note": "Smooth skin, but make it gentle 🏊🏾‍♀️\nThis one lightly exfoliates. It's great if you struggle with texture, whiteheads or milia.\n🔎 Milia are tiny, hard white bumps. They look like whiteheads but they aren't pimples, so don't squeeze them!",
-  "url": "https://a.co/d/fGHeQj5",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "texture",
-   "pores"
-  ],
-  "video": "https://www.tiktok.com/@seewyen/video/7366230706336320769",
-  "about": "A daily toner that lifts dead skin with a gentle enzyme. It has 8 types of hyaluronic acid for moisture.",
-  "how": "Tap a coin-sized amount into clean skin. Add 1 or 2 more layers where you need extra care.",
-  "src": [
-   "EQQUALBERRY",
-   "https://eqqualberryglobal.com/products/swimming-pool-toner-300ml"
-  ]
- },
- {
-  "id": "m-13",
-  "kind": "miscu",
-  "name": "I'm From Mugwort Essence",
-  "cat": "Toners",
-  "use": "Every day",
-  "note": "For the days your skin is mad at you 😤🌿\nMugwort is a Korean skincare favorite for soothing. It's light, so press it in with your hands before your serum.",
-  "url": "https://a.co/d/i9d4qDn",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "sensitive",
-   "red"
-  ],
-  "video": "https://www.tiktok.com/@taylorspry2/video/7542974868724141367",
-  "about": "A watery essence made from one ingredient, Korean mugwort extract. Made for red, irritated and sensitive skin.",
-  "how": "After toner, pat it on. Start with your most sensitive areas. On dry days, leave soaked cotton pads on for 5 minutes.",
-  "src": [
-   "Wishtrend",
-   "https://wishtrend.com/collections/im-from/products/mugwort-essence"
-  ]
- },
- {
-  "id": "m-52",
-  "kind": "miscu",
-  "name": "MEDIHEAL Teatree Trouble Care Toner Pad",
-  "cat": "Toners",
-  "use": "Every day",
-  "note": "My dorm room hero 🏫💚\nSo good if you break out easily! If you live in a dorm with cloudy tap water, keep a jar on your desk. These really helped clear things up for me.\n🫧 Wash your face, then swipe one pad all over.\n😌 Got an angry spot? Leave a pad on it for about 10 minutes.\n⚠️ Tea tree can bother some skin, so test it on a small spot first.\n\n💧 Is cloudy water bad?\nMost of the time it's just tiny air bubbles, and those are harmless. Fill a clear glass and wait 1 to 2 minutes. If it clears from the bottom up, it's air. If it stays cloudy, looks yellow or brown, or leaves bits at the bottom, don't drink it and tell maintenance.",
-  "url": "https://www.amazon.com/dp/B0BHV8XGG5",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "acne",
-   "sensitive",
-   "red"
-  ],
-  "about": "Soaked toner pads with tea tree and lactobacillus. Made to calm sensitive, breakout-prone skin.",
-  "how": "Use morning or night after cleansing. Swipe across your face, or leave pads on for about 15 minutes, then pat in what is left.",
-  "src": [
-   "Kiokii",
-   "https://kiokii.com/en-us/products/teatree-trouble-pad"
-  ]
- },
- {
-  "id": "m-14",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Exfoliating toners",
-  "note": "These smooth out rough texture 🪄\nKeep it to 2 or 3 times a week. More is not better here!\n🚫 Never use one on the same day as retinol. Your skin will not thank you.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-15",
-  "kind": "miscu",
-  "name": "Paula's Choice 2% BHA Liquid Exfoliant",
-  "cat": "Exfoliating toners",
-  "use": "2 to 3 times a week",
-  "note": "Blackheads, meet your match 👊🏾\nIt's 2% salicylic acid, which gets into pores and clears out the gunk. It helps with enlarged pores too.\n📅 Only 2 to 3 times a week.",
-  "url": "https://www.amazon.com/dp/B07C5SS6YD",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "pores",
-   "texture"
-  ],
-  "about": "A leave-on liquid with 2% salicylic acid. It clears pores and smooths texture. Green tea helps soothe.",
-  "how": "Apply after cleansing and toning. Do not rinse. Start every other day, then go up to twice a day if your skin is fine with it. Finish with SPF 30 or higher in the day.",
-  "src": [
-   "Paula's Choice",
-   "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201-2010.html"
-  ]
- },
- {
-  "id": "m-16",
-  "kind": "miscu",
-  "name": "celimax The Real Noni Moisture Balancing Toner",
-  "cat": "Exfoliating toners",
-  "use": "2 to 3 times a week",
-  "note": "Hydrates and exfoliates at the same time 🤯\nA good pick if you want smoother skin but yours is on the dry side.\n📅 Stick to 2 to 3 times a week.",
-  "url": "https://www.amazon.com/dp/B0861XSGLF",
-  "step": "toner",
-  "when": "both",
-  "concerns": [
-   "dry",
-   "texture"
-  ],
-  "about": "A light toner with about 80% noni extract and amino acids. It adds moisture and gently smooths dull skin.",
-  "how": "After washing your face, pat it in with your palms or a cotton pad.",
-  "src": [
-   "Soko Glam",
-   "https://sokoglam.com/products/celimax-the-real-noni-moisture-balancing-toner"
-  ]
- },
- {
-  "id": "m-17",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Vitamin C serums",
-  "note": "Mornings only ☀️🍊\nVitamin C helps with dullness and dark spots, and it backs up your sunscreen. Pick one, then put your SPF on after. No skipping!",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-18",
-  "kind": "miscu",
-  "name": "Dear, Klairs Freshly Juiced Vitamin Drop",
-  "cat": "Vitamin C serums",
-  "use": "Every morning",
-  "note": "A great first vitamin C 🍋\nIt's 5%, so it's a gentler place to start if vitamin C has stung you before. A few drops is plenty.",
-  "url": "https://www.amazon.com/dp/B010FOFSH0",
-  "step": "serum",
-  "when": "am",
-  "concerns": [
-   "dull",
-   "dark"
-  ],
-  "about": "A light daily serum with 5% pure vitamin C, tested on sensitive skin. It helps with dullness and uneven tone.",
-  "how": "After toner, spread 3 to 4 drops over your face and pat in. Use sunscreen in the day.",
-  "src": [
-   "Skinrecipe",
-   "https://www.skinrecipe.eu/p/dear-klairs-freshly-juiced-vitamin-drop-35ml/"
-  ]
- },
- {
-  "id": "m-19",
-  "kind": "miscu",
-  "name": "numbuzin No.5+ Vitamin Concentrated Serum",
-  "cat": "Vitamin C serums",
-  "use": "Every morning",
-  "note": "The dark spot multitasker 🌟\nVitamin C, niacinamide, glutathione and tranexamic acid all in one. Reach for it when your skin looks dull and uneven.",
-  "url": "https://a.co/d/dZMAkD2",
-  "step": "serum",
-  "when": "am",
-  "concerns": [
-   "dull",
-   "dark"
-  ],
-  "video": "https://www.tiktok.com/@kristingl/video/7481348238298107179",
-  "about": "A dark spot serum with glutathione, vitamin C, 5% niacinamide and 4% tranexamic acid.",
-  "how": "Sold as a daily serum. Its brand page lists no steps, so follow the box.",
-  "src": [
-   "numbuzin",
-   "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum"
-  ]
- },
- {
-  "id": "m-20",
-  "kind": "miscu",
-  "name": "EQQUALBERRY Vitamin Illuminating Serum",
-  "cat": "Vitamin C serums",
-  "use": "Every morning",
-  "note": "Glow in a bottle ✨\nIt's made with acerola, a fruit full of vitamin C, plus niacinamide. Use it when your skin looks tired and you want some life back.",
-  "url": "https://a.co/d/fjx3mpd",
-  "step": "serum",
-  "when": "am",
-  "concerns": [
-   "dull"
-  ],
-  "video": "https://www.tiktok.com/@nikimoraleso/video/7430503763334532357",
-  "about": "A serum with 40% acerola, 4% niacinamide and 2% arbutin. Made for dark spots and uneven tone.",
-  "how": "After cleansing and toning, apply 1 to 2 drops and tap in. The brand says morning and night both work.",
-  "src": [
-   "EQQUALBERRY",
-   "https://eqqualberryglobal.com/products/vitamin-illuminating-serum"
-  ]
- },
- {
-  "id": "m-21",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Hyaluronic acid serums",
-  "note": "Damp face only! 💦\nPut it on right after you wash or tone, while your skin is still wet. Then add moisturizer to lock it all in.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-22",
-  "kind": "miscu",
-  "name": "Torriden DIVE-IN Low-Molecular Hyaluronic Acid Serum",
-  "cat": "Hyaluronic acid serums",
-  "use": "Every day",
-  "note": "Light, fragrance free and so easy to use 💧\nIt works for dry, dehydrated and even oily skin. An easy first hydrating serum.",
-  "url": "https://www.amazon.com/dp/B07WZ2YTDP",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "dry"
-  ],
-  "video": "https://www.tiktok.com/@_itsjing/video/7444394644215024926",
-  "about": "A light serum with 5 sizes of hyaluronic acid, plus panthenol and allantoin to soothe.",
-  "how": "Spread evenly over your face and pat in.",
-  "src": [
-   "Torriden",
-   "https://torriden.us/products/dive-in-serum"
-  ]
- },
- {
-  "id": "m-23",
-  "kind": "miscu",
-  "name": "numbuzin No.6 Deep Sleep Mask Serum",
-  "cat": "Hyaluronic acid serums",
-  "use": "Every day, morning or night",
-  "note": "This one saved me in DC 🥶\nIt's sold as a nighttime mask, but it really helped when it got super cold and my skin was so dry. It's heavier, so save it for the winter months. Morning or night both work.",
-  "url": "https://a.co/d/f8wkTRo",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "dry"
-  ],
-  "about": "An overnight serum with glacier water, hyaluronic acid and niacinamide. It does the job of a sheet mask while you sleep.",
-  "how": "Spread 2 to 3 pumps over your face before bed. Add a second layer for extra moisture.",
-  "src": [
-   "Masksheets",
-   "https://www.masksheets.com/products/no-6-deep-sleep-mask-serum"
-  ]
- },
- {
-  "id": "m-24",
-  "kind": "miscu",
-  "name": "The Ordinary Niacinamide 10% + Zinc 1%",
-  "cat": "Niacinamide serum",
-  "use": "Every other day or night",
-  "note": "Retinol's best friend 👯🏾‍♀️\nPair them at night. Niacinamide helps calm the dryness and irritation that retinol can bring. It also helps with oil and the look of pores.\n📅 Every other day or night is enough.",
-  "url": "https://www.sephora.com/product/the-ordinary-deciem-niacinamide-10-zinc-1-P427417",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "oily",
-   "pores"
-  ],
-  "about": "A water-based serum with 10% niacinamide and 1% zinc. Made for oil, uneven texture and the look of pores.",
-  "how": "Apply a few drops morning and evening, before heavier creams. Patch test first.",
-  "src": [
-   "The Ordinary",
-   "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"
-  ]
- },
- {
-  "id": "m-25",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Serums as needed",
-  "note": "You do not need every serum at once 😅\nThey all do different jobs. Use 2 or 3 a day at most, only when your skin needs them, and rotate through the week.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-26",
-  "kind": "miscu",
-  "name": "AXIS-Y Dark Spot Correcting Glow Serum",
-  "cat": "Serums for dark spots",
-  "use": "Every other day",
-  "note": "For those marks that won't leave 👋🏾\nIt has niacinamide to help even out your skin tone. Use it every other day and give it time. Dark spots fade slowly, so don't give up after a week!",
-  "url": "https://www.amazon.com/dp/B08Z7CVLV8",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "dark"
-  ],
-  "video": "https://www.tiktok.com/@fatimasskin/video/7650571511207709966",
-  "about": "A light serum with 5% niacinamide and rice bran for dark spots and uneven tone.",
-  "how": "Use morning and evening. Apply to dark spots or your whole face, then pat in.",
-  "src": [
-   "Product manual",
-   "https://manuals.plus/asin/B091238V7N"
-  ]
- },
- {
-  "id": "m-27",
-  "kind": "miscu",
-  "name": "numbuzin No.5 Goodbye Blemish Serum",
-  "cat": "Serums for dark spots",
-  "use": "Every other day",
-  "note": "Bye, blemish marks 👋🏾\nFor the spots a breakout leaves behind. Use it every other day and trade off with your other dark spot serum.",
-  "url": "https://www.amazon.com/dp/B09158RQ79",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "dark"
-  ],
-  "about": "A light gel serum with vitamin C, vitamin tree extract and niacinamide. Made for dark spots and marks.",
-  "how": "Sold for daily use. Its brand page lists no steps, so follow the box.",
-  "src": [
-   "numbuzin",
-   "https://us.numbuzin.com/products/no-5-goodbye-blemish-serum-1"
-  ]
- },
- {
-  "id": "m-28",
-  "kind": "miscu",
-  "name": "Good Molecules Discoloration Correcting Serum",
-  "cat": "Serums for dark spots",
-  "use": "Every other day",
-  "note": "The budget friendly one 💸\nIt has tranexamic acid and niacinamide, two ingredients that go after dark spots and uneven tone. Use it every other day.",
-  "url": "https://www.goodmolecules.com/products/discoloration-correcting-serum?variant=40398185693284",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "dark"
-  ],
-  "about": "A light serum with tranexamic acid and 4% niacinamide for dark spots, post-acne marks and sun spots.",
-  "how": "Shake it first. Apply a few drops morning and night, before oils and moisturizer. Avoid your eyes.",
-  "src": [
-   "Good Molecules",
-   "https://www.goodmolecules.com/s/good-molecules-blemish-scar-and-discoloration-duo"
-  ]
- },
- {
-  "id": "m-29",
-  "kind": "miscu",
-  "name": "numbuzin No.3 Skin Softening Serum",
-  "cat": "Serums for texture and breakouts",
-  "use": "Every other day",
-  "note": "For texture and pores 🧈\nIt's made with ferments, niacinamide and panthenol to soften rough skin. Use it every other day and let your skin get that buttery feel.",
-  "url": "https://www.amazon.com/dp/B0915K6WD3",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "texture",
-   "pores"
-  ],
-  "video": "https://www.tiktok.com/@meikrr.ugc/video/7281219308125048082",
-  "about": "A serum with ferments, niacinamide and panthenol for rough texture and the look of pores.",
-  "how": "Use morning and night on rough, bumpy skin. The brand pairs it with its No.3 toner.",
-  "src": [
-   "numbuzin",
-   "https://us.numbuzin.com/products/no-3-skin-softening-serum-1"
-  ]
- },
- {
-  "id": "m-30",
-  "kind": "miscu",
-  "name": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum",
-  "cat": "Serums for texture and breakouts",
-  "use": "Whenever needed",
-  "note": "So good for breakouts that won't quit 🥹\nThis is my humid weather hero. Azelaic acid helps with pimples, redness and the marks they leave. Use it whenever your skin needs it.",
-  "url": "https://a.co/d/9IDL0C8",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "acne",
-   "red"
-  ],
-  "about": "A light serum with 10% azelaic acid, hyaluronic acid and cica. Made for redness and breakout-prone skin.",
-  "how": "Apply between toner and moisturizer. Start with 1 to 2 drops, 1 to 2 times a week, then build up slowly. It can tingle. Use SPF 30 or higher in the day.",
-  "src": [
-   "Anua",
-   "https://anua.com/products/azelaic-acid-10-hyaluron-redness-soothing-serum"
-  ]
- },
- {
-  "id": "m-31",
-  "kind": "miscu",
-  "name": "PURITO Wonder Releaf Centella Serum Unscented",
-  "cat": "Serum for redness",
-  "use": "Every other day",
-  "note": "Cica to the rescue 🌱\nCentella, also called cica, is known for calming skin. This one is unscented, which is great if fragrance bothers you. Use it every other day when your skin looks red or feels hot.",
-  "url": "https://www.amazon.com/dp/B0CST174J1",
-  "step": "serum",
-  "when": "both",
-  "concerns": [
-   "red",
-   "sensitive"
-  ],
-  "about": "An unscented calming serum with centella, niacinamide and panthenol.",
-  "how": "After cleanser and toner, spread 2 to 3 pumps over your face and neck, then pat in.",
-  "src": [
-   "PURITO",
-   "https://purito.com/product/wonder-releaf-centella-serum-unscented/"
-  ]
- },
- {
-  "id": "m-32",
-  "kind": "miscu",
-  "name": "COSRX Advanced Snail 92 All in One Cream",
-  "cat": "Moisturizers",
-  "use": "Morning",
-  "note": "Yes, it's snail 🐌\nTrust me on this one! It's a gel cream with 92% snail mucin. Use it in the morning. It's light enough to sit under sunscreen.",
-  "url": "https://www.amazon.com/dp/B01LEJ5MSK",
-  "step": "moisturizer",
-  "when": "am",
-  "concerns": [
-   "dry"
-  ],
-  "video": "https://www.tiktok.com/@kristingl/video/7348555496862895403",
-  "about": "A gel cream with 92% snail mucin and hyaluronic acid. It adds moisture and feels light.",
-  "how": "After cleansing and toning, spread it on and tap in. Keep it away from your eyes and mouth.",
-  "src": [
-   "Ulta",
-   "https://www.ulta.com/p/advanced-snail-92-all-in-one-cream-pimprod2038492?sku=2610464"
-  ]
- },
- {
-  "id": "m-33",
-  "kind": "miscu",
-  "name": "CeraVe Moisturizing Cream",
-  "cat": "Moisturizers",
-  "use": "Night, or lightly in the morning",
-  "note": "The night time blanket 🛌🏾\nThick, simple and full of ceramides. Go in at night. In the morning, use a light layer so your sunscreen sits nicely on top.",
-  "url": "https://www.amazon.com/dp/B00TTD9BRC",
-  "step": "moisturizer",
-  "when": "both",
-  "concerns": [
-   "dry"
-  ],
-  "about": "A rich, non-greasy cream with 3 ceramides and hyaluronic acid. It helps lock moisture in on face and body.",
-  "how": "Apply as often as you need, day or night.",
-  "src": [
-   "CeraVe",
-   "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream"
-  ]
- },
- {
-  "id": "m-34",
-  "kind": "miscu",
-  "name": "AESTURA Atobarrier 365 Cream",
-  "cat": "Moisturizers",
-  "use": "Morning or night",
-  "note": "The pricey option 💅🏾\nIt's made to help a dry, stressed skin barrier. Morning or night both work. If your skin is happy with a cheaper cream, keep your coins!",
-  "url": "https://a.co/d/3zNPJWi",
-  "step": "moisturizer",
-  "when": "both",
-  "concerns": [
-   "dry",
-   "sensitive"
-  ],
-  "video": "https://www.tiktok.com/@drmadalyn/video/7471439694707051822",
-  "about": "A rich cream with ceramide capsules, fatty acids and cholesterol. Made for dry skin and a weak skin barrier.",
-  "how": "Apply to clean skin morning and night. The capsules melt as you smooth and press them in.",
-  "src": [
-   "Sephora",
-   "https://www.sephora.com/ca/en/product/atobarrier365-cream-with-ceramides-niacinamide-for-skin-moisture-barrier-repair-P515494?skuId=3041779"
-  ]
- },
- {
-  "id": "m-35",
-  "kind": "miscu",
-  "name": "Embryolisse Lait-Crème Concentré",
-  "cat": "Moisturizers",
-  "use": "With makeup",
-  "note": "My makeup prep cream 💄\nUse it before makeup for a smooth, soft base. Give it a few minutes to sink in, then do your sunscreen and your makeup.",
-  "url": "https://a.co/d/aMTWg5X",
-  "step": "moisturizer",
-  "when": "am",
-  "concerns": [
-   "dry"
-  ],
-  "about": "A French cream with shea butter, beeswax, aloe and soy proteins. It works as a moisturizer, makeup primer or mask.",
-  "how": "Massage into clean, dry skin morning or night and let it sink in.",
-  "src": [
-   "Adore Beauty",
-   "https://www.adorebeauty.com.au/p/embryolisse/embryolisse-lait-creme-concentrate-moisturiser.html"
-  ]
- },
- {
-  "id": "m-36",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Sunscreens",
-  "note": "THE MOST IMPORTANT STEP ‼️\nWear it every single day, SPF 30 or higher. Cloudy days count too.\n👏🏾 These are my favorites because they don't leave a white cast!",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-37",
-  "kind": "miscu",
-  "name": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "Feels like a serum, works like a sunscreen 💧☀️\nIt's light and watery, with centella to calm your skin. Great if thick sunscreens make you want to skip SPF.",
-  "url": "https://www.amazon.com/dp/B0HTFRVNC1",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "said": "none",
-  "video": "https://www.tiktok.com/@chinaluu_/video/7462448255582932229",
-  "about": "A light, watery sunscreen with hyaluronic acid and centella.",
-  "how": "Make it your last skincare step, at least 15 minutes before sun. Cover your face and neck. Reapply at least every 2 hours.",
-  "src": [
-   "SKIN1004 on Amazon",
-   "https://us.amazon.com/SKIN1004-Hyalu-Cica-Water-Fit-Serum-Sunscreen/dp/B0FXH5LHN8"
-  ]
- },
- {
-  "id": "m-38",
-  "kind": "miscu",
-  "name": "ROUND LAB Birch Juice Moisturizing Sun Serum SPF50+",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "For my dry skin people 🌳\nBirch juice makes this a moisturizing one. It's nice on days when your skin needs sun protection and a little extra hydration.",
-  "url": "https://www.amazon.com/s?k=ROUND+LAB+Birch+Juice+Moisturizing+Sun+Serum",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "about": "A hydrating SPF 50 sunscreen with a light serum feel, made with birch juice.",
-  "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours. Pick a water-resistant sunscreen to swim or sweat.",
-  "src": [
-   "Round Lab",
-   "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50"
-  ]
- },
- {
-  "id": "m-54",
-  "kind": "miscu",
-  "name": "ROUND LAB Birch Juice Moisturizing UV LOCK SPF 45",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "My East Coast winter sunscreen 🥶☀️\nIt's very moisturizing, so it's perfect when the cold and the heater are drying you out. It goes on like a lotion and it's fragrance free.\n❄️ Yes, you still need SPF in the winter!\n🛍️ This link is a 2-pack. One for home, one for your bag.",
-  "url": "https://www.amazon.com/dp/B0FQ531HJL",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun",
-   "dry"
-  ],
-  "about": "A hydrating sunscreen that feels like a lotion, made with birch juice. Good for dry and sensitive skin.",
-  "how": "Apply plenty 15 minutes before sun, as your last skincare step. Reapply every 2 to 3 hours, more if you swim or sweat.",
-  "src": [
-   "Round Lab",
-   "https://roundlab.com/products/birch-moisturizing-uv-sunscreen?amp=&variant=43645688021206"
-  ]
- },
- {
-  "id": "m-39",
-  "kind": "miscu",
-  "name": "Black Girl Sunscreen",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "Made for us 🤎\nIt's SPF 30 with avocado and jojoba oil, and it was made with melanin-rich skin in mind. It's moisturizing, so try it on your body too.",
-  "url": "https://www.amazon.com/dp/B0CV9R8DTK",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "said": "none",
-  "video": "https://www.tiktok.com/@celinakama/video/7182569359531871493",
-  "about": "A moisturizing SPF 30 made for melanin-rich skin, with avocado, jojoba, cacao, carrot and sunflower.",
-  "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours, after 80 minutes of swimming or sweating, and after you towel off.",
-  "src": [
-   "Black Girl Sunscreen",
-   "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/"
-  ]
- },
- {
-  "id": "m-40",
-  "kind": "miscu",
-  "name": "EltaMD UV Sheer Broad-Spectrum SPF 50+",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "A zinc sunscreen for melanin-rich skin? Yes 🙌🏾\nZinc oxide is the kind that often leaves a cast, so this one is a find. You can use it on your face and body.",
-  "url": "https://www.amazon.com/dp/B09XJHK59B",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "said": "none",
-  "about": "A sheer face and body sunscreen with 15% zinc oxide, plus vitamin C and hyaluronic acid. Water resistant for 80 minutes.",
-  "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours, after 80 minutes of swimming or sweating, and after you towel off.",
-  "src": [
-   "EltaMD",
-   "https://eltamd.com/products/eltamd-uv-sheer-broad-spectrum-spf-50"
-  ]
- },
- {
-  "id": "m-41",
-  "kind": "miscu",
-  "name": "ISNTREE Hyaluronic Acid Watery Sun Gel SPF50+",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "Light like a gel 🫧\nHyaluronic acid makes it a hydrating one. Pick this if you hate that greasy sunscreen feeling.",
-  "url": "https://www.amazon.com/s?k=ISNTREE+Hyaluronic+Acid+Watery+Sun+Gel",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "about": "A water-based sun gel with 8 types of hyaluronic acid and a fresh finish.",
-  "how": "Make it your last skincare step. Apply and pat until it sinks in. The brand says it does not sell this one in the U.S., because of sunscreen rules.",
-  "src": [
-   "ISNTREE",
-   "https://isntree-global.com/products/isntree-hyaluronic-acid-watery-sun-gel-50ml"
-  ]
- },
- {
-  "id": "m-42",
-  "kind": "miscu",
-  "name": "innisfree Daily UV Defense Sunscreen SPF 36",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "An easy everyday SPF 🍃\nIt's SPF 36, so it's over my 30 rule. Keep it by your toothbrush so you never forget it.",
-  "url": "https://a.co/d/1dYpMQN",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "said": "none",
-  "about": "A light daily sunscreen with green tea, cica and sunflower seed oil. It leaves a dewy glow.",
-  "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours. Use a water-resistant one to swim or sweat.",
-  "src": [
-   "Cult Beauty",
-   "https://cultbeauty.co.uk/p/innisfree-daily-uv-defense-sunscreen-50ml/15227999"
-  ]
- },
- {
-  "id": "m-43",
-  "kind": "miscu",
-  "name": "Anua Heartleaf Silky Moisture Mild Sunscreen SPF 50+",
-  "cat": "Sunscreens",
-  "use": "Every day",
-  "note": "Soft, silky and calm 🌿\nIt has heartleaf, just like the Anua toner on my list. It's a nice match if your skin gets irritated easily.",
-  "url": "https://a.co/d/e4DyWhC",
-  "step": "sunscreen",
-  "when": "am",
-  "concerns": [
-   "sun"
-  ],
-  "said": "none",
-  "about": "A silky sunscreen with heartleaf and panthenol to soothe your skin.",
-  "how": "Make it your last skincare step, 30 minutes before sun. Reapply every 2 hours.",
-  "src": [
-   "Beauty Bay",
-   "https://videos.beautybay.com/p/anua/heartleaf-silky-moisture-suncream"
-  ]
- },
- {
-  "id": "m-44",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Eye creams",
-  "note": "Best tip ever: put it in the fridge 🧊\nThen it's cold when you use it, and it feels amazing on tired eyes. Pick one to use every day.\n💡 No eye cream? Your regular moisturizer works too. Just cover under your eyes every morning.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-45",
-  "kind": "miscu",
-  "name": "Good Molecules Yerba Mate Wake Up Eye Gel",
-  "cat": "Eye creams",
-  "use": "Every day, morning or night, when needed",
-  "note": "Coffee for your eyes 🧉👀\nIt has yerba mate, caffeine and peptides, which help puffy eyes look less puffy. It's a light gel, so it sits well under makeup.",
-  "url": "https://www.amazon.com/dp/B091NJQ29P",
-  "step": "eye",
-  "when": "pm",
-  "concerns": [
-   "eyes"
-  ],
-  "about": "A light eye gel with yerba mate, caffeine, a peptide and 3 types of hyaluronic acid. Made for puffy, tired eyes.",
-  "how": "It layers under makeup. Its brand page lists no steps, so follow the box.",
-  "src": [
-   "Good Molecules",
-   "https://www.goodmolecules.com/s/good-molecules-yerba-mate-wake-up-eye-gel-15ml-2-pack"
-  ]
- },
- {
-  "id": "m-46",
-  "kind": "miscu",
-  "name": "The INKEY List Caffeine Eye Cream",
-  "cat": "Eye creams",
-  "use": "Every day or when needed",
-  "note": "For the \"I stayed up too late\" mornings 😴\nCaffeine helps with puffiness. Use a tiny bit, tap it on gently and use it whenever you need it.",
-  "url": "https://www.amazon.com/dp/B07GLNN427",
-  "step": "eye",
-  "when": "pm",
-  "concerns": [
-   "eyes"
-  ],
-  "about": "A light eye cream with caffeine for puffiness and dark circles.",
-  "how": "Morning and night, pat a pea-sized amount around both eyes with your ring finger. The brand puts it on before moisturizer and likes it cold from the fridge.",
-  "src": [
-   "The INKEY List",
-   "https://www.theinkeylist.com/products/caffeine-eye-cream"
-  ]
- },
- {
-  "id": "m-47",
-  "kind": "miscu",
-  "name": "Topicals Faded Brightening & Clearing Serum",
-  "cat": "Creams for dark spots",
-  "use": "2 to 3 times a week",
-  "note": "Warning: it smells horrible 🤢 but it works GREAT 🤩\nIt has kojic acid and niacinamide to help fade marks and dark spots after breakouts. Hold your nose and trust the process.\n📅 Only 2 to 3 times a week.",
-  "url": "https://www.amazon.com/dp/B0BMZF7H3P",
-  "step": "treatment",
-  "when": "pm",
-  "concerns": [
-   "dark"
-  ],
-  "video": "https://www.tiktok.com/@seangarrette/video/7239511779942993195",
-  "about": "A dark spot serum with niacinamide, kojic acid, tranexamic acid and azelaic acid.",
-  "how": "Smooth a pea-sized amount over clean, dry skin once or twice a day. Use SPF every morning. Patch test first, and do not layer it with acids or retinoids.",
-  "src": [
-   "Topicals",
-   "https://mytopicals.com/products/faded-brightening-clearing-serum"
-  ]
- },
- {
-  "id": "m-48",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Retinol",
-  "note": "Go slow, bestie 🐢✨\n🌙 Nights only! Sun can break retinol down, and retinol makes your skin more sensitive to the sun.\n📅 Start once a week. Then go to 2 nights, then 3.\n☀️ Wear sunscreen every morning after.\n💊 Prescription tretinoin is stronger and tends to work better. Ask a doctor or a licensed online clinic if it's right for you.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-51",
-  "kind": "miscu",
-  "name": "Tretinoin from Nurx (prescription)",
-  "cat": "Retinol",
-  "use": "Night only, as your prescriber says",
-  "note": "The strong stuff 💪🏾\nHighly suggest it if you can get it! Nurx is an online clinic, so you can ask for it without going to a doctor's office. You still need a prescription, and a provider decides if it's safe for you.\n🚫 Do not use it if you are pregnant or trying to be.",
-  "url": "https://www.nurx.com/retinoid/tretinoin-anti-aging-cream-025-retin-a",
-  "step": "treatment",
-  "when": "pm",
-  "concerns": [
-   "lines",
-   "acne",
-   "texture"
-  ],
-  "about": "A prescription form of vitamin A for acne, fine lines and uneven tone. It speeds up skin cell turnover.",
-  "how": "At night, put a pea-sized amount on clean, fully dry skin, then moisturize. Wear sunscreen in the morning. Follow what your prescriber tells you.",
-  "src": [
-   "Nurx",
-   "https://www.nurx.com/retinoid/tretinoin-cream-05-retin-a/"
-  ]
- },
- {
-  "id": "m-49",
-  "kind": "miscu",
-  "name": "RoC Retinol Correxion Deep Wrinkle Night Cream",
-  "cat": "Retinol",
-  "use": "Night only, 1 to 3 times a week",
-  "note": "No prescription needed 🌙\nIt's weaker than tretinoin, which makes it a good place to start. This is the cream version, so it's the comfier pick for dry skin.\n📅 Once a week first, then 2, then 3.\n🚫 Do not use it if you are pregnant or trying to be.",
-  "url": "https://www.amazon.com/dp/B00027DMI8",
-  "step": "treatment",
-  "when": "pm",
-  "concerns": [
-   "lines",
-   "texture"
-  ],
-  "about": "An over-the-counter retinol night cream for deep wrinkles and texture.",
-  "how": "Apply to your face and neck at night. Start every other night, then build up. Use SPF 30 or higher in the day.",
-  "src": [
-   "RoC",
-   "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/?bvstate=pg%3A4%2Fct%3Ar"
-  ]
- },
- {
-  "id": "m-50",
-  "kind": "miscu",
-  "name": "RoC Retinol Correxion Deep Wrinkle Face Serum",
-  "cat": "Retinol",
-  "use": "Night only, 1 to 3 times a week",
-  "note": "Same idea, lighter feel 🌙\nThis is the serum version. Pick it if creams feel too heavy on you. Use this one or the cream, not both.\n📅 Once a week first, then 2, then 3.\n🚫 Do not use it if you are pregnant or trying to be.",
-  "url": "https://www.amazon.com/dp/B00387F42G",
-  "step": "treatment",
-  "when": "pm",
-  "concerns": [
-   "lines",
-   "texture"
-  ],
-  "about": "A light, silky retinol serum for wrinkles, texture and radiance.",
-  "how": "Apply after cleansing. Start every other day, then build up. The brand allows morning use, with SPF 30 or higher.",
-  "src": [
-   "RoC",
-   "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1"
-  ]
- },
- {
-  "id": "m-55",
-  "kind": "miscu",
-  "name": "AQUIA Hypochlorous Acid Spray",
-  "cat": "Refresh sprays",
-  "use": "After workouts",
-  "note": "My after the gym spray 🏃🏾‍♀️💦\nI love this after I exercise or when I've been outside for a while. It freshens up your skin when you can't get to a sink.\n🌬️ Mist it on, let it dry all the way and don't rinse.\n🍊 It can cancel out vitamin C, so don't put them on together.\n🧼 Still wash your face when you get home!",
-  "url": "https://www.amazon.com/dp/B0F5QS4B8H",
-  "step": "mist",
-  "when": "both",
-  "concerns": [
-   "acne",
-   "red"
-  ],
-  "about": "A water-light face and body mist with hypochlorous acid, sold to help keep skin clean on the go.",
-  "how": "I did not find the brand's steps online. Follow the bottle.",
-  "src": [
-   "Amazon",
-   "https://www.amazon.com/dp/B0F5QS4B8H"
-  ]
- },
- {
-  "id": "m-56",
-  "kind": "miscu",
-  "name": "OUAI St. Barts Hair and Body Mist",
-  "cat": "Hair and body",
-  "use": "Any time",
-  "note": "Summer in a bottle 🌴☀️\nIt smells so good and so clean! I love it for my hair and my body. Think dragon fruit, orange blossom and a day at the beach.\n🚫 It's a perfume mist, so keep it off your face.",
-  "url": "https://www.amazon.com/dp/B0D24BJ7H6",
-  "step": "body",
-  "when": "both",
-  "concerns": [],
-  "about": "A tropical hair and body mist with dragon fruit, orange blossom, tuberose and musk.",
-  "how": "Mist it over your hair and body whenever you like.",
-  "src": [
-   "Ulta",
-   "https://www.ulta.com/p/st-barts-hair-body-mist-pimprod2049054?pr_rd_page=8"
-  ]
- }
+  {
+    "id": "m-03",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Cleansers",
+    "note": "Pick one, then switch it up with the weather 🌦️\n❄️ Cold out? Go for a more moisturizing cleanser.\n🥵 Sweating a lot? Go for one that exfoliates.\n⏱️ Leave it on for at least 1 minute before you rinse. Let it do its job!",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-04",
+    "kind": "miscu",
+    "name": "ROUND LAB 1025 Dokdo Cleanser",
+    "cat": "Cleansers",
+    "use": "Every day",
+    "note": "My cold weather cleanser ❄️\nIt's so good for moisture when the air gets dry. If your face feels tight after washing in winter, start here.",
+    "url": "https://a.co/d/4KJ8pTf",
+    "step": "cleanser",
+    "when": "both",
+    "concerns": [
+      "dry"
+    ],
+    "video": "https://www.tiktok.com/@kristingl/video/7347755840528583978",
+    "about": "A gentle, low-pH foam cleanser with deep sea water, hyaluronic acid and ceramide. Made for daily use, even on sensitive skin.",
+    "how": "Lather a pea-sized amount with wet hands. Massage onto your face morning and night, then rinse with lukewarm water.",
+    "src": [
+      "Round Lab",
+      "https://roundlab.com/products/1025-dokdo-cleanser"
+    ]
+  },
+  {
+    "id": "m-05",
+    "kind": "miscu",
+    "name": "CeraVe Renewing SA Cleanser",
+    "cat": "Cleansers",
+    "use": "Every day",
+    "note": "For my bumpy skin girlies ✨\nIt has salicylic acid, which smooths rough texture while you wash, plus ceramides to help your skin barrier. If your skin feels dry after, use it less and swap in a gentler cleanser.",
+    "url": "https://www.amazon.com/dp/B08CQ9T6KN",
+    "step": "cleanser",
+    "when": "both",
+    "concerns": [
+      "texture"
+    ],
+    "about": "A foaming cleanser with salicylic acid that smooths rough skin. Ceramides, hyaluronic acid and niacinamide support your skin barrier. It works on face and body.",
+    "how": "Wet your skin with lukewarm water, massage in gentle circles, then rinse.",
+    "src": [
+      "CeraVe",
+      "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
+    ]
+  },
+  {
+    "id": "m-06",
+    "kind": "miscu",
+    "name": "La Roche-Posay Toleriane Hydrating Gentle Face Cleanser",
+    "cat": "Cleansers",
+    "use": "Every day",
+    "note": "The gentle one 🫶🏾\nIt cleans without that tight, squeaky feeling. Reach for it when your skin is dry, sensitive or just having a week.",
+    "url": "https://www.amazon.com/dp/B01N7T7JKJ",
+    "step": "cleanser",
+    "when": "both",
+    "concerns": [
+      "dry",
+      "sensitive"
+    ],
+    "about": "A daily face wash for normal to dry, sensitive skin. It has thermal spring water, niacinamide and ceramide.",
+    "how": "Use morning and evening. Massage onto a wet face in circles, rinse, then pat dry.",
+    "src": [
+      "La Roche-Posay",
+      "https://www.laroche-posay.us/our-products/face/face-wash/toleriane-hydrating-gentle-facial-cleanser-tolerianehydratinggentlefacialcleanser.html"
+    ]
+  },
+  {
+    "id": "m-07",
+    "kind": "miscu",
+    "name": "celimax The Real Noni Acne Bubble Cleanser",
+    "cat": "Cleansers",
+    "use": "Every day",
+    "note": "My humid weather and post workout cleanser 🥵🫧\nGreat for oily skin. It's a strong one though, and it can be very stripping.\n⚠️ Dry skin? Don't double cleanse with this.",
+    "url": "https://a.co/d/9znRBZI",
+    "step": "cleanser",
+    "when": "both",
+    "concerns": [
+      "oily"
+    ],
+    "about": "A bubble foam with noni extract and 0.5% salicylic acid. It clears oil and dead skin on acne-prone skin.",
+    "how": "Pump 1 to 2 times onto a wet face, massage gently, then rinse with lukewarm water. Skip it if your skin reacts to salicylic acid.",
+    "src": [
+      "celimax",
+      "https://celimax.com/products/celimax-the-real-noni-acne-bubble-cleanser-155ml"
+    ]
+  },
+  {
+    "id": "m-53",
+    "kind": "miscu",
+    "name": "beplain Mung Bean pH-Balanced Cleansing Foam",
+    "cat": "Cleansers",
+    "use": "Every day",
+    "note": "So moisturizing for a cleanser 🫛💚\nIt's a gentle foam with mung bean and green tea, and it won't leave your face feeling stripped. A sweet pick for sensitive skin.\n🥈 Real talk: I like it, but my ROUND LAB cleanser still wins.\n💄 Wearing makeup or heavy SPF? Take that off first, then use this.",
+    "url": "https://www.amazon.com/dp/B0DR8W36FL",
+    "step": "cleanser",
+    "when": "both",
+    "concerns": [
+      "dry",
+      "sensitive"
+    ],
+    "about": "A low-pH foam with mung bean and green tea powder, which gently buff your skin. Centella and ceramide help keep it calm.",
+    "how": "Sold as an everyday cleanser. The page I found lists no steps, so follow the tube.",
+    "src": [
+      "Olive Young",
+      "https://global.oliveyoung.com/product/detail?prdtNo=GA210001977"
+    ]
+  },
+  {
+    "id": "m-08",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Toners",
+    "note": "Pick 2 and you're set ✌🏾\nStart with one that calms or hydrates. Add the second if your skin wants more. You can use these every day.",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-09",
+    "kind": "miscu",
+    "name": "TIRTIR Milk Skin Rice Toner",
+    "cat": "Toners",
+    "use": "Every day",
+    "note": "Milk for your face 🥛🍚\nRice bran, niacinamide and ceramides in one bottle. It's a hydrating one, so it's lovely if your skin runs dry. Pat it in with your hands and skip the cotton pad.",
+    "url": "https://www.amazon.com/dp/B0CG1H8YRS",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "dry"
+    ],
+    "video": "https://www.tiktok.com/@hannahchengbradshaw/video/7352799854621412615",
+    "about": "A milky hydrating toner with rice bran extract, 2% niacinamide, ceramide and panthenol.",
+    "how": "After cleansing, pat onto your face and neck with your palms or a cotton pad. Avoid your eyes. Use morning and night, then serum and moisturizer.",
+    "src": [
+      "TIRTIR",
+      "https://tirtir.global/products/milk-skin-toner"
+    ]
+  },
+  {
+    "id": "m-10",
+    "kind": "miscu",
+    "name": "Anua Heartleaf 77 Soothing Toner",
+    "cat": "Toners",
+    "use": "Every day",
+    "note": "The calm down toner 🌿\nIt soothes, hydrates and feels so refreshing. The pH is 5.5, which is close to your skin's own. Reach for it when your face is irritated or acting up.",
+    "url": "https://www.amazon.com/dp/B08CMS8P67",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "sensitive",
+      "red"
+    ],
+    "video": "https://www.tiktok.com/@kristingl/video/7308529758579461419",
+    "about": "A light, calming toner with 77% heartleaf and hyaluronic acid. Made to ease the look of redness.",
+    "how": "After cleansing, pat it on with your fingertips or a cotton pad. Use morning and night.",
+    "src": [
+      "Anua",
+      "https://anua.com/products/heartleaf-77-soothing-toner"
+    ]
+  },
+  {
+    "id": "m-11",
+    "kind": "miscu",
+    "name": "ISNTREE Hyaluronic Acid Toner",
+    "cat": "Toners",
+    "use": "Every day",
+    "note": "A big drink of water for your face 💧\nIt's all about hyaluronic acid, which pulls in moisture. Put your moisturizer on right after so it stays there.",
+    "url": "https://a.co/d/egW7cbH",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "dry"
+    ],
+    "about": "A watery toner with several types of hyaluronic acid. It adds moisture and does not feel sticky.",
+    "how": "Wipe over your face with a soaked cotton pad. For extra care, leave the soaked pads on dry spots for a while.",
+    "src": [
+      "YesStyle",
+      "https://www.yesstyle.com/en/isntree-hyaluronic-acid-toner-200ml/info.html/pid.1113252153"
+    ]
+  },
+  {
+    "id": "m-12",
+    "kind": "miscu",
+    "name": "EQQUALBERRY Swimming Pool Toner",
+    "cat": "Toners",
+    "use": "Every day",
+    "note": "Smooth skin, but make it gentle 🏊🏾‍♀️\nThis one lightly exfoliates. It's great if you struggle with texture, whiteheads or milia.\n🔎 Milia are tiny, hard white bumps. They look like whiteheads but they aren't pimples, so don't squeeze them!",
+    "url": "https://a.co/d/fGHeQj5",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "texture",
+      "pores"
+    ],
+    "video": "https://www.tiktok.com/@seewyen/video/7366230706336320769",
+    "about": "A daily toner that lifts dead skin with a gentle enzyme. It has 8 types of hyaluronic acid for moisture.",
+    "how": "Tap a coin-sized amount into clean skin. Add 1 or 2 more layers where you need extra care.",
+    "src": [
+      "EQQUALBERRY",
+      "https://eqqualberryglobal.com/products/swimming-pool-toner-300ml"
+    ]
+  },
+  {
+    "id": "m-13",
+    "kind": "miscu",
+    "name": "I'm From Mugwort Essence",
+    "cat": "Toners",
+    "use": "Every day",
+    "note": "For the days your skin is mad at you 😤🌿\nMugwort is a Korean skincare favorite for soothing. It's light, so press it in with your hands before your serum.",
+    "url": "https://a.co/d/i9d4qDn",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "sensitive",
+      "red"
+    ],
+    "video": "https://www.tiktok.com/@taylorspry2/video/7542974868724141367",
+    "about": "A watery essence made from one ingredient, Korean mugwort extract. Made for red, irritated and sensitive skin.",
+    "how": "After toner, pat it on. Start with your most sensitive areas. On dry days, leave soaked cotton pads on for 5 minutes.",
+    "src": [
+      "Wishtrend",
+      "https://wishtrend.com/collections/im-from/products/mugwort-essence"
+    ]
+  },
+  {
+    "id": "m-52",
+    "kind": "miscu",
+    "name": "MEDIHEAL Teatree Trouble Care Toner Pad",
+    "cat": "Toners",
+    "use": "Every day",
+    "note": "My dorm room hero 🏫💚\nSo good if you break out easily! If you live in a dorm with cloudy tap water, keep a jar on your desk. These really helped clear things up for me.\n🫧 Wash your face, then swipe one pad all over.\n😌 Got an angry spot? Leave a pad on it for about 10 minutes.\n⚠️ Tea tree can bother some skin, so test it on a small spot first.\n\n💧 Is cloudy water bad?\nMost of the time it's just tiny air bubbles, and those are harmless. Fill a clear glass and wait 1 to 2 minutes. If it clears from the bottom up, it's air. If it stays cloudy, looks yellow or brown, or leaves bits at the bottom, don't drink it and tell maintenance.",
+    "url": "https://www.amazon.com/dp/B0BHV8XGG5",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "acne",
+      "sensitive",
+      "red"
+    ],
+    "about": "Soaked toner pads with tea tree and lactobacillus. Made to calm sensitive, breakout-prone skin.",
+    "how": "Use morning or night after cleansing. Swipe across your face, or leave pads on for about 15 minutes, then pat in what is left.",
+    "src": [
+      "Kiokii",
+      "https://kiokii.com/en-us/products/teatree-trouble-pad"
+    ]
+  },
+  {
+    "id": "m-14",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Exfoliating toners",
+    "note": "These smooth out rough texture 🪄\nKeep it to 2 or 3 times a week. More is not better here!\n🚫 Never use one on the same day as retinol. Your skin will not thank you.",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-15",
+    "kind": "miscu",
+    "name": "Paula's Choice 2% BHA Liquid Exfoliant",
+    "cat": "Exfoliating toners",
+    "use": "2 to 3 times a week",
+    "note": "Blackheads, meet your match 👊🏾\nIt's 2% salicylic acid, which gets into pores and clears out the gunk. It helps with enlarged pores too.\n📅 Only 2 to 3 times a week.",
+    "url": "https://www.amazon.com/dp/B07C5SS6YD",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "pores",
+      "texture"
+    ],
+    "about": "A leave-on liquid with 2% salicylic acid. It clears pores and smooths texture. Green tea helps soothe.",
+    "how": "Apply after cleansing and toning. Do not rinse. Start every other day, then go up to twice a day if your skin is fine with it. Finish with SPF 30 or higher in the day.",
+    "src": [
+      "Paula's Choice",
+      "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201-2010.html"
+    ]
+  },
+  {
+    "id": "m-16",
+    "kind": "miscu",
+    "name": "celimax The Real Noni Moisture Balancing Toner",
+    "cat": "Exfoliating toners",
+    "use": "2 to 3 times a week",
+    "note": "Hydrates and exfoliates at the same time 🤯\nA good pick if you want smoother skin but yours is on the dry side.\n📅 Stick to 2 to 3 times a week.",
+    "url": "https://www.amazon.com/dp/B0861XSGLF",
+    "step": "toner",
+    "when": "both",
+    "concerns": [
+      "dry",
+      "texture"
+    ],
+    "about": "A light toner with about 80% noni extract and amino acids. It adds moisture and gently smooths dull skin.",
+    "how": "After washing your face, pat it in with your palms or a cotton pad.",
+    "src": [
+      "Soko Glam",
+      "https://sokoglam.com/products/celimax-the-real-noni-moisture-balancing-toner"
+    ]
+  },
+  {
+    "id": "m-17",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Vitamin C serums",
+    "note": "Mornings only ☀️🍊\nVitamin C helps with dullness and dark spots, and it backs up your sunscreen. Pick one, then put your SPF on after. No skipping!",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-18",
+    "kind": "miscu",
+    "name": "Dear, Klairs Freshly Juiced Vitamin Drop",
+    "cat": "Vitamin C serums",
+    "use": "Every morning",
+    "note": "A great first vitamin C 🍋\nIt's 5%, so it's a gentler place to start if vitamin C has stung you before. A few drops is plenty.",
+    "url": "https://www.amazon.com/dp/B010FOFSH0",
+    "step": "serum",
+    "when": "am",
+    "concerns": [
+      "dull",
+      "dark"
+    ],
+    "about": "A light daily serum with 5% pure vitamin C, tested on sensitive skin. It helps with dullness and uneven tone.",
+    "how": "After toner, spread 3 to 4 drops over your face and pat in. Use sunscreen in the day.",
+    "src": [
+      "Skinrecipe",
+      "https://www.skinrecipe.eu/p/dear-klairs-freshly-juiced-vitamin-drop-35ml/"
+    ]
+  },
+  {
+    "id": "m-19",
+    "kind": "miscu",
+    "name": "numbuzin No.5+ Vitamin Concentrated Serum",
+    "cat": "Vitamin C serums",
+    "use": "Every morning",
+    "note": "The dark spot multitasker 🌟\nVitamin C, niacinamide, glutathione and tranexamic acid all in one. Reach for it when your skin looks dull and uneven.",
+    "url": "https://a.co/d/dZMAkD2",
+    "step": "serum",
+    "when": "am",
+    "concerns": [
+      "dull",
+      "dark"
+    ],
+    "video": "https://www.tiktok.com/@kristingl/video/7481348238298107179",
+    "about": "A dark spot serum with glutathione, vitamin C, 5% niacinamide and 4% tranexamic acid.",
+    "how": "Sold as a daily serum. Its brand page lists no steps, so follow the box.",
+    "src": [
+      "numbuzin",
+      "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum"
+    ]
+  },
+  {
+    "id": "m-20",
+    "kind": "miscu",
+    "name": "EQQUALBERRY Vitamin Illuminating Serum",
+    "cat": "Vitamin C serums",
+    "use": "Every morning",
+    "note": "Glow in a bottle ✨\nIt's made with acerola, a fruit full of vitamin C, plus niacinamide. Use it when your skin looks tired and you want some life back.",
+    "url": "https://a.co/d/fjx3mpd",
+    "step": "serum",
+    "when": "am",
+    "concerns": [
+      "dull"
+    ],
+    "video": "https://www.tiktok.com/@nikimoraleso/video/7430503763334532357",
+    "about": "A serum with 40% acerola, 4% niacinamide and 2% arbutin. Made for dark spots and uneven tone.",
+    "how": "After cleansing and toning, apply 1 to 2 drops and tap in. The brand says morning and night both work.",
+    "src": [
+      "EQQUALBERRY",
+      "https://eqqualberryglobal.com/products/vitamin-illuminating-serum"
+    ]
+  },
+  {
+    "id": "m-21",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Hyaluronic acid serums",
+    "note": "Damp face only! 💦\nPut it on right after you wash or tone, while your skin is still wet. Then add moisturizer to lock it all in.",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-22",
+    "kind": "miscu",
+    "name": "Torriden DIVE-IN Low-Molecular Hyaluronic Acid Serum",
+    "cat": "Hyaluronic acid serums",
+    "use": "Every day",
+    "note": "Light, fragrance free and so easy to use 💧\nIt works for dry, dehydrated and even oily skin. An easy first hydrating serum.",
+    "url": "https://www.amazon.com/dp/B07WZ2YTDP",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "dry"
+    ],
+    "video": "https://www.tiktok.com/@_itsjing/video/7444394644215024926",
+    "about": "A light serum with 5 sizes of hyaluronic acid, plus panthenol and allantoin to soothe.",
+    "how": "Spread evenly over your face and pat in.",
+    "src": [
+      "Torriden",
+      "https://torriden.us/products/dive-in-serum"
+    ]
+  },
+  {
+    "id": "m-23",
+    "kind": "miscu",
+    "name": "numbuzin No.6 Deep Sleep Mask Serum",
+    "cat": "Hyaluronic acid serums",
+    "use": "Every day, morning or night",
+    "note": "This one saved me in DC 🥶\nIt's sold as a nighttime mask, but it really helped when it got super cold and my skin was so dry. It's heavier, so save it for the winter months. Morning or night both work.",
+    "url": "https://a.co/d/f8wkTRo",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "dry"
+    ],
+    "about": "An overnight serum with glacier water, hyaluronic acid and niacinamide. It does the job of a sheet mask while you sleep.",
+    "how": "Spread 2 to 3 pumps over your face before bed. Add a second layer for extra moisture.",
+    "src": [
+      "Masksheets",
+      "https://www.masksheets.com/products/no-6-deep-sleep-mask-serum"
+    ]
+  },
+  {
+    "id": "m-24",
+    "kind": "miscu",
+    "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "cat": "Niacinamide serum",
+    "use": "Every other day or night",
+    "note": "Retinol's best friend 👯🏾‍♀️\nPair them at night. Niacinamide helps calm the dryness and irritation that retinol can bring. It also helps with oil and the look of pores.\n📅 Every other day or night is enough.",
+    "url": "https://www.sephora.com/product/the-ordinary-deciem-niacinamide-10-zinc-1-P427417",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "oily",
+      "pores"
+    ],
+    "about": "A water-based serum with 10% niacinamide and 1% zinc. Made for oil, uneven texture and the look of pores.",
+    "how": "Apply a few drops morning and evening, before heavier creams. Patch test first.",
+    "src": [
+      "The Ordinary",
+      "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"
+    ]
+  },
+  {
+    "id": "m-25",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Serums as needed",
+    "note": "You do not need every serum at once 😅\nThey all do different jobs. Use 2 or 3 a day at most, only when your skin needs them, and rotate through the week.",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-26",
+    "kind": "miscu",
+    "name": "AXIS-Y Dark Spot Correcting Glow Serum",
+    "cat": "Serums for dark spots",
+    "use": "Every other day",
+    "note": "For those marks that won't leave 👋🏾\nIt has niacinamide to help even out your skin tone. Use it every other day and give it time. Dark spots fade slowly, so don't give up after a week!",
+    "url": "https://www.amazon.com/dp/B08Z7CVLV8",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "dark"
+    ],
+    "video": "https://www.tiktok.com/@fatimasskin/video/7650571511207709966",
+    "about": "A light serum with 5% niacinamide and rice bran for dark spots and uneven tone.",
+    "how": "Use morning and evening. Apply to dark spots or your whole face, then pat in.",
+    "src": [
+      "Product manual",
+      "https://manuals.plus/asin/B091238V7N"
+    ]
+  },
+  {
+    "id": "m-27",
+    "kind": "miscu",
+    "name": "numbuzin No.5 Goodbye Blemish Serum",
+    "cat": "Serums for dark spots",
+    "use": "Every other day",
+    "note": "Bye, blemish marks 👋🏾\nFor the spots a breakout leaves behind. Use it every other day and trade off with your other dark spot serum.",
+    "url": "https://www.amazon.com/dp/B09158RQ79",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "dark"
+    ],
+    "about": "A light gel serum with vitamin C, vitamin tree extract and niacinamide. Made for dark spots and marks.",
+    "how": "Sold for daily use. Its brand page lists no steps, so follow the box.",
+    "src": [
+      "numbuzin",
+      "https://us.numbuzin.com/products/no-5-goodbye-blemish-serum-1"
+    ]
+  },
+  {
+    "id": "m-28",
+    "kind": "miscu",
+    "name": "Good Molecules Discoloration Correcting Serum",
+    "cat": "Serums for dark spots",
+    "use": "Every other day",
+    "note": "The budget friendly one 💸\nIt has tranexamic acid and niacinamide, two ingredients that go after dark spots and uneven tone. Use it every other day.",
+    "url": "https://www.goodmolecules.com/products/discoloration-correcting-serum?variant=40398185693284",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "dark"
+    ],
+    "about": "A light serum with tranexamic acid and 4% niacinamide for dark spots, post-acne marks and sun spots.",
+    "how": "Shake it first. Apply a few drops morning and night, before oils and moisturizer. Avoid your eyes.",
+    "src": [
+      "Good Molecules",
+      "https://www.goodmolecules.com/s/good-molecules-blemish-scar-and-discoloration-duo"
+    ]
+  },
+  {
+    "id": "m-29",
+    "kind": "miscu",
+    "name": "numbuzin No.3 Skin Softening Serum",
+    "cat": "Serums for texture and breakouts",
+    "use": "Every other day",
+    "note": "For texture and pores 🧈\nIt's made with ferments, niacinamide and panthenol to soften rough skin. Use it every other day and let your skin get that buttery feel.",
+    "url": "https://www.amazon.com/dp/B0915K6WD3",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "texture",
+      "pores"
+    ],
+    "video": "https://www.tiktok.com/@meikrr.ugc/video/7281219308125048082",
+    "about": "A serum with ferments, niacinamide and panthenol for rough texture and the look of pores.",
+    "how": "Use morning and night on rough, bumpy skin. The brand pairs it with its No.3 toner.",
+    "src": [
+      "numbuzin",
+      "https://us.numbuzin.com/products/no-3-skin-softening-serum-1"
+    ]
+  },
+  {
+    "id": "m-30",
+    "kind": "miscu",
+    "name": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+    "cat": "Serums for texture and breakouts",
+    "use": "Whenever needed",
+    "note": "So good for breakouts that won't quit 🥹\nThis is my humid weather hero. Azelaic acid helps with pimples, redness and the marks they leave. Use it whenever your skin needs it.",
+    "url": "https://a.co/d/9IDL0C8",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "acne",
+      "red"
+    ],
+    "about": "A light serum with 10% azelaic acid, hyaluronic acid and cica. Made for redness and breakout-prone skin.",
+    "how": "Apply between toner and moisturizer. Start with 1 to 2 drops, 1 to 2 times a week, then build up slowly. It can tingle. Use SPF 30 or higher in the day.",
+    "src": [
+      "Anua",
+      "https://anua.com/products/azelaic-acid-10-hyaluron-redness-soothing-serum"
+    ]
+  },
+  {
+    "id": "m-31",
+    "kind": "miscu",
+    "name": "PURITO Wonder Releaf Centella Serum Unscented",
+    "cat": "Serum for redness",
+    "use": "Every other day",
+    "note": "Cica to the rescue 🌱\nCentella, also called cica, is known for calming skin. This one is unscented, which is great if fragrance bothers you. Use it every other day when your skin looks red or feels hot.",
+    "url": "https://www.amazon.com/dp/B0CST174J1",
+    "step": "serum",
+    "when": "both",
+    "concerns": [
+      "red",
+      "sensitive"
+    ],
+    "about": "An unscented calming serum with centella, niacinamide and panthenol.",
+    "how": "After cleanser and toner, spread 2 to 3 pumps over your face and neck, then pat in.",
+    "src": [
+      "PURITO",
+      "https://purito.com/product/wonder-releaf-centella-serum-unscented/"
+    ]
+  },
+  {
+    "id": "m-32",
+    "kind": "miscu",
+    "name": "COSRX Advanced Snail 92 All in One Cream",
+    "cat": "Moisturizers",
+    "use": "Morning",
+    "note": "Yes, it's snail 🐌\nTrust me on this one! It's a gel cream with 92% snail mucin. Use it in the morning. It's light enough to sit under sunscreen.",
+    "url": "https://www.amazon.com/dp/B01LEJ5MSK",
+    "step": "moisturizer",
+    "when": "am",
+    "concerns": [
+      "dry"
+    ],
+    "video": "https://www.tiktok.com/@kristingl/video/7348555496862895403",
+    "about": "A gel cream with 92% snail mucin and hyaluronic acid. It adds moisture and feels light.",
+    "how": "After cleansing and toning, spread it on and tap in. Keep it away from your eyes and mouth.",
+    "src": [
+      "Ulta",
+      "https://www.ulta.com/p/advanced-snail-92-all-in-one-cream-pimprod2038492?sku=2610464"
+    ]
+  },
+  {
+    "id": "m-33",
+    "kind": "miscu",
+    "name": "CeraVe Moisturizing Cream",
+    "cat": "Moisturizers",
+    "use": "Night, or lightly in the morning",
+    "note": "The night time blanket 🛌🏾\nThick, simple and full of ceramides. Go in at night. In the morning, use a light layer so your sunscreen sits nicely on top.",
+    "url": "https://www.amazon.com/dp/B00TTD9BRC",
+    "step": "moisturizer",
+    "when": "both",
+    "concerns": [
+      "dry"
+    ],
+    "about": "A rich, non-greasy cream with 3 ceramides and hyaluronic acid. It helps lock moisture in on face and body.",
+    "how": "Apply as often as you need, day or night.",
+    "src": [
+      "CeraVe",
+      "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream"
+    ]
+  },
+  {
+    "id": "m-34",
+    "kind": "miscu",
+    "name": "AESTURA Atobarrier 365 Cream",
+    "cat": "Moisturizers",
+    "use": "Morning or night",
+    "note": "The pricey option 💅🏾\nIt's made to help a dry, stressed skin barrier. Morning or night both work. If your skin is happy with a cheaper cream, keep your coins!",
+    "url": "https://a.co/d/3zNPJWi",
+    "step": "moisturizer",
+    "when": "both",
+    "concerns": [
+      "dry",
+      "sensitive"
+    ],
+    "video": "https://www.tiktok.com/@drmadalyn/video/7471439694707051822",
+    "about": "A rich cream with ceramide capsules, fatty acids and cholesterol. Made for dry skin and a weak skin barrier.",
+    "how": "Apply to clean skin morning and night. The capsules melt as you smooth and press them in.",
+    "src": [
+      "Sephora",
+      "https://www.sephora.com/ca/en/product/atobarrier365-cream-with-ceramides-niacinamide-for-skin-moisture-barrier-repair-P515494?skuId=3041779"
+    ]
+  },
+  {
+    "id": "m-35",
+    "kind": "miscu",
+    "name": "Embryolisse Lait-Crème Concentré",
+    "cat": "Moisturizers",
+    "use": "With makeup",
+    "note": "My makeup prep cream 💄\nUse it before makeup for a smooth, soft base. Give it a few minutes to sink in, then do your sunscreen and your makeup.",
+    "url": "https://a.co/d/aMTWg5X",
+    "step": "moisturizer",
+    "when": "am",
+    "concerns": [
+      "dry"
+    ],
+    "about": "A French cream with shea butter, beeswax, aloe and soy proteins. It works as a moisturizer, makeup primer or mask.",
+    "how": "Massage into clean, dry skin morning or night and let it sink in.",
+    "src": [
+      "Adore Beauty",
+      "https://www.adorebeauty.com.au/p/embryolisse/embryolisse-lait-creme-concentrate-moisturiser.html"
+    ]
+  },
+  {
+    "id": "m-36",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Sunscreens",
+    "note": "THE MOST IMPORTANT STEP ‼️\nWear it every single day, SPF 30 or higher. Cloudy days count too.\n👏🏾 These are my favorites because they don't leave a white cast!",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-37",
+    "kind": "miscu",
+    "name": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "Feels like a serum, works like a sunscreen 💧☀️\nIt's light and watery, with centella to calm your skin. Great if thick sunscreens make you want to skip SPF.",
+    "url": "https://www.amazon.com/dp/B0HTFRVNC1",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "said": "none",
+    "video": "https://www.tiktok.com/@chinaluu_/video/7462448255582932229",
+    "about": "A light, watery sunscreen with hyaluronic acid and centella.",
+    "how": "Make it your last skincare step, at least 15 minutes before sun. Cover your face and neck. Reapply at least every 2 hours.",
+    "src": [
+      "SKIN1004 on Amazon",
+      "https://us.amazon.com/SKIN1004-Hyalu-Cica-Water-Fit-Serum-Sunscreen/dp/B0FXH5LHN8"
+    ],
+    "cast": {
+      "level": "low",
+      "summary": "A 2026 blog test on three medium to deep skin tones saw no cast on any of them. A site for Black women lists it too.",
+      "heavy": 0,
+      "none": 3,
+      "deep": 3,
+      "fix": [],
+      "sources": [
+        {
+          "title": "KRSnap: 12 sunscreens tested on medium to deep skin",
+          "url": "https://www.krsnap.com/2026/08/korean-sunscreen-dark-skin-no-white-cast-2026.html"
+        },
+        {
+          "title": "CurlyNikki: Korean sunscreens for dark skin",
+          "url": "https://www.curlynikki.com/best-korean-sunscreens-dark-skin.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "m-38",
+    "kind": "miscu",
+    "name": "ROUND LAB Birch Juice Moisturizing Sun Serum SPF50+",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "For my dry skin people 🌳\nBirch juice makes this a moisturizing one. It's nice on days when your skin needs sun protection and a little extra hydration.",
+    "url": "https://www.amazon.com/s?k=ROUND+LAB+Birch+Juice+Moisturizing+Sun+Serum",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "about": "A hydrating SPF 50 sunscreen with a light serum feel, made with birch juice.",
+    "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours. Pick a water-resistant sunscreen to swim or sweat.",
+    "src": [
+      "Round Lab",
+      "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50"
+    ],
+    "cast": {
+      "level": "unclear",
+      "summary": "CurlyNikki lists this serum for dark skin. We did not find enough people with deep skin who tried it. The ROUND LAB sun cream is a different product, and one test saw a heavy cast from it on deep skin.",
+      "heavy": 0,
+      "none": 0,
+      "deep": 0,
+      "fix": [
+        "Check that the box says Sun Serum, not Sun Cream.",
+        "Test it on your jaw in daylight first."
+      ],
+      "sources": [
+        {
+          "title": "CurlyNikki: Korean sunscreens for dark skin",
+          "url": "https://www.curlynikki.com/best-korean-sunscreens-dark-skin.html"
+        },
+        {
+          "title": "KRSnap: 12 sunscreens tested on medium to deep skin",
+          "url": "https://www.krsnap.com/2026/08/korean-sunscreen-dark-skin-no-white-cast-2026.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "m-54",
+    "kind": "miscu",
+    "name": "ROUND LAB Birch Juice Moisturizing UV LOCK SPF 45",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "My East Coast winter sunscreen 🥶☀️\nIt's very moisturizing, so it's perfect when the cold and the heater are drying you out. It goes on like a lotion and it's fragrance free.\n❄️ Yes, you still need SPF in the winter!\n🛍️ This link is a 2-pack. One for home, one for your bag.",
+    "url": "https://www.amazon.com/dp/B0FQ531HJL",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun",
+      "dry"
+    ],
+    "about": "A hydrating sunscreen that feels like a lotion, made with birch juice. Good for dry and sensitive skin.",
+    "how": "Apply plenty 15 minutes before sun, as your last skincare step. Reapply every 2 to 3 hours, more if you swim or sweat.",
+    "src": [
+      "Round Lab",
+      "https://roundlab.com/products/birch-moisturizing-uv-sunscreen?amp=&variant=43645688021206"
+    ]
+  },
+  {
+    "id": "m-39",
+    "kind": "miscu",
+    "name": "Black Girl Sunscreen",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "Made for us 🤎\nIt's SPF 30 with avocado and jojoba oil, and it was made with melanin-rich skin in mind. It's moisturizing, so try it on your body too.",
+    "url": "https://www.amazon.com/dp/B0CV9R8DTK",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "said": "none",
+    "video": "https://www.tiktok.com/@celinakama/video/7182569359531871493",
+    "about": "A moisturizing SPF 30 made for melanin-rich skin, with avocado, jojoba, cacao, carrot and sunflower.",
+    "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours, after 80 minutes of swimming or sweating, and after you towel off.",
+    "src": [
+      "Black Girl Sunscreen",
+      "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/"
+    ],
+    "cast": {
+      "level": "low",
+      "summary": "Made for melanin-rich skin. Reviewers at Ulta and CVS say no cast. One Ulta reviewer with acne-prone skin found it greasy.",
+      "heavy": 0,
+      "none": 3,
+      "deep": 0,
+      "fix": [],
+      "sources": [
+        {
+          "title": "Ulta reviews",
+          "url": "https://www.ulta.com/p/moisturizing-sunscreen-lotion-spf-30-pimprod2021860"
+        },
+        {
+          "title": "CVS reviews",
+          "url": "https://www.cvs.com/shop/black-girl-sunscreen-sunscreen-spf-30-3-oz-prodid-278623-reviews"
+        }
+      ]
+    }
+  },
+  {
+    "id": "m-40",
+    "kind": "miscu",
+    "name": "EltaMD UV Sheer Broad-Spectrum SPF 50+",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "A zinc sunscreen that left no cast on me 🙌🏾\nZinc oxide is the kind that often leaves a cast, and some people with deeper skin did see one. If your skin is deep, skip this one. You can use it on your face and body.",
+    "url": "https://www.amazon.com/dp/B09XJHK59B",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "said": "none",
+    "about": "A sheer face and body sunscreen with 15% zinc oxide, plus vitamin C and hyaluronic acid. Water resistant for 80 minutes.",
+    "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours, after 80 minutes of swimming or sweating, and after you towel off.",
+    "src": [
+      "EltaMD",
+      "https://eltamd.com/products/eltamd-uv-sheer-broad-spectrum-spf-50"
+    ],
+    "cast": {
+      "level": "some",
+      "summary": "Not our pick for deep skin. Miscu saw no cast on her skin, but a reviewer with darker skin did, and one store says it is not for darker skin tones. The reviewers who love it often say they are fair to medium.",
+      "heavy": 3,
+      "none": 2,
+      "deep": 2,
+      "fix": [
+        "For deep skin, look at the EltaMD tinted version made for deeper tones.",
+        "Test it on your jaw in daylight before you buy a full size."
+      ],
+      "sources": [
+        {
+          "title": "LovelySkin reviews",
+          "url": "https://www.lovelyskin.com/o/reviews/eltamd-uv-sheer-broad-spectrum-spf-50?page=12"
+        },
+        {
+          "title": "Walmart reviews",
+          "url": "https://business.walmart.com/reviews/product/1229986055"
+        },
+        {
+          "title": "DermWarehouse",
+          "url": "https://dermwarehouse.com/product/eltamd-uv-sheer-broad-spectrum-spf-50/"
+        }
+      ],
+      "warn": "White cast reported. Skip it if your skin is deep."
+    },
+    "notFor": [
+      "deep"
+    ]
+  },
+  {
+    "id": "m-41",
+    "kind": "miscu",
+    "name": "ISNTREE Hyaluronic Acid Watery Sun Gel SPF50+",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "Light like a gel 🫧\nHyaluronic acid makes it a hydrating one. Pick this if you hate that greasy sunscreen feeling.",
+    "url": "https://www.amazon.com/s?k=ISNTREE+Hyaluronic+Acid+Watery+Sun+Gel",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "about": "A water-based sun gel with 8 types of hyaluronic acid and a fresh finish.",
+    "how": "Make it your last skincare step. Apply and pat until it sinks in. The brand says it does not sell this one in the U.S., because of sunscreen rules.",
+    "src": [
+      "ISNTREE",
+      "https://isntree-global.com/products/isntree-hyaluronic-acid-watery-sun-gel-50ml"
+    ],
+    "cast": {
+      "level": "some",
+      "summary": "One blog test saw no cast on medium skin, a cast on dark skin and a heavy cast on very deep skin.",
+      "heavy": 2,
+      "none": 1,
+      "deep": 3,
+      "warn": "White cast reported on dark and deep skin.",
+      "fix": [
+        "Test it on your jaw in daylight first."
+      ],
+      "sources": [
+        {
+          "title": "KRSnap: 12 sunscreens tested on medium to deep skin",
+          "url": "https://www.krsnap.com/2026/08/korean-sunscreen-dark-skin-no-white-cast-2026.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "m-42",
+    "kind": "miscu",
+    "name": "innisfree Daily UV Defense Sunscreen SPF 36",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "An easy everyday SPF 🍃\nIt's SPF 36, so it's over my 30 rule. Keep it by your toothbrush so you never forget it.",
+    "url": "https://a.co/d/1dYpMQN",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "said": "none",
+    "about": "A light daily sunscreen with green tea, cica and sunflower seed oil. It leaves a dewy glow.",
+    "how": "Apply plenty 15 minutes before sun. Reapply at least every 2 hours. Use a water-resistant one to swim or sweat.",
+    "src": [
+      "Cult Beauty",
+      "https://cultbeauty.co.uk/p/innisfree-daily-uv-defense-sunscreen-50ml/15227999"
+    ],
+    "cast": {
+      "level": "some",
+      "summary": "Mixed reports. Two shoppers with medium brown and dark skin say no cast. A blog test saw none on medium skin, a slight cast on dark skin and a cast on very deep skin.",
+      "heavy": 2,
+      "none": 4,
+      "deep": 5,
+      "fix": [
+        "Test it on your jaw in daylight first.",
+        "For very deep skin, look at one with no cast in the same test, like the SKIN1004 sun serum."
+      ],
+      "sources": [
+        {
+          "title": "KRSnap: 12 sunscreens tested on medium to deep skin",
+          "url": "https://www.krsnap.com/2026/08/korean-sunscreen-dark-skin-no-white-cast-2026.html"
+        },
+        {
+          "title": "Desertcart reviews",
+          "url": "https://www.desertcart.ma/products/322279186"
+        },
+        {
+          "title": "Sephora",
+          "url": "https://sephora.com/product/innisfree-daily-uv-defense-sunscreen-spf-36-P456392"
+        }
+      ],
+      "warn": "White cast reported on very deep skin."
+    }
+  },
+  {
+    "id": "m-43",
+    "kind": "miscu",
+    "name": "Anua Heartleaf Silky Moisture Mild Sunscreen SPF 50+",
+    "cat": "Sunscreens",
+    "use": "Every day",
+    "note": "Soft, silky and calm 🌿\nIt has heartleaf, just like the Anua toner on my list. It's a nice match if your skin gets irritated easily.",
+    "url": "https://a.co/d/e4DyWhC",
+    "step": "sunscreen",
+    "when": "am",
+    "concerns": [
+      "sun"
+    ],
+    "said": "none",
+    "about": "A silky sunscreen with heartleaf and panthenol to soothe your skin.",
+    "how": "Make it your last skincare step, 30 minutes before sun. Reapply every 2 hours.",
+    "src": [
+      "Beauty Bay",
+      "https://videos.beautybay.com/p/anua/heartleaf-silky-moisture-suncream"
+    ],
+    "cast": {
+      "level": "low",
+      "summary": "People with darker skin on Reddit and Lemon8 say it blends in with no cast. One blog test saw a slight cast on very deep skin from Anua's heartleaf sun cream. Some find it shiny or tacky.",
+      "heavy": 1,
+      "none": 5,
+      "deep": 5,
+      "fix": [],
+      "sources": [
+        {
+          "title": "KRSnap: 12 sunscreens tested on medium to deep skin",
+          "url": "https://www.krsnap.com/2026/08/korean-sunscreen-dark-skin-no-white-cast-2026.html"
+        },
+        {
+          "title": "NextBest: Reddit reviews",
+          "url": "https://www.nextbest.one/products/heartleaf-silky-moisture-sun-cream"
+        },
+        {
+          "title": "Lemon8 review",
+          "url": "https://www.lemon8-app.com/@mouthbreather15/7300046724708598274?region=sg"
+        }
+      ],
+      "warn": "Slight white cast reported on very deep skin."
+    }
+  },
+  {
+    "id": "m-44",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Eye creams",
+    "note": "Best tip ever: put it in the fridge 🧊\nThen it's cold when you use it, and it feels amazing on tired eyes. Pick one to use every day.\n💡 No eye cream? Your regular moisturizer works too. Just cover under your eyes every morning.",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-45",
+    "kind": "miscu",
+    "name": "Good Molecules Yerba Mate Wake Up Eye Gel",
+    "cat": "Eye creams",
+    "use": "Every day, morning or night, when needed",
+    "note": "Coffee for your eyes 🧉👀\nIt has yerba mate, caffeine and peptides, which help puffy eyes look less puffy. It's a light gel, so it sits well under makeup.",
+    "url": "https://www.amazon.com/dp/B091NJQ29P",
+    "step": "eye",
+    "when": "pm",
+    "concerns": [
+      "eyes"
+    ],
+    "about": "A light eye gel with yerba mate, caffeine, a peptide and 3 types of hyaluronic acid. Made for puffy, tired eyes.",
+    "how": "It layers under makeup. Its brand page lists no steps, so follow the box.",
+    "src": [
+      "Good Molecules",
+      "https://www.goodmolecules.com/s/good-molecules-yerba-mate-wake-up-eye-gel-15ml-2-pack"
+    ]
+  },
+  {
+    "id": "m-46",
+    "kind": "miscu",
+    "name": "The INKEY List Caffeine Eye Cream",
+    "cat": "Eye creams",
+    "use": "Every day or when needed",
+    "note": "For the \"I stayed up too late\" mornings 😴\nCaffeine helps with puffiness. Use a tiny bit, tap it on gently and use it whenever you need it.",
+    "url": "https://www.amazon.com/dp/B07GLNN427",
+    "step": "eye",
+    "when": "pm",
+    "concerns": [
+      "eyes"
+    ],
+    "about": "A light eye cream with caffeine for puffiness and dark circles.",
+    "how": "Morning and night, pat a pea-sized amount around both eyes with your ring finger. The brand puts it on before moisturizer and likes it cold from the fridge.",
+    "src": [
+      "The INKEY List",
+      "https://www.theinkeylist.com/products/caffeine-eye-cream"
+    ]
+  },
+  {
+    "id": "m-47",
+    "kind": "miscu",
+    "name": "Topicals Faded Brightening & Clearing Serum",
+    "cat": "Creams for dark spots",
+    "use": "2 to 3 times a week",
+    "note": "Warning: it smells horrible 🤢 but it works GREAT 🤩\nIt has kojic acid and niacinamide to help fade marks and dark spots after breakouts. Hold your nose and trust the process.\n📅 Only 2 to 3 times a week.",
+    "url": "https://www.amazon.com/dp/B0BMZF7H3P",
+    "step": "treatment",
+    "when": "pm",
+    "concerns": [
+      "dark"
+    ],
+    "video": "https://www.tiktok.com/@seangarrette/video/7239511779942993195",
+    "about": "A dark spot serum with niacinamide, kojic acid, tranexamic acid and azelaic acid.",
+    "how": "Smooth a pea-sized amount over clean, dry skin once or twice a day. Use SPF every morning. Patch test first, and do not layer it with acids or retinoids.",
+    "src": [
+      "Topicals",
+      "https://mytopicals.com/products/faded-brightening-clearing-serum"
+    ]
+  },
+  {
+    "id": "m-48",
+    "kind": "miscunote",
+    "name": "",
+    "cat": "Retinol",
+    "note": "Go slow, bestie 🐢✨\n🌙 Nights only! Sun can break retinol down, and retinol makes your skin more sensitive to the sun.\n📅 Start once a week. Then go to 2 nights, then 3.\n☀️ Wear sunscreen every morning after.\n💊 Prescription tretinoin is stronger and tends to work better. Ask a doctor or a licensed online clinic if it's right for you.",
+    "url": "",
+    "concerns": []
+  },
+  {
+    "id": "m-51",
+    "kind": "miscu",
+    "name": "Tretinoin from Nurx (prescription)",
+    "cat": "Retinol",
+    "use": "Night only, as your prescriber says",
+    "note": "The strong stuff 💪🏾\nHighly suggest it if you can get it! Nurx is an online clinic, so you can ask for it without going to a doctor's office. You still need a prescription, and a provider decides if it's safe for you.\n🚫 Do not use it if you are pregnant or trying to be.",
+    "url": "https://www.nurx.com/retinoid/tretinoin-anti-aging-cream-025-retin-a",
+    "step": "treatment",
+    "when": "pm",
+    "concerns": [
+      "lines",
+      "acne",
+      "texture"
+    ],
+    "about": "A prescription form of vitamin A for acne, fine lines and uneven tone. It speeds up skin cell turnover.",
+    "how": "At night, put a pea-sized amount on clean, fully dry skin, then moisturize. Wear sunscreen in the morning. Follow what your prescriber tells you.",
+    "src": [
+      "Nurx",
+      "https://www.nurx.com/retinoid/tretinoin-cream-05-retin-a/"
+    ]
+  },
+  {
+    "id": "m-49",
+    "kind": "miscu",
+    "name": "RoC Retinol Correxion Deep Wrinkle Night Cream",
+    "cat": "Retinol",
+    "use": "Night only, 1 to 3 times a week",
+    "note": "No prescription needed 🌙\nIt's weaker than tretinoin, which makes it a good place to start. This is the cream version, so it's the comfier pick for dry skin.\n📅 Once a week first, then 2, then 3.\n🚫 Do not use it if you are pregnant or trying to be.",
+    "url": "https://www.amazon.com/dp/B00027DMI8",
+    "step": "treatment",
+    "when": "pm",
+    "concerns": [
+      "lines",
+      "texture"
+    ],
+    "about": "An over-the-counter retinol night cream for deep wrinkles and texture.",
+    "how": "Apply to your face and neck at night. Start every other night, then build up. Use SPF 30 or higher in the day.",
+    "src": [
+      "RoC",
+      "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/?bvstate=pg%3A4%2Fct%3Ar"
+    ]
+  },
+  {
+    "id": "m-50",
+    "kind": "miscu",
+    "name": "RoC Retinol Correxion Deep Wrinkle Face Serum",
+    "cat": "Retinol",
+    "use": "Night only, 1 to 3 times a week",
+    "note": "Same idea, lighter feel 🌙\nThis is the serum version. Pick it if creams feel too heavy on you. Use this one or the cream, not both.\n📅 Once a week first, then 2, then 3.\n🚫 Do not use it if you are pregnant or trying to be.",
+    "url": "https://www.amazon.com/dp/B00387F42G",
+    "step": "treatment",
+    "when": "pm",
+    "concerns": [
+      "lines",
+      "texture"
+    ],
+    "about": "A light, silky retinol serum for wrinkles, texture and radiance.",
+    "how": "Apply after cleansing. Start every other day, then build up. The brand allows morning use, with SPF 30 or higher.",
+    "src": [
+      "RoC",
+      "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1"
+    ]
+  },
+  {
+    "id": "m-55",
+    "kind": "miscu",
+    "name": "AQUIA Hypochlorous Acid Spray",
+    "cat": "Refresh sprays",
+    "use": "After workouts",
+    "note": "My after the gym spray 🏃🏾‍♀️💦\nI love this after I exercise or when I've been outside for a while. It freshens up your skin when you can't get to a sink.\n🌬️ Mist it on, let it dry all the way and don't rinse.\n🍊 It can cancel out vitamin C, so don't put them on together.\n🧼 Still wash your face when you get home!",
+    "url": "https://www.amazon.com/dp/B0F5QS4B8H",
+    "step": "mist",
+    "when": "both",
+    "concerns": [
+      "acne",
+      "red"
+    ],
+    "about": "A water-light face and body mist with hypochlorous acid, sold to help keep skin clean on the go.",
+    "how": "I did not find the brand's steps online. Follow the bottle.",
+    "src": [
+      "Amazon",
+      "https://www.amazon.com/dp/B0F5QS4B8H"
+    ]
+  },
+  {
+    "id": "m-56",
+    "kind": "miscu",
+    "name": "OUAI St. Barts Hair and Body Mist",
+    "cat": "Hair and body",
+    "use": "Any time",
+    "note": "Summer in a bottle 🌴☀️\nIt smells so good and so clean! I love it for my hair and my body. Think dragon fruit, orange blossom and a day at the beach.\n🚫 It's a perfume mist, so keep it off your face.",
+    "url": "https://www.amazon.com/dp/B0D24BJ7H6",
+    "step": "body",
+    "when": "both",
+    "concerns": [],
+    "about": "A tropical hair and body mist with dragon fruit, orange blossom, tuberose and musk.",
+    "how": "Mist it over your hair and body whenever you like.",
+    "src": [
+      "Ulta",
+      "https://www.ulta.com/p/st-barts-hair-body-mist-pimprod2049054?pr_rd_page=8"
+    ]
+  }
 ]

@@ -134,3 +134,50 @@ Your products and "My tip" notes are in `products.json`. Each step in the routin
 ## Miscu's Products
 
 Cards are grouped by type or brand. Click a product to open its notes. `about`, `how` and `src` hold the brand's summary, directions and link. `note` holds Miscu's own words and shows on the yellow note. In `products.json`, `\n` in a note starts a new line. The first line shows in bold. `\n\n` starts a part that folds away. The brand comes from the start of the product name. If a new brand has two or more words, add it to the `TWO` list in `index.html`.
+
+## Quiz result to routine
+
+When someone finishes the quiz, they get a morning and evening routine made from the products on the list.
+
+- `FIT` in `index.html` says which skin types each product is for, what it helps with and who should skip it.
+- `GOAL` holds the "What do you want help with?" buttons.
+- `PLAN` holds the steps. A `1` at the end marks a "Start here" step.
+- A new product can carry this in `products.json` instead: `"best":["dry"], "ok":["normal"], "helps":["dark"], "skip":["sensitive"]`.
+- Exfoliants and retinol only show in the evening Treatment step. Sensitive skin does not get them.
+
+## Quiz choices
+
+- Short quiz: `QZ`, 6 questions.
+- Longer quiz: `QL`, 17 questions in our own words. `PART` holds the "Why we ask" text. It covers oil, reactions, dark marks, lines, sun, eyes, sunscreen, pregnancy and your goal.
+- `B16` makes the links to the 16 Baumann type pages. The type we show is an estimate.
+- Baumann letters: `CODE`. People take that quiz on Dr. Baumann's site, then tap their 4 letters here.
+- `MODES` holds the names and text on the three cards.
+
+## Plan my week or month
+
+On the Miscu's Recommendations tab. It uses the quiz answers.
+
+- `NIGHTS` sets which nights get a strong product. 0 is Monday.
+- `OUT` holds products that are not on Miscu's list, with the source for each one.
+- `ISSUE` holds the answers for things people type in, such as razor bumps. `re` is the list of words that match.
+- Rules: never two strong products on one night, a rest night between strong nights, and no acids or retinol for skin that reacts easily.
+- The AI answer shows only when `ai.json` has your Cloudflare Worker address. Tips, products and TikTok links work without it.
+
+## Live search and white cast checks
+
+- `skin-ai-worker.js` can search TikTok, Reddit, Lemon8, Amazon, Ulta, Sephora and YesStyle. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
+- Each question uses 2 of 1,000 free searches a month. When they run out, the AI still answers without live search.
+- `PEOPLE` and `STORES` in the worker file set where it looks.
+- The code counts the posts that mention a cast. The AI does not count them.
+- `products.json` holds a `cast` note for sunscreens: `level` is `low`, `some`, `high` or `unclear`, with sources.
+- Every third evening the TikTok robot reads 15 comments on one sunscreen or white cast video. It marks people who say they have brown or deep skin. No usernames are saved.
+
+`"notFor": ["deep"]` on a product keeps it out of the quiz, planner and AI picks for that skin tone, and when the tone is not known.
+
+## Big in Korea and white cast warnings
+
+- `korea.yml` runs every Sunday. It reads the "Top in Korea" skincare list on Olive Young Global and saves the top 10 to `korea.json`. One run can spend 6 cents at most.
+- Until it runs, the banner shows the 2026 Olive Young Awards winners.
+- The TikTok robot skips Sunday evening, to stay inside the free $5.
+- `cast.warn` in `products.json` sets the white cast warning on the photo and in the description.
+- `KC` in `index.html` holds white cast test results for popular Korean sunscreens.

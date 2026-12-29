@@ -1,0 +1,52 @@
+{
+  "kind": "awards",
+  "updated": "2026-11-29",
+  "source": {
+    "title": "Yeoshin: Olive Young Awards 2026",
+    "url": "https://blog.yeoshin.co.kr/en/olive-young-awards/"
+  },
+  "items": [
+    {
+      "tag": "Toner or mist",
+      "brand": "d'Alba",
+      "name": "White Truffle First Spray Serum",
+      "step": "toner"
+    },
+    {
+      "tag": "Serum",
+      "brand": "Torriden",
+      "name": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+      "step": "serum"
+    },
+    {
+      "tag": "Cream",
+      "brand": "AESTURA",
+      "name": "Atobarrier 365 Cream",
+      "step": "moisturizer"
+    },
+    {
+      "tag": "Sheet mask",
+      "brand": "MEDIHEAL",
+      "name": "Madecassoside Essential Mask",
+      "step": "mask"
+    },
+    {
+      "tag": "Toner pad",
+      "brand": "MEDIHEAL",
+      "name": "Madecassoside Blemish Pad",
+      "step": "toner"
+    },
+    {
+      "tag": "Sunscreen",
+      "brand": "ROUND LAB",
+      "name": "Birch Juice Moisturizing Sunscreen",
+      "step": "sunscreen"
+    },
+    {
+      "tag": "Cleanser",
+      "brand": "beplain",
+      "name": "Mung Bean pH-Balanced Cleansing Foam",
+      "step": "cleanser"
+    }
+  ]
+}

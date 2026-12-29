@@ -32,7 +32,7 @@ Soft, girly, clean and easy to scan. It should look like a pretty skincare infog
 ## Graphics
 
 - Simple drawn women with different skin tones, hair and head wraps, doing a skincare step
-- Thin brown line icons
+- Thin brown line icons on a soft pastel square, with warm white inside. They live in `IC` in `index.html`
 - Pastel bottles, jars and tubes
 - Soft wavy blobs, thin curved lines, small hearts and stars
 - Numbered steps, a pyramid, and two-column do and don't cards with a white pill title
@@ -42,3 +42,11 @@ Soft, girly, clean and easy to scan. It should look like a pretty skincare infog
 - Draw original art. Do not copy other brands' graphics, logos or wording.
 - Keep dark text on pastel colors so it stays readable.
 - One idea per card. One short sentence.
+
+## Icons
+
+- One brown line `#6b3f39` for every icon, with round ends. 48 by 48 grid.
+- White page: pastel square, white inside. Pastel card: white square, pastel inside.
+- Pick the color by meaning. Blush and pink for breakouts and care, coral for redness and warnings, peach for creams, butter for sun and glow, sky for water and cleansing, sage for calm and rest, lilac for night and dark marks.
+- Keep the line at least 3 to 1 against its background. Ours are 5.8 to 1 or higher.
+- Always put a word next to an icon.

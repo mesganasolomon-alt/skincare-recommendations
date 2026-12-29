@@ -1,0 +1,67 @@
+# Gets the top 10 skincare products in Korea from Olive Young Global, once a week
+name: Update Korea top sellers
+
+on:
+  schedule:
+    - cron: "41 22 * * 0"    # every Sunday
+  workflow_dispatch:         # adds a "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency: save-to-repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get the list from Apify
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          cat > /tmp/korea.mjs <<'SCRIPT'
+          import fs from 'node:fs';
+          const token = process.env.APIFY_TOKEN;
+          if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
+          const ASK = 20, SHOW = 10;   // read 20, show 10. Each one costs about $0.002
+          const MAX_COST = 0.06;       // the most one run can spend, in dollars
+
+          const r = await fetch(`https://api.apify.com/v2/acts/innolabs~oliveyoung-scraper/run-sync-get-dataset-items?timeout=280&maxTotalChargeUsd=${MAX_COST}`, {
+            method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
+            body: JSON.stringify({ bestSellers: ['korea'], bestSellerCategory: 'Skincare', country: 'US', currency: 'USD', includeDetails: false, includeReviews: false, maxItems: ASK })
+          });
+          if (!r.ok) throw new Error(`Apify said no (${r.status}): ${(await r.text()).slice(0, 300)}`);
+          const rows = await r.json();
+          if (!Array.isArray(rows)) throw new Error('Apify did not send a list.');
+
+          // Takes out sale words and set sizes, so only the product name is left.
+          const clean = (name, brand) => {
+            let n = String(name || '').replace(/[\[(【][^\])】]*[\])】]/g, ' ').replace(/\*?(oy|olive ?young)[- ]?exclusive\*?/gi, ' ')
+              .replace(/\b(double|triple|special|limited|refill|duo|value|jumbo) (set|pack|edition)\b/gi, ' ').replace(/\s+\d+\s?(ea|pcs|sheets?)\b.*$/i, ' ').replace(/\s+set$/i, '').replace(/\s+/g, ' ').trim();
+            if (n.toLowerCase().startsWith(brand.toLowerCase())) n = n.slice(brand.length).trim();
+            return n.slice(0, 110);
+          };
+          const seen = new Set(), items = [];
+          for (const p of rows.filter(p => p && p.name && p.brand).sort((a, b) => (a.rank || 999) - (b.rank || 999))) {
+            const brand = String(p.brand).trim().slice(0, 50), name = clean(p.name, brand), key = (brand + ' ' + name.split(' ').slice(0, 4).join(' ')).toLowerCase();
+            if (!name || seen.has(key) || /[^\u0000-\u024F\u2010-\u2030\u2122]/.test(brand + name) || /whiten|lighten|bleach/i.test(name)) continue;   // English only, and no skin lightening
+            seen.add(key);
+            items.push({ brand, name, ...(/^https:\/\/global\.oliveyoung\.com\//.test(p.url || '') ? { url: p.url } : {}) });
+            if (items.length === SHOW) break;
+          }
+          console.log(`Read ${rows.length}, kept ${items.length}.`); items.forEach((x, i) => console.log(i + 1, x.brand, x.name));
+          if (items.length < 5) throw new Error('Too few products, so the old list stays.');
+          fs.writeFileSync('korea.json', JSON.stringify({ kind: 'weekly', updated: new Date().toISOString(), source: { title: 'Olive Young Global, Top in Korea', url: 'https://global.oliveyoung.com/display/page/best-seller' }, items }, null, 2));
+          SCRIPT
+          node /tmp/korea.mjs
+      - name: Save the new list
+        run: |
+          git config user.name "korea-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A korea.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update Korea top sellers"
+          git pull --rebase
+          git push
