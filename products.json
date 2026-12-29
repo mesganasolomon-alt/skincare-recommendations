@@ -55,7 +55,7 @@
  {
   "id": "m-07",
   "kind": "miscu",
-  "name": "celimax Noni Bubble Cleanser",
+  "name": "celimax The Real Noni Acne Bubble Cleanser",
   "cat": "Cleansers",
   "use": "Every day",
   "note": "Good for humid weather. It exfoliates strongly. If you have dry skin, don't double cleanse with this.",
@@ -179,7 +179,7 @@
  {
   "id": "m-16",
   "kind": "miscu",
-  "name": "Celimax Noni Moisture Balancing Toner",
+  "name": "celimax The Real Noni Moisture Balancing Toner",
   "cat": "Exfoliating toners",
   "use": "2 to 3 times a week",
   "note": "Hydrating and exfoliating.",
@@ -385,7 +385,7 @@
  {
   "id": "m-31",
   "kind": "miscu",
-  "name": "PURITO Centella Unscented Serum",
+  "name": "PURITO Wonder Releaf Centella Serum Unscented",
   "cat": "Serum for redness",
   "use": "Every other day",
   "note": "",
@@ -400,7 +400,7 @@
  {
   "id": "m-32",
   "kind": "miscu",
-  "name": "COSRX Snail Mucin 92 Repair Cream",
+  "name": "COSRX Advanced Snail 92 All in One Cream",
   "cat": "Moisturizers",
   "use": "Morning",
   "note": "",
@@ -429,7 +429,7 @@
  {
   "id": "m-34",
   "kind": "miscu",
-  "name": "AESTURA Atobarrier Cream",
+  "name": "AESTURA Atobarrier 365 Cream",
   "cat": "Moisturizers",
   "use": "Morning or night",
   "note": "The pricey option.",
@@ -468,11 +468,11 @@
  {
   "id": "m-37",
   "kind": "miscu",
-  "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF50+",
+  "name": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+",
   "cat": "Sunscreens",
   "use": "Every day",
   "note": "",
-  "url": "https://skin1004.com/products/hyalu-cica-water-fit-sun-serum-spf50-pa",
+  "url": "https://www.amazon.com/dp/B0HTFRVNC1",
   "step": "sunscreen",
   "when": "am",
   "concerns": [
@@ -484,18 +484,16 @@
  {
   "id": "m-38",
   "kind": "miscu",
-  "name": "ROUND LAB Birch Juice Moisturizing Sunscreen SPF50+",
+  "name": "ROUND LAB Birch Juice Moisturizing Sun Serum SPF50+",
   "cat": "Sunscreens",
   "use": "Every day",
   "note": "",
-  "url": "https://www.amazon.com/dp/B09DGPRM22",
+  "url": "https://www.amazon.com/s?k=ROUND+LAB+Birch+Juice+Moisturizing+Sun+Serum",
   "step": "sunscreen",
   "when": "am",
   "concerns": [
    "sun"
-  ],
-  "said": "none",
-  "video": "https://www.tiktok.com/@jasminnlily_/video/7357311388496301344"
+  ]
  },
  {
   "id": "m-39",
@@ -516,7 +514,7 @@
  {
   "id": "m-40",
   "kind": "miscu",
-  "name": "EltaMD UV Sheer Face Sunscreen SPF 50+",
+  "name": "EltaMD UV Sheer Broad-Spectrum SPF 50+",
   "cat": "Sunscreens",
   "use": "Every day",
   "note": "",
@@ -531,17 +529,16 @@
  {
   "id": "m-41",
   "kind": "miscu",
-  "name": "ISNTREE Hyaluronic Acid Daily Sun Gel",
+  "name": "ISNTREE Hyaluronic Acid Watery Sun Gel SPF50+",
   "cat": "Sunscreens",
   "use": "Every day",
   "note": "",
-  "url": "https://a.co/d/c2o4Asa",
+  "url": "https://www.amazon.com/s?k=ISNTREE+Hyaluronic+Acid+Watery+Sun+Gel",
   "step": "sunscreen",
   "when": "am",
   "concerns": [
    "sun"
-  ],
-  "said": "none"
+  ]
  },
  {
   "id": "m-42",
