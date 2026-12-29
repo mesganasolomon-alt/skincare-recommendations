@@ -76,7 +76,17 @@ jobs:
             } catch (e) { console.log('Batch skipped:', e.message); }
           }
 
-          fs.writeFileSync('links.json', JSON.stringify({ checked: new Date().toISOString(), items: out }, null, 1) + '\n');
+          // TikTok's free embed address says whether an account exists.
+          const accounts = {}, page = fs.existsSync('index.html') ? fs.readFileSync('index.html', 'utf8') : '';
+          for (const h of new Set([...page.matchAll(/\btt:'([\w.]+)'/g)].map(m => m[1]))) {
+            try { const r = await fetch('https://www.tiktok.com/oembed?url=' + encodeURIComponent('https://www.tiktok.com/@' + h), { headers: agent, signal: AbortSignal.timeout(20000) }); accounts[h] = r.ok ? ((await r.json()).author_name ? 'ok' : 'unknown') : r.status === 400 || r.status === 404 ? 'gone' : 'unknown'; } catch { accounts[h] = 'unknown'; }
+            await new Promise(d => setTimeout(d, Number(process.env.WAIT ?? 700)));
+          }
+          // If TikTok says most are gone, TikTok is refusing us, so trust none of it.
+          const lost = Object.keys(accounts).filter(h => accounts[h] === 'gone');
+          if (lost.length > 5) for (const h of lost) accounts[h] = 'unknown';
+          console.log('TikTok accounts:', Object.entries(accounts).map(([h, a]) => h + ' ' + a).join(', '));
+          fs.writeFileSync('links.json', JSON.stringify({ checked: new Date().toISOString(), items: out, accounts }, null, 1) + '\n');
           const say = { ok: 'Works', out: 'Out of stock', gone: 'Page is gone', different: 'May be a different product', unknown: 'Could not check' }, order = ['gone', 'different', 'out', 'unknown', 'ok'];
           const rows = Object.values(out).sort((a, b) => order.indexOf(a.state) - order.indexOf(b.state));
           const report = ['| Product | Result | Amazon title |', '|---|---|---|', ...rows.map(r => `| ${r.name} | ${say[r.state]} | ${(r.title || '').replace(/\|/g, '/')} |`)].join('\n');
