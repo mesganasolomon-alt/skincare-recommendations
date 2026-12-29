@@ -62,8 +62,8 @@ The matcher does not diagnose skin conditions.
 
 `.github/workflows/tiktok.yml` is a robot that runs twice a day.
 
-1. It asks Apify for new videos from the creators in the `WHO` list in `index.html`. It takes 3 creators a day, so each one gets a turn every 5 days. It also takes one hashtag each morning. In the evening it also reads up to 10 comments on a sunscreen video and keeps the ones about white cast, without usernames.
-2. It removes ads, off-topic videos and risky home remedies.
+1. It asks Apify for new videos from the creators in the `WHO` list in `index.html`. It takes 4 creators a day, so each one gets a turn about every 4 days. Each evening it also takes one hashtag. Every second evening that hashtag looks for videos that question a trend. In the evening it also reads up to 5 comments on a sunscreen video and keeps the ones about white cast, without usernames.
+2. It removes ads, paid videos, brand and shop accounts, off-topic videos and risky home remedies. A video needs 10,000 views, 500 likes and 20 comments. To change this, edit `MIN` in both `tiktok.yml` and `index.html`.
 3. It saves the links and captions in `videos.json`. A free Hugging Face model, `Xenova/opus-mt-ko-en`, translates Korean into English. The site shows English only.
 4. The page reads `videos.json` and shows the videos in TikTok's player.
 
@@ -116,6 +116,10 @@ Use your own photos, or ones you have permission to use.
 The link robot also looks for free photos on Open Beauty Facts (CC BY-SA), then Wikimedia Commons, and saves them in `free-photos.json`. Your own photo always wins.
 
 Do not copy photos from Amazon. Its rules allow them only through its Associates tools.
+
+## Trend check
+
+Edit the `TREND` list in `index.html`. Each trend has the claim, how it is meant to work, what the evidence says, advice for melanin-rich skin and a source. `p` is the proof score from 0 to 3.
 
 ## Who to follow
 
