@@ -122,3 +122,7 @@ Do not copy photos from Amazon. Its rules allow them only through its Associates
 Edit the `WHO` list for creators and the `BR` list for brands in `index.html`. Circles show initials. If a creator gives you permission to use a photo, add it to the `photos` folder as `creator` plus their TikTok name, such as `creator drjennyliu.jpg`.
 
 To choose the TikTok for a product, add a `video` line with its full TikTok address to that product in `products.json`.
+
+## Miscu's Recommendations
+
+Your products and "My tip" notes are in `products.json`. The routine, the week and the dermatologist tips are near the words `ROUTE`, `mweek` and `DOC` in `index.html`. To use your own picture for a step, add it to the `photos` folder as `step cleanse.jpg`, `step tone.jpg`, `step treat.jpg`, `step soften.jpg` or `step protect.jpg`.

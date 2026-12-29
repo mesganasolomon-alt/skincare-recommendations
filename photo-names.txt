@@ -1,0 +1,120 @@
+PHOTO FILE NAMES
+
+Put every picture in one folder called: photos
+Copy each name exactly. End with .jpg, .png or .webp
+
+
+CLEANSERS
+ROUND LAB 1025 Dokdo Cleanser
+   round lab dokdo cleanser.jpg
+CeraVe Renewing SA Cleanser
+   cerave renewing cleanser.jpg
+La Roche-Posay Toleriane Hydrating Gentle Face Cleanser
+   la roche posay toleriane cleanser.jpg
+celimax Noni Bubble Cleanser
+   celimax noni bubble cleanser.jpg
+
+TONERS
+TIRTIR Milk Skin Rice Toner
+   tirtir milk toner.jpg
+Anua Heartleaf 77 Soothing Toner
+   anua heartleaf toner.jpg
+ISNTREE Hyaluronic Acid Toner
+   isntree hyaluronic toner.jpg
+EQQUALBERRY Swimming Pool Toner
+   eqqualberry swimming pool toner.jpg
+I'm From Mugwort Essence
+   mugwort essence.jpg
+
+EXFOLIATING TONERS
+Paula's Choice 2% BHA Liquid Exfoliant
+   paulas choice exfoliant.jpg
+Celimax Noni Moisture Balancing Toner
+   celimax noni toner.jpg
+
+VITAMIN C SERUMS
+Dear, Klairs Freshly Juiced Vitamin Drop
+   klairs vitamin drop.jpg
+numbuzin No.5+ Vitamin Concentrated Serum
+   numbuzin vitamin serum.jpg
+EQQUALBERRY Vitamin Illuminating Serum
+   eqqualberry vitamin serum.jpg
+
+HYALURONIC ACID SERUMS
+Torriden DIVE-IN Low-Molecular Hyaluronic Acid Serum
+   torriden serum.jpg
+numbuzin No.6 Deep Sleep Mask Serum
+   numbuzin deep sleep serum.jpg
+
+NIACINAMIDE SERUM
+The Ordinary Niacinamide 10% + Zinc 1%
+   the ordinary niacinamide.jpg
+
+SERUMS FOR DARK SPOTS
+AXIS-Y Dark Spot Correcting Glow Serum
+   axis y dark spot serum.jpg
+numbuzin No.5 Goodbye Blemish Serum
+   numbuzin goodbye blemish serum.jpg
+Good Molecules Discoloration Correcting Serum
+   good molecules discoloration serum.jpg
+
+SERUMS FOR TEXTURE AND BREAKOUTS
+numbuzin No.3 Skin Softening Serum
+   numbuzin skin softening serum.jpg
+Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum
+   anua azelaic serum.jpg
+
+SERUM FOR REDNESS
+PURITO Centella Unscented Serum
+   purito centella serum.jpg
+
+MOISTURIZERS
+COSRX Snail Mucin 92 Repair Cream
+   cosrx snail cream.jpg
+CeraVe Moisturizing Cream
+   cerave moisturizing cream.jpg
+AESTURA Atobarrier Cream
+   aestura cream.jpg
+Embryolisse Lait-Crème Concentré
+   embryolisse lait creme.jpg
+
+SUNSCREENS
+SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF50+
+   skin1004 sun serum.jpg
+ROUND LAB Birch Juice Moisturizing Sunscreen SPF50+
+   round lab birch sunscreen.jpg
+Black Girl Sunscreen
+   black girl sunscreen.jpg
+EltaMD UV Sheer Face Sunscreen SPF 50+
+   eltamd sunscreen.jpg
+ISNTREE Hyaluronic Acid Daily Sun Gel
+   isntree sun gel.jpg
+innisfree Daily UV Defense Sunscreen SPF 36
+   innisfree sunscreen.jpg
+Anua Heartleaf Silky Moisture Mild Sunscreen SPF 50+
+   anua heartleaf sunscreen.jpg
+
+EYE CREAMS
+Good Molecules Yerba Mate Wake Up Eye Gel
+   good molecules eye gel.jpg
+The INKEY List Caffeine Eye Cream
+   inkey list eye cream.jpg
+
+CREAMS FOR DARK SPOTS
+Topicals Faded Brightening & Clearing Serum
+   topicals faded serum.jpg
+
+RETINOL
+RoC Retinol Correxion Deep Wrinkle Night Cream
+   roc retinol night cream.jpg
+RoC Retinol Correxion Deep Wrinkle Face Serum
+   roc retinol serum.jpg
+
+
+STEP PICTURES (OPTIONAL)
+These replace the drawings beside each step.
+   step cleanse.jpg
+   step tone.jpg
+   step treat.jpg
+   step soften.jpg
+   step protect.jpg

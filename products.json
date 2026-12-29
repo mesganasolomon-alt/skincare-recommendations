@@ -1,28 +1,10 @@
 [
  {
-  "id": "m-01",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "",
-  "note": "Miscu's first tip: never use more than 5 or 6 products at a time, not counting cleanser.",
-  "url": "",
-  "concerns": []
- },
- {
-  "id": "m-02",
-  "kind": "miscunote",
-  "name": "",
-  "cat": "Night routine",
-  "note": "Miscu's night order\n1. Cleanser\n2. Everyday toner\n3. Hyaluronic acid serum\n4. Night cream or one of the serums. On a retinol night, use only the niacinamide serum with it\n5. Eye cream\n6. Night moisturizer",
-  "url": "",
-  "concerns": []
- },
- {
   "id": "m-03",
   "kind": "miscunote",
   "name": "",
   "cat": "Cleansers",
-  "note": "Pick one, and change it with the season. In cold weather, choose a more moisturizing cleanser. If you sweat a lot, choose one that exfoliates. Leave it on for at least 1 minute before you rinse.",
+  "note": "Pick one, and switch with the season. In cold weather I like a more moisturizing cleanser. If you sweat a lot, try one that exfoliates. Leave it on for at least 1 minute before you rinse.",
   "url": "",
   "concerns": []
  },
@@ -89,7 +71,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Toners",
-  "note": "Pick 2.",
+  "note": "Two toners are plenty. Start with one that calms or hydrates, then add a second if your skin wants more.",
   "url": "",
   "concerns": []
  },
@@ -175,7 +157,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Exfoliating toners",
-  "note": "For texture. Never use these on the same day as retinol.",
+  "note": "These smooth rough texture. Never use them on the same day as retinol.",
   "url": "",
   "concerns": []
  },
@@ -214,7 +196,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Vitamin C serums",
-  "note": "Only in the morning.",
+  "note": "Mornings only.",
   "url": "",
   "concerns": []
  },
@@ -269,7 +251,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Hyaluronic acid serums",
-  "note": "Put these on a damp face. It helps lock in the moisture.",
+  "note": "Put these on while your face is still damp. It helps lock in the moisture.",
   "url": "",
   "concerns": []
  },
@@ -322,7 +304,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Serums as needed",
-  "note": "Serums work differently, so you don't need them all at once. Use 2 or 3 a day, or only when you need them, and rotate through the week.",
+  "note": "You don't need every serum at once. I use 2 or 3 a day at most, only when my skin needs them, and rotate through the week.",
   "url": "",
   "concerns": []
  },
@@ -479,7 +461,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Sunscreens",
-  "note": "The most important step. Use one every day, and always SPF 30 or higher. These are my favorites because they don't leave a white cast!",
+  "note": "The most important step of all. Wear it every day, SPF 30 or higher. These are my favorites because they don't leave a white cast!",
   "url": "",
   "concerns": []
  },
@@ -596,7 +578,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Eye creams",
-  "note": "Pick one. Best tip: keep it in the fridge so it's cold when you use it. You can also use your regular moisturizer, as long as you cover under your eyes every morning.",
+  "note": "Pick one and keep it in the fridge, so it's cold when you use it. Your regular moisturizer works too, as long as you cover under your eyes every morning.",
   "url": "",
   "concerns": []
  },
@@ -648,7 +630,7 @@
   "kind": "miscunote",
   "name": "",
   "cat": "Retinol",
-  "note": "Only at night. Start with once a week, then work up to 2 and then 3 times a week. Prescription tretinoin is stronger. Ask a doctor, or a licensed online clinic, if it is right for you.\n\nSafety note from this site: do not use retinol or tretinoin if you are pregnant or trying to be. They can irritate skin and make it burn faster in the sun, so wear sunscreen every day.",
+  "note": "Nights only. Start with once a week, then build up to 2 and then 3 nights. Prescription tretinoin is stronger, so ask a doctor or a licensed online clinic if it's right for you.",
   "url": "",
   "concerns": []
  },
@@ -658,7 +640,7 @@
   "name": "Tretinoin from Nurx (prescription)",
   "cat": "Retinol",
   "use": "Night only, as your prescriber says",
-  "note": "An online clinic Miscu suggests if you can't get to a doctor's office. You still need a prescription, and a provider decides if it is safe for you. Do not use it if you are pregnant or trying to be.",
+  "note": "The online clinic I suggest if you can't get to a doctor's office. You still need a prescription, and a provider decides if it's safe for you. Do not use it if you are pregnant or trying to be.",
   "url": "https://www.nurx.com/retinoid/tretinoin-anti-aging-cream-025-retin-a",
   "step": "treatment",
   "when": "pm",
