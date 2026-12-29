@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T07:50:23.979Z",
+ "updated": "2026-12-29T20:50:57.509Z",
  "videos": [
+  {
+   "id": "7646584708993764622",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7646584708993764622",
+   "who": "@drjennyliu",
+   "text": "Zinc is another underrated ingredient but I prefer using barrier creams like @AveneUSA Cicalfate or @LaRochePosayUS Cicaplast formulated for face so reducing chance of breakouts #zincoxide #barrierrepair #barriercream #dermatologist #slugging ",
+   "plays": 8600000,
+   "likes": 476200,
+   "comments": 2032,
+   "date": "2026-06-02T13:05:00.000Z",
+   "tag": "",
+   "group": "creator"
+  },
+  {
+   "id": "7401511340105420074",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7401511340105420074",
+   "who": "@drjennyliu",
+   "text": "Drop any questions you have below!!! #fungalacne #pityrosporumfolliculitis #malasseziafolliculitis #acnetips #acnecheck #derm #skincaretips ",
+   "plays": 10900000,
+   "likes": 326300,
+   "comments": 2240,
+   "date": "2024-08-10T14:04:20.000Z",
+   "tag": "",
+   "group": "creator"
+  },
+  {
+   "id": "7262904583482068270",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
+   "who": "@drjennyliu",
+   "text": "And its not fancy. Jusr sunscreen, retinol, vit C, AHAs, and a good moisturizer!!! #sundamagefilter #skinfilter #sundamagedskin #dermatologist #healthyskinmonth #skincarehacks #skincaretiktok ",
+   "plays": 10200000,
+   "likes": 295500,
+   "comments": 501,
+   "date": "2023-08-03T01:39:14.000Z",
+   "tag": "",
+   "group": "creator"
+  },
   {
    "id": "7724331454452288776",
    "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7724331454452288776",
@@ -87,6 +123,30 @@
    "en": "I will tag the products so you guys can read their ingredients! But buy whatever that fits your budget. US centella toner and sunscreen. Really, yeah. US 345 cream."
   },
   {
+   "id": "7722532362172501249",
+   "url": "https://www.tiktok.com/@khutjo.matsoma/video/7722532362172501249",
+   "who": "@khutjo.matsoma",
+   "text": "My step-by-step skin barrier routine! 🧴✨\n\n#glassskin #skincareroutine #koreanskincare #skincare #barrierrepair ",
+   "plays": 1600000,
+   "likes": 187800,
+   "comments": 885,
+   "date": "2026-12-23T16:09:52.000Z",
+   "tag": "koreanskincareblackgirl",
+   "group": "melanin"
+  },
+  {
+   "id": "7623171622895111437",
+   "url": "https://www.tiktok.com/@skincarewithmina/video/7623171622895111437",
+   "who": "@skincarewithmina",
+   "text": "#blackskincare #antiageingskincare #blackskin #blackgirlskincare #blackskincareroutine ",
+   "plays": 415700,
+   "likes": 20700,
+   "comments": 405,
+   "date": "2026-03-30T21:59:38.000Z",
+   "tag": "koreanskincareblackgirl",
+   "group": "melanin"
+  },
+  {
    "id": "7718978911022943502",
    "url": "https://www.tiktok.com/@janehchuu/video/7718978911022943502",
    "who": "@janehchuu",
@@ -94,16 +154,6 @@
    "plays": 212500,
    "likes": 21100,
    "date": "2026-12-14T02:20:40.000Z",
-   "tag": "skincare"
-  },
-  {
-   "id": "7722532362172501249",
-   "url": "https://www.tiktok.com/@khutjo.matsoma/video/7722532362172501249",
-   "who": "@khutjo.matsoma",
-   "text": "My step-by-step skin barrier routine! 🧴✨\n\n#glassskin #skincareroutine #koreanskincare #skincare #barrierrepair ",
-   "plays": 1400000,
-   "likes": 173800,
-   "date": "2026-12-23T16:09:52.000Z",
    "tag": "skincare"
   },
   {
@@ -168,13 +218,36 @@
   }
  ],
  "said": [],
- "talk": [],
+ "talk": [
+  {
+   "text": "I just have hyperpigmentation",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
+   "topic": "texture"
+  },
+  {
+   "text": "My lips are so dark 😭",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
+   "topic": "unsure"
+  },
+  {
+   "text": "I have no sun damage and it shows crazy spots on my face. People think filters are real…",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
+   "topic": "unsure"
+  },
+  {
+   "text": "i do skincare but my skin doesn't care😭",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
+   "topic": "unsure"
+  }
+ ],
  "read": [
+  "7262904583482068270",
   "7699024351441456390"
  ],
  "met": [
   "sunnyfromsunnybread",
   "doctor.nicolej",
-  "drchizikeji"
+  "drchizikeji",
+  "drjennyliu"
  ]
 }
