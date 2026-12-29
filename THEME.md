@@ -22,6 +22,8 @@ Soft, girly, clean and easy to scan. It should look like a pretty skincare infog
 - Lilac `#e3d8ef`
 - Brown for buttons and script `#6b3f39`
 - Text `#2d211f`
+- Blob colors: fern `#b5cfc3`, tan `#ead6c4`, coral `#f0b49c`, peach `#fbdcc9`
+- Step colors, always with white numbers: `#99573a`, `#8a3b3b`, `#b0502c`, `#8a6414`, `#4f7568`, `#5f6b3f`
 
 ## Type
 
@@ -35,10 +37,16 @@ Soft, girly, clean and easy to scan. It should look like a pretty skincare infog
 - Thin brown line icons on a soft pastel square, with warm white inside. They live in `IC` in `index.html`
 - Pastel bottles, jars and tubes
 - Soft wavy blobs, thin curved lines, small hearts and stars
+- Wavy blobs and gold sparkles in the section corners only, never behind long text
+- Washi tape on cards: pink stripes, green dots or lilac checks
+- Notebook rings along the top of the quiz card
+- Bigger icons look like stickers, with a white edge and a small shadow
+- A dotted line joins the routine steps
 - Numbered steps, a pyramid, and two-column do and don't cards with a white pill title
 
 ## Rules
 
+- The slide decks that inspired this look do not allow their pictures or icons to be used on their own. Draw new ones.
 - Draw original art. Do not copy other brands' graphics, logos or wording.
 - Keep dark text on pastel colors so it stays readable.
 - One idea per card. One short sentence.

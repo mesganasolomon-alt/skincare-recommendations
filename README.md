@@ -87,6 +87,16 @@ It runs on the Claude version of the page. Save a result there, then use "Copy f
 
 ## The skin type quiz
 
+### Pictures in the quiz
+
+- `SP` holds the skin drawings. They are original. `TONES` holds the four skin tones, and the drawings change when someone picks a tone.
+- `PICS` says which drawing goes with which answer.
+- `PORE` holds the four pore types: name, what to use, why, and the goal it adds to the routine.
+- `PHOTO` holds the real photos, and `REAL` says which question shows them. They load only when someone opens the box.
+
+The real photos come from DermNet under CC BY-NC-ND 4.0. Keep the credit and the link. Do not crop them, edit them or cover the watermark. The licence covers non-commercial sites only. If this site ever earns money, take the photos out or ask DermNet first. Never use them to train AI.
+
+
 The quiz is modeled on the GoodRx skin type quiz by Sarah Gupta, MD, reviewed by Maria Robinson, MD, MBA. The wording and drawings here are original, and GoodRx did not make or approve this version. The quiz scores answers in the browser and keeps the result there. Care tips follow American Academy of Dermatology pages, which are linked on the result.
 
 ## The white cast check
@@ -110,6 +120,8 @@ Every source is listed on the site's Sources tab with what it was used for. When
 ## Product photos
 
 Put photos in the `photos` folder. Use JPG, PNG or WebP. Name each file with at least two words from the product name, such as `round lab dokdo.jpg`. The site finds the match and shows it. Products without a photo keep their drawing.
+
+Extra words in the file name are fine if the full product name is in there too. Example: `Black Girl Sunscreen Moisturizing Lotion SPF 30.jpg` matches the product `Black Girl Sunscreen`. To choose a file yourself, add `"photo": "exact file name.jpg"` to the product in `products.json`.
 
 Use your own photos, or ones you have permission to use.
 
@@ -148,7 +160,7 @@ When someone finishes the quiz, they get a morning and evening routine made from
 ## Quiz choices
 
 - Short quiz: `QZ`, 6 questions.
-- Longer quiz: `QL`, 17 questions in our own words. `PART` holds the "Why we ask" text. It covers oil, reactions, dark marks, lines, sun, eyes, sunscreen, pregnancy and your goal.
+- Longer quiz: `QL`, 18 questions in our own words. `PART` holds the "Why we ask" text. It covers oil, reactions, dark marks, lines, sun, eyes, sunscreen, pregnancy and your goal.
 - `B16` makes the links to the 16 Baumann type pages. The type we show is an estimate.
 - Baumann letters: `CODE`. People take that quiz on Dr. Baumann's site, then tap their 4 letters here.
 - `MODES` holds the names and text on the three cards.
@@ -157,17 +169,28 @@ When someone finishes the quiz, they get a morning and evening routine made from
 
 On the Miscu's Recommendations tab. It uses the quiz answers.
 
-- `NIGHTS` sets which nights get a strong product. 0 is Monday.
+- `NIGHTS` sets the nights. 0 is Monday, `a` is exfoliate, `b` is retinol, `c` is another product for a goal, and any night not listed is rest. `easy` is weeks 1 and 2 for beginners, the same as Miscu's own week. `full` is 2 exfoliate, 2 retinol and 3 rest.
 - `OUT` holds products that are not on Miscu's list, with the source for each one.
 - `ISSUE` holds the answers for things people type in, such as razor bumps. `re` is the list of words that match.
-- Rules: never two strong products on one night, a rest night between strong nights, and no acids or retinol for skin that reacts easily.
+- Rules: never two strong products on one night, retinol may follow exfoliate, then rest, and no acids or retinol for skin that reacts easily.
 - The AI answer shows only when `ai.json` has your Cloudflare Worker address. Tips, products and TikTok links work without it.
+
+## The skin check
+
+The AI does not assume a skin tone. It asks 5 short questions first, and people can skip any of them.
+
+- `CHECK` in `index.html` holds the questions. `SHADES` holds the 6 broad skin tones: very light, light, medium, tan, brown and deep. `MONK` holds the 10 colors of the Monk Skin Tone Scale (Ellis Monk, CC BY 4.0).
+- `SKINREAL` shows real photos from Pexels. Each photo shows several skin tones, and we do not label anyone.
+- For products and warnings, very light and light count as light. Medium and tan count as medium.
+- The answers stay in the browser. They go to the AI with each question.
+- `{s}` in a search, such as `acne {s} dermatologist`, turns into the person's words, such as `Black skin` or `fair skin`.
+- When you change `skin-ai-worker.js`, paste it into Cloudflare again and press Deploy. GitHub does not update Cloudflare.
 
 ## Live search and white cast checks
 
-- `skin-ai-worker.js` can search TikTok, Reddit, Lemon8, Amazon, Ulta, Sephora and YesStyle. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
+- `skin-ai-worker.js` searches only TikTok videos by creators, about the person's issue. The creators in the `WHO` list come first. It throws out ads, brand accounts, shops and videos that never mention the issue. It cannot see view counts, so the 10,000 view rule applies only to the feed on the site. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
 - Each question uses 2 of 1,000 free searches a month. When they run out, the AI still answers without live search.
-- `PEOPLE` and `STORES` in the worker file set where it looks.
+- `AD`, `BRANDISH` and `VIDEO` in the worker file decide which videos count.
 - The code counts the posts that mention a cast. The AI does not count them.
 - `products.json` holds a `cast` note for sunscreens: `level` is `low`, `some`, `high` or `unclear`, with sources.
 - Every third evening the TikTok robot reads 15 comments on one sunscreen or white cast video. It marks people who say they have brown or deep skin. No usernames are saved.
