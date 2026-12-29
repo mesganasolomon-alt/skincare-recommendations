@@ -25,7 +25,7 @@ jobs:
           cat > /tmp/get.mjs <<'SCRIPT'
           import fs from 'node:fs';
 
-          // CHANGE THESE: hashtags to follow. Each morning takes one hashtag. Melanin-rich skin gets every second turn.
+          // CHANGE THESE: hashtags to follow. Each evening takes one hashtag. Trend checks get every second turn, and melanin-rich skin gets half of the rest.
           const TAGS = {
             // Hashtags doctors use. A hashtag does not prove someone is a doctor.
             doctor: ['피부과전문의', 'dermtok', 'koreandermatologist', '피부과의사추천', 'dermatologistrecommended', '피부과의사', 'dermreacts', '약국화장품', 'dermatologistapproved', '피부과화장품', 'dermapproved', 'boardcertifieddermatologist', 'skindoctor'],
@@ -33,28 +33,40 @@ jobs:
             kbeauty: ['koreanskincare', 'oliveyoung', 'torriden', '올리브영추천템', 'aestura', 'kbeauty', 'roundlab', '스킨케어추천', 'illiyoon', 'mediheal', 'glassskin', 'drg', '내돈내산', 'zeroid', 'dalba', 'kbeautyroutine', 'rejuran', 'beplain', 'skincarerecommendations', 'snature', 'wellage', 'biohealboh'],
             // White cast and melanin-rich skin
             melanin: ['blackgirlkoreanskincare', 'sunscreenfordarkskin', 'koreanskincareblackgirl', 'nowhitecast', 'melaninskincare', 'brownskinsunscreen', 'blackgirlskincare', 'zerowhitecast', 'blackskincare', 'melaninsunscreen', 'browngirlskincare', 'whitecast', 'blackgirlskincareroutine', 'skincareforblackwomen', 'darkskinskincare', '백탁없는선크림', 'skinofcolor'],
+            // Videos that question a trend. Only ones with words like "myth" or "worth it" are kept.
+            trend: ['dermreacts', 'skincaremyths', 'skincaretrends', 'dermatologistreacts', 'viralskincare', 'pdrn', 'collagenmask', 'spicule', 'skincaremythbusting'],
             // Skin concerns and skin types
             concern: ['피부장벽', '여드름관리', 'skinbarrier', '수부지', '기미잡티', '홍조관리', 'acneproneskin', '건성피부', '민감성피부', '트러블진정', '지성피부', 'barrierrepair', '색소침착', '속건조', '슬로우에이징', '탄력관리', 'hyperpigmentationtreatment', 'darkspotcare', 'pih'],
           };
-          const PER_TAG = 5;     // Morning: 2 creators and 1 hashtag, 5 videos each. Evening: 1 creator, 5 videos, plus 10 comments. Fits the free $5.
-          const COMMENTS = 10;
+          const PER_TAG = 5;     // Morning: 3 of your creators, 5 videos each. Evening: 1 more creator, 1 hashtag and 5 comments. Fits the free $5.
+          const COMMENTS = 5;
           const KEEP = 90;       // videos to keep on the site
 
           // Videos that mention these stay off the site.
           const RISKY = /lemon|toothpaste|baking soda|mole remov|skin (whiten|bleach|lighten)|glutathione (drip|inject|iv|shot)|mercury|derma ?roll|micro ?needl|\btca\b|melanotan|nasal tan|hydrogen peroxide|diy (pdrn|botox|filler|inject)|self.?inject|at.?home inject|레몬|치약|베이킹소다|점 ?빼기|수은|더마롤러|셀프 ?(주사|시술|필링)|자가 ?(주사|시술)/i;
+          // CHANGE THESE: what a video needs before it is saved. index.html has the same numbers.
+          const MIN = { views: 10000, likes: 500, comments: 20 };
+          // Words that point to an ad or a paid video.
+          const PAID = /\b(affiliate|sponsor(ed|s|ship)?|gifted|ambassador|promo(tion|tional)?|collab(oration)?|giveaway|discount|coupon|storefront|commission(able)?)\b|partner|#ad\b|#\w*_ad\b|#pr\b|\bpr (box|package|haul)\b|\d+ ?% ?off|\b(use|with) (my |the )?code\b|\bcode ?:|tiktok ?(made me|shop)|link ?in ?(my ?)?bio|(sent|sending) me|myshopify\.com|\b(explore|visit|check out|shop) (our|my) (store|shop)\b|\bshop now\b|#skincarestore\b|광고|협찬|유료|공동구매|공구|할인|제품 ?제공|제공받|프로필 ?링크|무신사/i;
+          const DOUBT = /myth|debunk|truth|hype|worth (the|your) |worth it\?|\b(is|are) .{0,40}worth it|not worth|does it (really )?work|do they (really )?work|really work|overrated|derm ?reacts|dermatologist (reacts|reviews|explains)|evidence|science|scam|gimmick|skip|stop (using|buying)|don.?t (buy|use|waste)|waste of|save your money|honest|skeptic|need more (studies|data)|before you buy/i;
           const SKIN = /skin|white ?cast|sunblock|백탁|\bface\b|acne|spf|sunscreen|serum|moistur|cleans|toner|retin|derm|pore|exfol|niacinamide|hyaluronic|ampoule|essence|피부|스킨|크림|토너|세럼|앰플|에센스|선크림|로션|여드름|트러블|장벽|클렌|기미|잡티|모공|보습|수분|홍조|마스크팩/i;
 
           const token = process.env.APIFY_TOKEN;
           if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
           const now = new Date(), day = Math.floor(now / 86400000), evening = now.getUTCHours() >= 18;
           const group = {};
-          const g = ['melanin', 'kbeauty', 'melanin', 'doctor', 'melanin', 'concern'][day % 6];
-          if (!evening) group[TAGS[g][Math.floor(day / (g === 'melanin' ? 2 : 6)) % TAGS[g].length]] = g;
+          const half = Math.floor(day / 2), g = day % 2 ? 'trend' : ['melanin', 'kbeauty', 'melanin', 'doctor', 'melanin', 'concern'][half % 6];
+          if (evening) group[TAGS[g][(g === 'trend' ? half : Math.floor(half / (g === 'melanin' ? 2 : 6))) % TAGS[g].length]] = g;
           // Your creators come first. The list is read from "const WHO" in index.html, so you edit it in one place.
           const page = fs.existsSync('index.html') ? fs.readFileSync('index.html', 'utf8') : '';
           const WHO = [...(page.match(/const WHO=\[([\s\S]*?)\];/)?.[1] || '').matchAll(/\btt:'([\w.]+)'/g)].map(m => m[1]);
-          const creators = WHO.length ? [...new Set((evening ? [2] : [0, 1]).map(n => WHO[(day * 3 + n) % WHO.length]))] : [];
+          const creators = WHO.length ? [...new Set((evening ? [3] : [0, 1, 2]).map(n => WHO[(day * 4 + n) % WHO.length]))] : [];
           const tags = Object.keys(group);
+          // Accounts that belong to a brand are promotion, so they stay out.
+          const plain = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+          const BRANDS = [...[...(page.match(/const BR=\[([\s\S]*?)\n?\];/)?.[1] || '').matchAll(/\{n:['"]([^'"]+)/g)].map(m => m[1]), ...[...(page.match(/const B=\{(.*)/)?.[1] || '').matchAll(/(?:^|,)'?([\w .]+)'?:\//g)].map(m => m[1]), 'medicube'].map(plain).filter(n => n.length > 3);
+          const isBrand = w => BRANDS.some(n => plain(w).startsWith(n) || plain(w).endsWith(n));
+          const good = v => v.plays >= MIN.views && v.likes >= MIN.likes && (v.comments === undefined || v.comments >= MIN.comments) && !PAID.test(v.text) && !isBrand(v.who);
 
           // max stops one request from spending more than half a cent per item.
           const apify = async (robot, max, input) => {
@@ -65,7 +77,15 @@ jobs:
           const none = { shouldDownloadVideos: false, shouldDownloadCovers: false, shouldDownloadSubtitles: false, shouldDownloadSlideshowImages: false };
           let errors = 0;
           const tryGet = async (...a) => { try { return await apify(...a); } catch (e) { errors++; console.log('Skipped: ' + e.message); return []; } };
-          const mine = creators.length ? await tryGet('tiktok-profile-scraper', creators.length * PER_TAG * 0.005, { profiles: creators, resultsPerPage: PER_TAG, profileSorting: 'latest', excludePinnedPosts: true, ...none }) : [];
+          let file = {};
+          try { file = JSON.parse(fs.readFileSync('videos.json', 'utf8')); } catch {}
+          // The first visit to a creator gets their most watched videos. After that it gets the newest ones.
+          const met = file.met || [], mine = [];
+          for (const [sort, list] of [['popular', creators.filter(c => !met.includes(c))], ['latest', creators.filter(c => met.includes(c))]]) if (list.length) {
+            const a = await tryGet('tiktok-profile-scraper', list.length * PER_TAG * 0.005, { profiles: list, resultsPerPage: PER_TAG, profileSorting: sort, excludePinnedPosts: true, ...none });
+            if (a.length && sort === 'popular') met.push(...list);
+            mine.push(...a);
+          }
           const found = tags.length ? await tryGet('tiktok-hashtag-scraper', tags.length * PER_TAG * 0.005, { hashtags: tags, resultsPerPage: PER_TAG, ...none }) : [];
           if (errors && !mine.length && !found.length) throw new Error('Apify sent nothing. Read the "Skipped" line above.');
           const got = [...mine, ...found], isMine = v => WHO.includes(String(v.authorMeta?.name || '').toLowerCase());
@@ -75,20 +95,23 @@ jobs:
           const from = v => tags.find(t => t === clean(v.searchHashtag?.name) || t === clean(v.input)) || tags.find(t => (v.hashtags || []).some(h => clean(h.name) === t)) || tags.find(t => clean(v.text).includes('#' + t)) || '';
 
           const fresh = got
-            .filter(v => /^https:\/\/www\.tiktok\.com\/@[^/]+\/video\/\d+/.test(v.webVideoUrl || '') && !v.isAd)
+            .filter(v => /^https:\/\/www\.tiktok\.com\/@[^/]+\/video\/\d+/.test(v.webVideoUrl || '') && !v.isAd && !v.isSponsored && !v.authorMeta?.ttSeller)
+            .filter(v => isMine(v) || !v.authorMeta?.commerceUserInfo?.commerceUser)   // business accounts, unless you follow them
+            .filter(v => !PAID.test(v.text || ''))
             .filter(v => SKIN.test(v.text || '') && !RISKY.test(v.text))
             .filter(v => /^(en|ko|un)?$/.test(v.textLanguage || ''))   // English videos, plus Korean ones that get translated
-            .map(v => ({ id: String(v.id), url: v.webVideoUrl, who: '@' + (v.authorMeta?.name || ''), text: String(v.text).slice(0, 600), plays: v.playCount || 0, likes: v.diggCount || 0, date: v.createTimeISO || '', tag: from(v), group: isMine(v) ? 'creator' : group[from(v)] || '' }));
+            .map(v => ({ id: String(v.id), url: v.webVideoUrl, who: '@' + (v.authorMeta?.name || ''), text: String(v.text).slice(0, 600), plays: v.playCount || 0, likes: v.diggCount || 0, comments: v.commentCount || 0, date: v.createTimeISO || '', tag: from(v), group: isMine(v) ? 'creator' : group[from(v)] || '' }))
+            .filter(good)
+            .filter(v => v.group !== 'trend' || DOUBT.test(v.text));   // trend videos must question the trend
 
-          let file = {};
-          try { file = JSON.parse(fs.readFileSync('videos.json', 'utf8')); } catch {}
           const old = file.videos || [];
           const seen = new Set();
-          const videos = [...fresh, ...old].filter(v => !seen.has(v.id) && seen.add(v.id)).sort((a, b) => (b.group === 'creator') - (a.group === 'creator')).slice(0, KEEP);   // your creators stay longest
-          console.log(`${[...creators.map(c => '@' + c), ...tags.map(t => '#' + t)].join(' ')}: Apify sent ${got.length}, kept ${fresh.length}, site now has ${videos.length}.`);
+          const dropped = old.filter(v => !good(v)).map(v => v.url);   // older videos must pass the rule too
+          const videos = [...fresh, ...old.filter(good)].filter(v => !seen.has(v.id) && seen.add(v.id)).sort((a, b) => (b.group === 'creator') - (a.group === 'creator')).slice(0, KEEP);   // your creators stay longest
+          console.log(`${[...creators.map(c => '@' + c), ...tags.map(t => '#' + t)].join(' ')}: Apify sent ${got.length}, ${fresh.length} passed the rule, ${dropped.length} old ones removed, site now has ${videos.length}.`);
 
           // Evening: read comments on one product video, sunscreen first. No usernames are saved. The next step sorts them by topic.
-          let said = file.said || [], read = file.read || [], talk = file.talk || [];
+          let said = (file.said || []).filter(c => !dropped.includes(c.url)), read = file.read || [], talk = (file.talk || []).filter(c => !dropped.includes(c.url));
           if (evening) {
             const about = v => /white ?cast|백탁/i.test(v.text) ? 2 : /sunscreen|spf|sun ?(cream|stick|serum|milk)|tone.?up|선크림|톤업/i.test(v.text) ? 1 : /serum|toner|cream|cleanser|moisturi|ampoule|review|세럼|토너|크림|앰플|추천|후기/i.test(v.text) ? 0.5 : 0;
             const pick = videos.filter(v => about(v) && !read.includes(v.id)).sort((a, b) => about(b) - about(a) || b.plays - a.plays)[0];
@@ -104,8 +127,8 @@ jobs:
               console.log(`Read ${c.length} comments. ${add.length} mention white cast.`);
             } catch (e) { console.log('Comments skipped: ' + e.message); }
           }
-          if (!fresh.length && read.length === (file.read || []).length) { console.log('Nothing new to save.'); process.exit(0); }
-          fs.writeFileSync('videos.json', JSON.stringify({ updated: new Date().toISOString(), videos, said, talk, read }, null, 1) + '\n');
+          if (!fresh.length && !dropped.length && read.length === (file.read || []).length && !mine.length) { console.log('Nothing new to save.'); process.exit(0); }
+          fs.writeFileSync('videos.json', JSON.stringify({ updated: new Date().toISOString(), videos, said, talk, read, met }, null, 1) + '\n');
           SCRIPT
           node /tmp/get.mjs
       - uses: actions/cache@v4
