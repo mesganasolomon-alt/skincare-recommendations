@@ -4,7 +4,7 @@ name: Update TikToks
 on:
   schedule:
     - cron: "17 13 * * *"   # once in the morning (US Eastern)
-    - cron: "17 23 * * *"   # once in the evening (US Eastern)
+    - cron: "17 23 * * 1-6" # once in the evening (US Eastern). Sunday is for the Olive Young robot
   workflow_dispatch:         # adds a "Run workflow" button
 
 permissions:
@@ -39,7 +39,8 @@ jobs:
             concern: ['피부장벽', '여드름관리', 'skinbarrier', '수부지', '기미잡티', '홍조관리', 'acneproneskin', '건성피부', '민감성피부', '트러블진정', '지성피부', 'barrierrepair', '색소침착', '속건조', '슬로우에이징', '탄력관리', 'hyperpigmentationtreatment', 'darkspotcare', 'pih'],
           };
           const PER_TAG = 5;     // Morning: 3 of your creators, 5 videos each. Evening: 1 more creator, 1 hashtag and 5 comments. Fits the free $5.
-          const COMMENTS = 5;
+          // Every third evening is a white cast night: no new videos, 15 comments instead.
+          const COMMENTS = 5, CAST_NIGHT = 15;
           const KEEP = 90;       // videos to keep on the site
 
           // Videos that mention these stay off the site.
@@ -53,14 +54,14 @@ jobs:
 
           const token = process.env.APIFY_TOKEN;
           if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
-          const now = new Date(), day = Math.floor(now / 86400000), evening = now.getUTCHours() >= 18;
+          const now = new Date(), day = Math.floor(now / 86400000), evening = now.getUTCHours() >= 18, castNight = evening && day % 3 === 0;
           const group = {};
           const half = Math.floor(day / 2), g = day % 2 ? 'trend' : ['melanin', 'kbeauty', 'melanin', 'doctor', 'melanin', 'concern'][half % 6];
-          if (evening) group[TAGS[g][(g === 'trend' ? half : Math.floor(half / (g === 'melanin' ? 2 : 6))) % TAGS[g].length]] = g;
+          if (evening && !castNight) group[TAGS[g][(g === 'trend' ? half : Math.floor(half / (g === 'melanin' ? 2 : 6))) % TAGS[g].length]] = g;
           // Your creators come first. The list is read from "const WHO" in index.html, so you edit it in one place.
           const page = fs.existsSync('index.html') ? fs.readFileSync('index.html', 'utf8') : '';
           const WHO = [...(page.match(/const WHO=\[([\s\S]*?)\];/)?.[1] || '').matchAll(/\btt:'([\w.]+)'/g)].map(m => m[1]);
-          const creators = WHO.length ? [...new Set((evening ? [3] : [0, 1, 2]).map(n => WHO[(day * 4 + n) % WHO.length]))] : [];
+          const creators = WHO.length && !castNight ? [...new Set((evening ? [3] : [0, 1, 2]).map(n => WHO[(day * 4 + n) % WHO.length]))] : [];
           const tags = Object.keys(group);
           // Accounts that belong to a brand are promotion, so they stay out.
           const plain = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -118,12 +119,14 @@ jobs:
             if (pick) try {
               const NONE = /(\bno|zero|\b0|without( a| any)?|n.t (leave|have|get)( a| any)?|not leave( a| any)?|never (leaves|had)( a)?)\s*(white|gr[ae]y|purple|ashy)?[ -]*cast|cast[- ]?free|not ashy|(무|노) ?백탁|백탁(이|은|도|현상)? ?(이 )?(없|안|제로|x)/i;
               const CAST = /white ?cast|gr[ae]y cast|purple cast|leaves? a cast|ashy|chalky|백탁/i;
-              const c = await apify('tiktok-comments-scraper', COMMENTS * 0.005, { postURLs: [pick.url], commentsPerPost: COMMENTS, maxRepliesPerComment: 0 });
+              const TONE = /(dark|deep|brown|black|melanin|melanated|tan)[ -]*(er)?[ -]*(rich )?(skin|girl|women|woman|complexion|tone)|\bn[cw] ?[34-9]\d\b|\bwoc\b|\bpoc\b|까만 ?피부|어두운 ?피부/i;   // the person says they have brown or deep skin
+              const many = castNight ? CAST_NIGHT : COMMENTS;
+              const c = await apify('tiktok-comments-scraper', many * 0.005, { postURLs: [pick.url], commentsPerPost: many, maxRepliesPerComment: 0 });
               const BAD = /접촉성|피부염|뒤집|따가|따끔|화끈|자극|dermatitis|rash|burn|sting|irritat/i;   // a bad reaction comes before white cast
               const texts = c.map(x => String(x.text || '').replace(/@[\w.]+/g, '').trim().slice(0, 220)).filter(x => x.length > 11 && !x.includes('?') && !RISKY.test(x));
-              const add = texts.map(x => ({ text: x, said: NONE.test(x) ? 'none' : CAST.test(x) ? 'cast' : '', url: pick.url })).filter(x => x.said);
+              const add = texts.map(x => ({ text: x, said: NONE.test(x) ? 'none' : CAST.test(x) ? 'cast' : '', url: pick.url, ...(TONE.test(x) ? { deep: true } : {}) })).filter(x => x.said);
               said = [...add, ...said].slice(0, 60);
-              talk = [...texts.map(x => ({ text: x, url: pick.url, topic: BAD.test(x) ? 'irritation' : add.find(a => a.text === x)?.said || 'new' })), ...talk].slice(0, 150); read = [pick.id, ...read].slice(0, 200);
+              talk = [...texts.map(x => ({ text: x, url: pick.url, ...(TONE.test(x) ? { deep: true } : {}), topic: BAD.test(x) ? 'irritation' : add.find(a => a.text === x)?.said || 'new' })), ...talk].slice(0, 150); read = [pick.id, ...read].slice(0, 200);
               console.log(`Read ${c.length} comments. ${add.length} mention white cast.`);
             } catch (e) { console.log('Comments skipped: ' + e.message); }
           }
