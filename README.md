@@ -62,9 +62,9 @@ The matcher does not diagnose skin conditions.
 
 `.github/workflows/tiktok.yml` is a robot that runs twice a day.
 
-1. It asks Apify for new videos from Korean beauty, melanin-rich skin, doctor and skin concern hashtags. In the evening it also reads up to 10 comments on a sunscreen video and keeps the ones about white cast, without usernames.
+1. It asks Apify for new videos from the creators in the `WHO` list in `index.html`. It takes 3 creators a day, so each one gets a turn every 5 days. It also takes one hashtag each morning. In the evening it also reads up to 10 comments on a sunscreen video and keeps the ones about white cast, without usernames.
 2. It removes ads, off-topic videos and risky home remedies.
-3. It saves the links and captions in `videos.json`.
+3. It saves the links and captions in `videos.json`. A free Hugging Face model, `Xenova/opus-mt-ko-en`, translates Korean into English. The site shows English only.
 4. The page reads `videos.json` and shows the videos in TikTok's player.
 
 The Apify key lives in Settings, Secrets and variables, Actions, under the name `APIFY_TOKEN`. Never put the key in a file.
@@ -101,7 +101,7 @@ After the evening run, a Hugging Face model sorts new comments by topic: `Xenova
 
 ## The link checker
 
-`.github/workflows/links.yml` checks product links on the 3rd of each month. Open the run on the Actions tab to see the report. If an Amazon page is gone, the button on the site searches Amazon instead. It never changes `products.json`.
+`.github/workflows/links.yml` checks product links on the 3rd of each month. Open the run on the Actions tab to see the report. If an Amazon page is gone, the button on the site searches Amazon instead. It never changes `products.json`. It also asks TikTok if each account on the TikTok and who to follow tab still exists, and hides the ones that are gone.
 
 ## Sources
 
@@ -119,14 +119,14 @@ Do not copy photos from Amazon. Its rules allow them only through its Associates
 
 ## Who to follow
 
-Edit the `WHO` list for creators and the `BR` list for brands in `index.html`. Circles show initials. If a creator gives you permission to use a photo, add it to the `photos` folder as `creator` plus their TikTok name, such as `creator drjennyliu.jpg`.
+Edit the `WHO` list for creators and the `BR` list for brands in `index.html`. Leave out `tt` or `ig` and that button does not show. `shop` holds the stores in the Shop menu. Brand cards show the small logo from the brand's website. To use another logo, add it to the `photos` folder as `logo` plus the brand name, such as `logo anua.png`. Circles show initials. If a creator gives you permission to use a photo, add it to the `photos` folder as `creator` plus their TikTok name, such as `creator drjennyliu.jpg`.
 
 To choose the TikTok for a product, add a `video` line with its full TikTok address to that product in `products.json`.
 
 ## Miscu's Recommendations
 
-Your products and "My tip" notes are in `products.json`. The routine, the week and the dermatologist tips are near the words `ROUTE`, `mweek` and `DOC` in `index.html`. To use your own picture for a step, add it to the `photos` folder as `step cleanse.jpg`, `step tone.jpg`, `step treat.jpg`, `step soften.jpg` or `step protect.jpg`.
+Your products and "My tip" notes are in `products.json`. Each step in the routine opens Miscu's Products with the products whose `step` and `when` match. A step with no products is not clickable. The routine, the week and the dermatologist tips are near the words `ROUTE`, `mweek` and `DOC` in `index.html`. To use your own picture for a step, add it to the `photos` folder as `step cleanse.jpg`, `step tone.jpg`, `step treat.jpg`, `step soften.jpg` or `step protect.jpg`.
 
 ## Miscu's Products
 
-Cards are grouped by type or brand. The brand comes from the start of the product name. If a new brand has two or more words, add it to the `TWO` list in `index.html`.
+Cards are grouped by type or brand. Click a product to open its notes. `about`, `how` and `src` hold the brand's summary, directions and link. `note` holds Miscu's own words and shows on the yellow note. In `products.json`, `\n` in a note starts a new line. The first line shows in bold. `\n\n` starts a part that folds away. The brand comes from the start of the product name. If a new brand has two or more words, add it to the `TWO` list in `index.html`.

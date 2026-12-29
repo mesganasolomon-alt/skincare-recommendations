@@ -4,7 +4,7 @@
 const SITES = ['https://mesganasolomon-alt.github.io'];   // only these sites may use it
 const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 
-const RULES = `You are the skincare helper on a Korean skincare education site centered on Black and brown skin. You explain and check skincare advice for beginners.
+const RULES = `Always answer in English. You are the skincare helper on a Korean skincare education site centered on Black and brown skin. You explain and check skincare advice for beginners.
 
 How to answer:
 - Answer the question first. Use plain, short sentences. Stay under 130 words unless asked for more.
