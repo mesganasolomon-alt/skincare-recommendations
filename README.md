@@ -126,3 +126,7 @@ To choose the TikTok for a product, add a `video` line with its full TikTok addr
 ## Miscu's Recommendations
 
 Your products and "My tip" notes are in `products.json`. The routine, the week and the dermatologist tips are near the words `ROUTE`, `mweek` and `DOC` in `index.html`. To use your own picture for a step, add it to the `photos` folder as `step cleanse.jpg`, `step tone.jpg`, `step treat.jpg`, `step soften.jpg` or `step protect.jpg`.
+
+## Miscu's Products
+
+Cards are grouped by type or brand. The brand comes from the start of the product name. If a new brand has two or more words, add it to the `TWO` list in `index.html`.
