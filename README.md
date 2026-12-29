@@ -92,7 +92,9 @@ It runs on the Claude version of the page. Save a result there, then use "Copy f
 - `SP` holds the skin drawings. They are original. `TONES` holds the four skin tones, and the drawings change when someone picks a tone.
 - `PICS` says which drawing goes with which answer.
 - `PORE` holds the four pore types: name, what to use, why, and the goal it adds to the routine.
-- `PHOTO` holds the real photos, and `REAL` says which question shows them. They load only when someone opens the box.
+- `REALPIC` puts real skin photos on the answers. A number is a photo on Pexels. Delete a number to take that photo out. If none is left, the drawing shows.
+- Open `photo-check.html` to see every photo on one page.
+- `PHOTO` holds the medical photos, and `REAL` says which question shows them. They load only when someone opens the box.
 
 The real photos come from DermNet under CC BY-NC-ND 4.0. Keep the credit and the link. Do not crop them, edit them or cover the watermark. The licence covers non-commercial sites only. If this site ever earns money, take the photos out or ask DermNet first. Never use them to train AI.
 
@@ -186,9 +188,19 @@ The AI does not assume a skin tone. It asks 5 short questions first, and people 
 - `{s}` in a search, such as `acne {s} dermatologist`, turns into the person's words, such as `Black skin` or `fair skin`.
 - When you change `skin-ai-worker.js`, paste it into Cloudflare again and press Deploy. GitHub does not update Cloudflare.
 
+## The MVP toner
+
+`PADS` in `index.html` holds the MEDIHEAL pad colors, what each one is for and how often to use it. `PADNOTE` holds Miscu's note. `padFor` picks a color from the quiz. Add `"mvp": true` to any product in `products.json` to give it the MVP badge.
+
+Photos for the pads and the Korea cards come from the `photos` folder. Name the file after the product, such as `MEDIHEAL Madecassoside Blemish Pad.jpg`.
+
+## The retinol rule
+
+`RETRULE` in `index.html` holds the words. `RETIN` holds the product names that get the warning. It shows on product cards, the quiz routine, the calendar, picks outside the list and AI answers. Retinol can never land in a morning step.
+
 ## Live search and white cast checks
 
-- `skin-ai-worker.js` searches only TikTok videos by creators, about the person's issue. The creators in the `WHO` list come first. It throws out ads, brand accounts, shops and videos that never mention the issue. It cannot see view counts, so the 10,000 view rule applies only to the feed on the site. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
+- `skin-ai-worker.js` looks at 2 things for each question: up to 2 TikTok videos by creators, and advice pages from the health sites in `ADVICE`. The creators in the `WHO` list come first. It throws out ads, brand accounts, shops and videos that never mention the issue. It cannot see view counts, so the 10,000 view rule applies only to the feed on the site. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
 - Each question uses 2 of 1,000 free searches a month. When they run out, the AI still answers without live search.
 - `AD`, `BRANDISH` and `VIDEO` in the worker file decide which videos count.
 - The code counts the posts that mention a cast. The AI does not count them.

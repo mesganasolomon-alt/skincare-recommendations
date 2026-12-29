@@ -228,12 +228,12 @@
     ]
   },
   {
-    "id": "m-52",
+    "id": "m-52", "mvp": true,
     "kind": "miscu",
     "name": "MEDIHEAL Teatree Trouble Care Toner Pad",
     "cat": "Toners",
     "use": "Every day",
-    "note": "My dorm room hero 🏫💚\nSo good if you break out easily! If you live in a dorm with cloudy tap water, keep a jar on your desk. These really helped clear things up for me.\n🫧 Wash your face, then swipe one pad all over.\n😌 Got an angry spot? Leave a pad on it for about 10 minutes.\n⚠️ Tea tree can bother some skin, so test it on a small spot first.\n\n💧 Is cloudy water bad?\nMost of the time it's just tiny air bubbles, and those are harmless. Fill a clear glass and wait 1 to 2 minutes. If it clears from the bottom up, it's air. If it stays cloudy, looks yellow or brown, or leaves bits at the bottom, don't drink it and tell maintenance.",
+    "note": "Green was SO good for my breakouts! 💚 My MVP toner.\nMy dorm room hero 🏫💚\nSo good if you break out easily! If you live in a dorm with cloudy tap water, keep a jar on your desk. These really helped clear things up for me.\n🫧 Wash your face, then swipe one pad all over.\n😌 Got an angry spot? Leave a pad on it for about 10 minutes.\n⚠️ Tea tree can bother some skin, so test it on a small spot first.\n\n💧 Is cloudy water bad?\nMost of the time it's just tiny air bubbles, and those are harmless. Fill a clear glass and wait 1 to 2 minutes. If it clears from the bottom up, it's air. If it stays cloudy, looks yellow or brown, or leaves bits at the bottom, don't drink it and tell maintenance.",
     "url": "https://www.amazon.com/dp/B0BHV8XGG5",
     "step": "toner",
     "when": "both",
@@ -541,8 +541,8 @@
     "kind": "miscu",
     "name": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum",
     "cat": "Serums for texture and breakouts",
-    "use": "Whenever needed",
-    "note": "So good for breakouts that won't quit 🥹\nThis is my humid weather hero. Azelaic acid helps with pimples, redness and the marks they leave. Use it whenever your skin needs it.",
+    "use": "When you break out, or as a regular step",
+    "note": "So good for breakouts that won't quit 🥹\nI love it when I'm breaking out! When I see the start of a pimple, it takes it out before it gets bigger.\n📅 If you break out a lot, make it a regular part of your routine. Start with 1 or 2 times a week, then build up.\nIt's also my humid weather hero. Azelaic acid helps with pimples, redness and the marks they leave.",
     "url": "https://a.co/d/9IDL0C8",
     "step": "serum",
     "when": "both",
@@ -1065,7 +1065,7 @@
     "kind": "miscunote",
     "name": "",
     "cat": "Retinol",
-    "note": "Go slow, bestie 🐢✨\n🌙 Nights only! Sun can break retinol down, and retinol makes your skin more sensitive to the sun.\n📅 Start once a week. Then go to 2 nights, then 3.\n☀️ Wear sunscreen every morning after.\n💊 Prescription tretinoin is stronger and tends to work better. Ask a doctor or a licensed online clinic if it's right for you.",
+    "note": "This is that magic drug everyone talks about ✨\nUse it the right way and stick with it, and it can completely change your skin. Think months, not days.\nGo slow, bestie 🐢✨\n🌙 Nights only! Sun can break retinol down, and retinol makes your skin more sensitive to the sun.\n📅 Start once a week. Then go to 2 nights, then 3.\n☀️ Wear sunscreen every morning after.\n💊 Prescription tretinoin is stronger and tends to work better. Ask a doctor or a licensed online clinic if it's right for you.",
     "url": "",
     "concerns": []
   },
@@ -1127,7 +1127,7 @@
       "texture"
     ],
     "about": "A light, silky retinol serum for wrinkles, texture and radiance.",
-    "how": "Apply after cleansing. Start every other day, then build up. The brand allows morning use, with SPF 30 or higher.",
+    "how": "At night only, after cleansing. Start once a week, then build up. Use SPF 30 or higher every morning.",
     "src": [
       "RoC",
       "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1"
