@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:44:47.520Z",
+ "updated": "2026-12-31T20:36:29.550Z",
  "videos": [
   {
    "id": "7722532362172501249",
@@ -200,18 +200,6 @@
    "cards": []
   },
   {
-   "id": "7721975792606989599",
-   "url": "https://www.tiktok.com/@twesaplease/video/7721975792606989599",
-   "who": "@twesaplease",
-   "text": "hi im back w a skincare routine hope you enjoy \n\n#skincare #kbeauty #gurwm #nightroutine #korean ",
-   "plays": 110700,
-   "likes": 18300,
-   "date": "2026-12-22T04:10:09.000Z",
-   "tag": "skincare",
-   "kind": "routine",
-   "about": []
-  },
-  {
    "id": "7308475453021654318",
    "url": "https://www.tiktok.com/@dermguru/video/7308475453021654318",
    "who": "@dermguru",
@@ -222,9 +210,22 @@
    "date": "2023-12-03T20:57:37.000Z",
    "tag": "",
    "group": "creator",
+   "cards": [],
+   "script": "",
    "kind": "",
-   "about": [],
-   "cards": []
+   "about": []
+  },
+  {
+   "id": "7721975792606989599",
+   "url": "https://www.tiktok.com/@twesaplease/video/7721975792606989599",
+   "who": "@twesaplease",
+   "text": "hi im back w a skincare routine hope you enjoy \n\n#skincare #kbeauty #gurwm #nightroutine #korean ",
+   "plays": 110700,
+   "likes": 18300,
+   "date": "2026-12-22T04:10:09.000Z",
+   "tag": "skincare",
+   "kind": "routine",
+   "about": []
   },
   {
    "id": "7644909804372151559",
@@ -265,9 +266,10 @@
    "date": "2023-12-01T16:00:05.000Z",
    "tag": "",
    "group": "creator",
+   "cards": [],
+   "script": "",
    "kind": "",
-   "about": [],
-   "cards": []
+   "about": []
   },
   {
    "id": "7720215372615535878",
@@ -296,22 +298,10 @@
    "date": "2023-10-12T15:10:10.000Z",
    "tag": "",
    "group": "creator",
+   "cards": [],
+   "script": "",
    "kind": "review",
-   "about": [],
-   "cards": []
-  },
-  {
-   "id": "7714397874490019086",
-   "url": "https://www.tiktok.com/@imjamiestone/video/7714397874490019086",
-   "who": "@imjamiestone",
-   "text": "Hydration + glow this morning ✨ been trying skin flooding love it so far! If you're sensitive to niacinamide, keep in mind a few of these have it. If you're wondering about the copper peptides and vitamin C: the vitamin C I use is ascorbyl glucoside, a stable form, so it layers fine with copper peptides. \n\nProducts:\nPerricone MD Cold Plasma Plus+ The Essence\nnumbuzin No.9 NAD+ Toner\nTIRTIR Milk Skin Toner\nFemmue Lumière Vital C\nIOPE PDRN Caffeine Shot Serum\nTIRTIR Ceramic Milk Ampoule\nArencia PDRN Booster Shot\nBeauty of Joseon Dynasty Cream\nLa Roche-Posay Anthelios Glow SPF 35\n\n#skinflooding #",
-   "plays": 211200,
-   "likes": 11200,
-   "date": "2026-12-01T18:03:58.000Z",
-   "tag": "skincare",
-   "kind": "review",
-   "about": [],
-   "cards": []
+   "about": []
   },
   {
    "id": "7401511340105420074",
@@ -328,18 +318,15 @@
    "about": []
   },
   {
-   "id": "7724790712230808865",
-   "url": "https://www.tiktok.com/@thegoatfay/video/7724790712230808865",
-   "who": "@thegoatfay",
-   "text": "My morning glass skin routine for acne/ fungal acne , sensitive dry combo skin\\ud83e\\udef6\\ud83c\\udffc✨\n\n@Bioderma UK \\u0026 Ireland \n@NatraSanUK \n@TIRTIR Inc. toner\n@Dr.Althea UK vit c 63%\n@PURITO SEOUL oat calming gel \n@SKIN1004 US @SKIN1004 EU water sun spf \n@BIOSSANCE niacinamide squalene eye serum\n@rhode skin ribbon lippy\n#skincaretips #capcut ",
-   "plays": 18299,
-   "likes": 2174,
-   "comments": 29,
-   "date": "2026-12-29T18:13:21.000Z",
-   "tag": "blackgirlkoreanskincare",
-   "group": "melanin",
-   "script": "",
-   "kind": "routine",
+   "id": "7714397874490019086",
+   "url": "https://www.tiktok.com/@imjamiestone/video/7714397874490019086",
+   "who": "@imjamiestone",
+   "text": "Hydration + glow this morning ✨ been trying skin flooding love it so far! If you're sensitive to niacinamide, keep in mind a few of these have it. If you're wondering about the copper peptides and vitamin C: the vitamin C I use is ascorbyl glucoside, a stable form, so it layers fine with copper peptides. \n\nProducts:\nPerricone MD Cold Plasma Plus+ The Essence\nnumbuzin No.9 NAD+ Toner\nTIRTIR Milk Skin Toner\nFemmue Lumière Vital C\nIOPE PDRN Caffeine Shot Serum\nTIRTIR Ceramic Milk Ampoule\nArencia PDRN Booster Shot\nBeauty of Joseon Dynasty Cream\nLa Roche-Posay Anthelios Glow SPF 35\n\n#skinflooding #",
+   "plays": 211200,
+   "likes": 11200,
+   "date": "2026-12-01T18:03:58.000Z",
+   "tag": "skincare",
+   "kind": "review",
    "about": [],
    "cards": []
   },
@@ -359,6 +346,22 @@
    "about": []
   },
   {
+   "id": "7724790712230808865",
+   "url": "https://www.tiktok.com/@thegoatfay/video/7724790712230808865",
+   "who": "@thegoatfay",
+   "text": "My morning glass skin routine for acne/ fungal acne , sensitive dry combo skin\\ud83e\\udef6\\ud83c\\udffc✨\n\n@Bioderma UK \\u0026 Ireland \n@NatraSanUK \n@TIRTIR Inc. toner\n@Dr.Althea UK vit c 63%\n@PURITO SEOUL oat calming gel \n@SKIN1004 US @SKIN1004 EU water sun spf \n@BIOSSANCE niacinamide squalene eye serum\n@rhode skin ribbon lippy\n#skincaretips #capcut ",
+   "plays": 18299,
+   "likes": 2174,
+   "comments": 29,
+   "date": "2026-12-29T18:13:21.000Z",
+   "tag": "blackgirlkoreanskincare",
+   "group": "melanin",
+   "script": "",
+   "kind": "routine",
+   "about": [],
+   "cards": []
+  },
+  {
    "id": "7134790376518470954",
    "url": "https://www.tiktok.com/@drwhitneybowe/video/7134790376518470954",
    "who": "@drwhitneybowe",
@@ -369,7 +372,22 @@
    "date": "2022-08-22T19:50:39.000Z",
    "tag": "",
    "group": "creator",
+   "script": "",
    "kind": "review",
+   "about": []
+  },
+  {
+   "id": "7243836163755101483",
+   "url": "https://www.tiktok.com/@dermguru/video/7243836163755101483",
+   "who": "@dermguru",
+   "text": "The tea has been spilled ☕️ #Flying #FlightSkinCare #InFlightSkinCare #Tanning #SPFHacks #AirplaneSkinCare #Dermguru",
+   "plays": 12500000,
+   "likes": 1500000,
+   "comments": 3715,
+   "date": "2023-06-12T16:24:08.000Z",
+   "tag": "",
+   "group": "creator",
+   "kind": "routine",
    "about": []
   },
   {
@@ -388,18 +406,34 @@
    "cards": []
   },
   {
-   "id": "7243836163755101483",
-   "url": "https://www.tiktok.com/@dermguru/video/7243836163755101483",
-   "who": "@dermguru",
-   "text": "The tea has been spilled ☕️ #Flying #FlightSkinCare #InFlightSkinCare #Tanning #SPFHacks #AirplaneSkinCare #Dermguru",
-   "plays": 12500000,
-   "likes": 1500000,
-   "comments": 3715,
-   "date": "2023-06-12T16:24:08.000Z",
+   "id": "7339200599084338474",
+   "url": "https://www.tiktok.com/@dermatologysurgeon/video/7339200599084338474",
+   "who": "@dermatologysurgeon",
+   "text": "Studies have shown that spearmint tea has anti-androgen properties, making it a natural treatment option to help get rid of hormonal acne and hirsutism (excess facial hair). It can be used alone for improvement, or in combination with prescription treatments like spironolactone for best results. It may also help treat hormonal hair loss from PCOS. As a dermatologist, I recommend drinking 2-3 cups per day for benefits. #hormonalacne #acne #fyp  ",
+   "plays": 8300000,
+   "likes": 541400,
+   "comments": 1744,
+   "date": "2024-02-24T16:07:17.000Z",
    "tag": "",
    "group": "creator",
-   "kind": "routine",
-   "about": []
+   "kind": "",
+   "about": [],
+   "cards": []
+  },
+  {
+   "id": "7262904583482068270",
+   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
+   "who": "@drjennyliu",
+   "text": "And its not fancy. Jusr sunscreen, retinol, vit C, AHAs, and a good moisturizer!!! #sundamagefilter #skinfilter #sundamagedskin #dermatologist #healthyskinmonth #skincarehacks #skincaretiktok ",
+   "plays": 10200000,
+   "likes": 295500,
+   "comments": 501,
+   "date": "2023-08-03T01:39:14.000Z",
+   "tag": "",
+   "group": "creator",
+   "kind": "review",
+   "about": [],
+   "cards": []
   },
   {
    "id": "7716663526177230093",
@@ -431,33 +465,6 @@
    ]
   },
   {
-   "id": "7339200599084338474",
-   "url": "https://www.tiktok.com/@dermatologysurgeon/video/7339200599084338474",
-   "who": "@dermatologysurgeon",
-   "text": "Studies have shown that spearmint tea has anti-androgen properties, making it a natural treatment option to help get rid of hormonal acne and hirsutism (excess facial hair). It can be used alone for improvement, or in combination with prescription treatments like spironolactone for best results. It may also help treat hormonal hair loss from PCOS. As a dermatologist, I recommend drinking 2-3 cups per day for benefits. #hormonalacne #acne #fyp  ",
-   "plays": 8300000,
-   "likes": 541400,
-   "comments": 1744,
-   "date": "2024-02-24T16:07:17.000Z",
-   "tag": "",
-   "group": "creator",
-   "kind": "",
-   "about": [],
-   "cards": []
-  },
-  {
-   "id": "7262904583482068270",
-   "url": "https://www.tiktok.com/@drjennyliu/video/7262904583482068270",
-   "who": "@drjennyliu",
-   "text": "And its not fancy. Jusr sunscreen, retinol, vit C, AHAs, and a good moisturizer!!! #sundamagefilter #skinfilter #sundamagedskin #dermatologist #healthyskinmonth #skincarehacks #skincaretiktok ",
-   "plays": 10200000,
-   "likes": 295500,
-   "comments": 501,
-   "date": "2023-08-03T01:39:14.000Z",
-   "tag": "",
-   "group": "creator"
-  },
-  {
    "id": "7585497117276327175",
    "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
    "who": "@sunnyfromsunnybread",
@@ -468,7 +475,10 @@
    "date": "2025-12-19T09:23:01.000Z",
    "tag": "",
    "group": "creator",
-   "en": "I will tag the products so you guys can read their ingredients! But buy whatever that fits your budget. US centella toner and sunscreen. Really, yeah. US 345 cream."
+   "en": "I will tag the products so you guys can read their ingredients! But buy whatever that fits your budget. US centella toner and sunscreen. Really, yeah. US 345 cream.",
+   "kind": "review",
+   "about": [],
+   "cards": []
   },
   {
    "id": "7014198590838983941",
@@ -480,7 +490,11 @@
    "comments": 1292,
    "date": "2021-10-01T20:32:53.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "",
+   "about": [
+    "pores"
+   ]
   },
   {
    "id": "7718826289972383006",
@@ -493,7 +507,10 @@
    "date": "2026-12-13T16:28:31.000Z",
    "tag": "blackgirlkoreanskincare",
    "group": "melanin",
-   "script": "Okay, this is a question for all the black girls who do like K Beauty and like Doyan makeup. What are you guys using for your ego side? Because literally first of all, I have these lines and stuff here and I saw the tutorial for this girl who also has those lines and hers came out really well. But like they say that you're like the the shadow of the eye fat or the bottom of the eye fat is supposed to be the same color as your eyebrows. But I have black eyebrows and I use black for my eyebrows. But when I use black under my eyes, it looks like I have a black eye. And I'm at my wits end because like all of the Brown K Beauty creators are like lighter than me. Like the only one who's my shade is, is, um, T and T has natural eglot. If you look at her videos where she has no makeup on, she has a natural like eye fat. I don't. So I really need to know what are you guys using? Those of you who don't have natural eglot and those of you who are darker skin. Thank you."
+   "script": "Okay, this is a question for all the black girls who do like K Beauty and like Doyan makeup. What are you guys using for your ego side? Because literally first of all, I have these lines and stuff here and I saw the tutorial for this girl who also has those lines and hers came out really well. But like they say that you're like the the shadow of the eye fat or the bottom of the eye fat is supposed to be the same color as your eyebrows. But I have black eyebrows and I use black for my eyebrows. But when I use black under my eyes, it looks like I have a black eye. And I'm at my wits end because like all of the Brown K Beauty creators are like lighter than me. Like the only one who's my shade is, is, um, T and T has natural eglot. If you look at her videos where she has no makeup on, she has a natural like eye fat. I don't. So I really need to know what are you guys using? Those of you who don't have natural eglot and those of you who are darker skin. Thank you.",
+   "kind": "routine",
+   "about": [],
+   "cards": []
   },
   {
    "id": "7268429159859490094",
@@ -505,7 +522,9 @@
    "comments": 1279,
    "date": "2023-08-17T22:57:30.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "review",
+   "about": []
   },
   {
    "id": "7119120397613698350",
@@ -517,7 +536,9 @@
    "comments": 4061,
    "date": "2022-07-11T14:23:08.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "routine",
+   "about": []
   },
   {
    "id": "7115760811410345258",
@@ -529,7 +550,9 @@
    "comments": 2161,
    "date": "2022-07-02T13:06:20.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "advice",
+   "about": []
   },
   {
    "id": "7024143029145750831",
@@ -541,7 +564,9 @@
    "comments": 239,
    "date": "2021-10-28T15:42:33.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "",
+   "about": []
   },
   {
    "id": "7623171622895111437",
@@ -553,7 +578,25 @@
    "comments": 405,
    "date": "2026-03-30T21:59:38.000Z",
    "tag": "koreanskincareblackgirl",
-   "group": "melanin"
+   "group": "melanin",
+   "kind": "routine",
+   "about": []
+  },
+  {
+   "id": "7613394291947293983",
+   "url": "https://www.tiktok.com/@drjuliansass/video/7613394291947293983",
+   "who": "@drjuliansass",
+   "text": "Y'all I CANNOT be the only person mixing up these brands #skincare ",
+   "plays": 413000,
+   "likes": 67100,
+   "comments": 926,
+   "date": "2026-03-04T13:38:30.000Z",
+   "tag": "",
+   "group": "creator",
+   "script": "I can't be the only one who feels this way, but have you ever seen two brands where it feels like they're either copying each other or they're looking at each other's inspiration for each other? Cause the vibe is very similar and they're clearly going after the exact same customer, like they're long lost siblings or something. Cerave and Cetaphil, the ordinary and the inkey list, salt and stone and necessary, bioma and bubble. I mix up those two all the time. I just want to know if they launched at the same time, what the inspiration was, if they're looking at the same kind of trend documents. Or did one come first? Are they copying the other? I just think it's really funny when some of these brands very clearly are doing the same thing to the point where I get confused. Like I still can't tell Baume apart from bubble. If you paid me",
+   "kind": "",
+   "about": [],
+   "cards": []
   },
   {
    "id": "6974871580165868806",
@@ -565,7 +608,62 @@
    "comments": 2581,
    "date": "2021-06-17T21:04:03.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "review",
+   "about": []
+  },
+  {
+   "id": "7607607266409303309",
+   "url": "https://www.tiktok.com/@drjuliansass/video/7607607266409303309",
+   "who": "@drjuliansass",
+   "text": "@CeraVe has a new \"invisible\" mineral sunscreen... let's test it out #sunscreenreview ",
+   "plays": 161200,
+   "likes": 14700,
+   "comments": 178,
+   "date": "2026-02-17T09:00:00.000Z",
+   "tag": "",
+   "group": "creator",
+   "script": "Okay, but like do I have to review it? Do you know how many mineral sunscreens I've tried over the years and you think this one's gonna be different it's cause from L'oreal alright, let's see how it goes today we're gonna be reviewing the Cerave Invisible Mineral Sunscreen this is an SPF 50 mineral sunscreen with these filters I got my half teaspoon for face hairs and neck and let's see how it goes now for those of y'all who have been here for a while you know that I put absolutely zero stock and brands who say their mineral sunscreen has zero weight cast because zinc oxide and titanium dioxide are white powders but when the biggest beauty company on the planet says that they have a mineral sunscreen that has no white cast powered by their mineral technology I must figure out what's going on so this feels quite nice to be quite honest I also can't see myself right now do I look crazy? I actually don't know what I look like right now they don't have my glasses I can't see without my glasses we're just about done okay, alright, so that's how that looks immediately after application I don't know what I look like do I look crazy? Please tell me if I look crazy cause I I literally can't see myself right now okay, I'm gonna let this sit for 15 minutes and then we'll be right back and I'll see how I Look, haha. Well, I don't know about all that. Okay, so I can see myself quite clearly and I don't think this is invisible, just Point Blank period. To call this a no white cast is to put it plainly a bit of a stretch. Now, is this terrible? Absolutely not. I am not horrified and disgusted. Like there is a bit of a grayish sheen on my face, just Point Blank period. But I do that if you are like a touch lighter than me or below, then this will look fabulous on you. I don't look absolutely Casper the Ghost crazy. But if you are my shade and darker, this will not work great for you. So is this bad? No. Is it no white cast invisible and transparent also? No.",
+   "kind": "review",
+   "about": [
+    "pores",
+    "sun"
+   ],
+   "cards": [
+    {
+     "product": "CeraVe Invisible Mineral Sunscreen",
+     "for": "sun protection without white cast",
+     "how": "half teaspoon on face, hair, neck; apply now, wait 15 minutes",
+     "result": "grayish sheen, not invisible, white cast on medium/dark skin",
+     "tone": "",
+     "feeling": "mixed",
+     "cast": "cast"
+    }
+   ]
+  },
+  {
+   "id": "7509725423962590510",
+   "url": "https://www.tiktok.com/@drjuliansass/video/7509725423962590510",
+   "who": "@drjuliansass",
+   "text": "@tower28beauty I'm not angry, just disappointed. #sunscreen #sunscreenreview #sunscreenforblackpeople",
+   "plays": 327100,
+   "likes": 31700,
+   "comments": 592,
+   "date": "2025-05-29T08:00:00.000Z",
+   "tag": "",
+   "group": "creator",
+   "script": "Let's discuss Tower Twenty Eight's mineral sunscreen. Tower 28 sent over their new mineral sunscreens and you better believe I have some thoughts. Let's get to the good part first. So this has seals from the associations for psoriasis, rosacea and eczema. Tower Twenty Eight's whole thing is sensitive skin, so these seals are really expensive and quite tedious to get, particularly rosacea. So kudos to them for going through all of the work and time and money to get all of these sealed. But let's get into the elephant in the room. They have really hammered in throughout this entire campaign that this product has no white cast. And it's even on the PR box right there, clear as day. But here's the thing. White cast free mineral sunscreens don't exist. They will never exist. You have to apply a half a teaspoon for your face, your ears and your neck. Most of their marketing materials, those people are not doing that. It's that small swatch on the cheek or just generally under applying. Need roughly have a two student product in order to get the Protection on the label. And the part that frustrates me is that some black girl is gonna see all the advertising about this product and say, oh my god, they said I had no white cast. Buy it, they're gonna use it and then they're gonna end up looking like this. The texture is quite nice. The finish feels quite lovely. It's not Super greasy, it's not super heavy, but marketing this as no white cast in 2025 is so disappointing and just makes me feel so undervalued as a consumer. It makes me feel like these brands are saying, oh, we would rather lie than either put forth the effort to make different tints, different shades that might work better on deeper skin tones, and just say, hey, this product might not work if you have a deeper skin tone, and we apologize for that. If they would rather just lie than just be honest about the performance of their product, and it's just really, really frustrating to me. So texture great. It's probably gonna be great if you have sensitive skin, you have like, a light to medium skin tone. The no white casting, I. I mean, what else do I have to say? This is. This is a no. And I don't want you to think that I hate our 28 or that I'm attacking the brand or anything. Like, I have their lip balm right here. It's one of my all time favorites. But I just want us all to do better. Trust me. I get that mineral sunscreen is hard, but understand the limitations of the product that you're going to launch instead of having, like, performative inclusivity in your marketing, and then you have a bunch of disappointed black consumer. I don't know. Anyway, I hope they can update their marketing around this product and stop claiming It has no white cast because, I mean, clearly it does.",
+   "cards": [
+    {
+     "product": "Tower Twenty Eight mineral sunscreen",
+     "for": "white cast on deeper skin tones / sensitive skin",
+     "how": "half a teaspoon for face, ears, and neck each use",
+     "result": "still leaves white cast, disappointing",
+     "tone": "black",
+     "feeling": "disliked",
+     "cast": "cast"
+    }
+   ]
   },
   {
    "id": "6941133068451187973",
@@ -578,10 +676,95 @@
    "date": "2021-03-18T23:01:23.000Z",
    "tag": "",
    "group": "creator"
+  },
+  {
+   "id": "7538498844691139854",
+   "url": "https://www.tiktok.com/@drjuliansass/video/7538498844691139854",
+   "who": "@drjuliansass",
+   "text": "If you're just using vitamin C for brightening and not getting the results you want, it's not your fault. Outside of sunscreen, you also need targeted brightening products and here's some I think do the trick!\n@cyspera_us Intensive Pigment Corrector, @motherscience Molecular Hero Serum, @sachiskinofficial Triphala Pigmentation Corrector, @niod Re: Pigment, @cipherskincareNight Shift, @skinrocks The Hyperpigmentation Serum #darkspots #skincare #vitaminC",
+   "plays": 226500,
+   "likes": 15600,
+   "comments": 265,
+   "date": "2025-08-20T08:00:00.000Z",
+   "tag": "",
+   "group": "creator",
+   "script": "Can I be really honest with y'all? I don't love vitamin C for brightening, especially if you're black. And this is not because it does not work, but it just doesn't have the oomph for that a lot of people's skin needs. Vitamin C only helps with one step of the extremely complicated process that creates melanin in the skin and that is inhibiting tyrosines, which is a key enzyme that you need for this whole process to work. So what do you actually want in a product? You want a product that takes a multifaceted approach and ideally it contains several actives to tackle different steps within this process. I'm gonna give you a list of ones that I like and these all have multiple actives or a few actives that do multiple things. My favorite intense, really strong product is the Intensive Pigment Corrector from SISPA. This is by far my favorite and has given me the most transformative results but it's annoying to use because a, it's smells bad and b, you have to use it like a mask but on like dirty skin before you wash your face. My favorite daily use product is the Molecular Hero Serum from Mother Science. I've worked with some of the people behind the science with this product and the results from their clinical studies are absolutely insane. Some others that I really enjoy are the Trufala Pigmentation Corrector from Sachi, Skin Repigment from NIOD, Night Shift from Cypa Skincare. And a new launch, the hyperpigmentation Serum from Skin Rocks. But be warned, this also smells a little bit funky. If you have any questions about dark spots or any favorite products that you really like, let me know in the comments.",
+   "cards": [
+    {
+     "product": "SISPA Intensive Pigment Corrector",
+     "for": "dark spots / hyperpigmentation",
+     "how": "apply on dirty skin like a mask before washing, occasional",
+     "result": "most transformative results",
+     "tone": "black",
+     "feeling": "liked",
+     "cast": ""
+    },
+    {
+     "product": "Mother Science Molecular Hero Serum",
+     "for": "dark spots / hyperpigmentation",
+     "how": "daily use",
+     "result": "insane clinical results",
+     "tone": "black",
+     "feeling": "liked",
+     "cast": ""
+    },
+    {
+     "product": "Sachi Triphala Pigmentation Corrector",
+     "for": "dark spots / hyperpigmentation",
+     "how": "",
+     "result": "",
+     "tone": "black",
+     "feeling": "liked",
+     "cast": ""
+    },
+    {
+     "product": "NIOD Re: Pigment",
+     "for": "dark spots / hyperpigmentation",
+     "how": "",
+     "result": "",
+     "tone": "black",
+     "feeling": "liked",
+     "cast": ""
+    },
+    {
+     "product": "Cypa Skincare Night Shift",
+     "for": "dark spots / hyperpigmentation",
+     "how": "",
+     "result": "",
+     "tone": "black",
+     "feeling": "liked",
+     "cast": ""
+    }
+   ]
   }
  ],
  "said": [],
  "talk": [
+  {
+   "text": "i have acne scars💔",
+   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
+   "topic": "works"
+  },
+  {
+   "text": "I would give my pinky toe for clear skin",
+   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
+   "topic": "unsure"
+  },
+  {
+   "text": "Mine is this bad😔",
+   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
+   "topic": "works"
+  },
+  {
+   "text": "Teenage never worry about acne",
+   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
+   "topic": "unsure"
+  },
+  {
+   "text": "Can someone pls give me a skincare routine with products If I’m a young teen and have this type of acne (not my pic btw) also I kind of have sensitive skin",
+   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
+   "topic": "works"
+  },
   {
    "text": "No skin benefits could ever make me wear a skincare face mask in public 😅😅😅",
    "url": "https://www.tiktok.com/@dermguru/video/7243836163755101483",
@@ -664,6 +847,7 @@
   }
  ],
  "read": [
+  "7585497117276327175",
   "7243836163755101483",
   "7262904583482068270",
   "7699024351441456390"
@@ -675,7 +859,8 @@
   "drjennyliu",
   "dermguru",
   "drwhitneybowe",
-  "dermatologysurgeon"
+  "dermatologysurgeon",
+  "drjuliansass"
  ],
  "turn": 1
 }
