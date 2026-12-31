@@ -25,7 +25,7 @@ jobs:
           import fs from 'node:fs';
           const token = process.env.APIFY_TOKEN;
           if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
-          const BATCH = 10;     // products per request
+          const BATCH = 10;     // Amazon products to check in one month. Each month takes the next 10, so all of them get a turn and your free credit lasts.
 
           const products = JSON.parse(fs.readFileSync('products.json', 'utf8')).filter(p => p.id && p.url && !p.url.includes('/s?'));
           const asinOf = u => (String(u).match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/) || [])[1] || '';
@@ -57,8 +57,12 @@ jobs:
             } catch (e) { console.log(p.name, 'could not be opened:', e.message); }
           }
 
-          for (let i = 0; i < jobs.length; i += BATCH) {
-            const set = jobs.slice(i, i + BATCH), max = (set.length * 0.005 + 0.01).toFixed(3);
+          // Products that are not checked this month keep their last result.
+          let before = {}; try { before = JSON.parse(fs.readFileSync('links.json', 'utf8')).items || {}; } catch {}
+          for (const j of jobs) { const o = before[j.id]; if (o && o.asin === j.asin && o.name === j.name) Object.assign(out[j.id], o); }
+          const age = j => out[j.id].tested || '', turn = [...jobs].sort((a, b) => age(a).localeCompare(age(b)));   // the oldest check goes first
+          for (const set of turn.length ? [turn.slice(0, BATCH)] : []) {
+            const max = 0.5;   // the lowest limit Apify takes. Ten products should cost much less.
             try {
               const r = await fetch(`https://api.apify.com/v2/acts/junglee~amazon-crawler/run-sync-get-dataset-items?timeout=280&maxTotalChargeUsd=${max}`, {
                 method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` },
@@ -69,6 +73,7 @@ jobs:
               for (const j of set) {
                 const row = rows.find(x => x.asin === j.asin || x.originalAsin === j.asin) || rows.find(x => JSON.stringify([x.url, x.input, x.startUrl, x.loadedUrl]).includes(j.asin)), o = out[j.id];
                 if (!row) continue;
+                o.tested = new Date().toISOString().slice(0, 10);
                 if (row.error || !row.title) { if (/not.?found|404|does.?not.?exist/i.test(JSON.stringify([row.error, row.errorDescription, row.message]))) o.state = 'gone'; continue; }
                 o.title = String(row.title).slice(0, 160);
                 o.state = !sameProduct(j.name, row.title) ? 'different' : row.inStock === false ? 'out' : row.inStock === true ? 'ok' : 'unknown';
@@ -216,4 +221,3 @@ jobs:
           git commit -m "Check product links"
           git pull --rebase
           git push
-
