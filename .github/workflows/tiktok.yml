@@ -71,8 +71,15 @@ jobs:
 
           // max stops one request from spending more than planned.
           const apify = async (robot, max, input) => {
-            const go = () => fetch(`https://api.apify.com/v2/acts/clockworks~${robot}/run-sync-get-dataset-items?timeout=290&maxTotalChargeUsd=${max.toFixed(3)}`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` }, body: JSON.stringify(input) });
+            let cap = max;
+            const go = () => fetch(`https://api.apify.com/v2/acts/clockworks~${robot}/run-sync-get-dataset-items?timeout=290&maxTotalChargeUsd=${cap.toFixed(3)}`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` }, body: JSON.stringify(input) });
             let r = await go();
+            // Each Apify tool sets its own lowest spending limit, and it can change. If ours is too low, use theirs, up to $0.60.
+            // This limit is only a ceiling. The number of videos we ask for decides the real cost.
+            if (r.status === 400) {
+              const t = await r.text(), least = Number(t.match(/allowed minimum of \$([\d.]+\d)/)?.[1]);
+              if (/charge-usd-below-minimum/.test(t) && least > 0 && least <= 0.6) { cap = least; console.log(`Apify wants a limit of at least $${least}. Trying again.`); r = await go(); } else throw new Error(`Apify said 400. ${t.slice(0, 300)}`);
+            }
             // A short outage gets one more try after 20 seconds.
             if (r.status === 429 || r.status >= 500) { console.log(`Apify said ${r.status}. Trying once more.`); await new Promise(s => setTimeout(s, 20000)); r = await go(); }
             if (!r.ok) {
