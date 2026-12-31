@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "key = main ingredients the brand or store names, not a full list. price, size and ingredients stay null until someone checks them.",
  "items": {
   "m-04": {
@@ -14,18 +14,23 @@
     "https://roundlab.com/products/1025-dokdo-cleanser"
    ],
    "price": {
-    "usd": 17.0,
+    "usd": 17,
     "store": "Round Lab",
     "url": "https://roundlab.com/products/1025-dokdo-cleanser",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": null,
-   "ingredients": null,
+   "ingredients": "Water, Sodium Cocoyl Isethionate, Glycerin, Sodium Methyl Cocoyl Taurate, Coco-Betaine, Potassium Cocoyl Glycinate, Potassium Benzoate, Sodium Chloride, Polyquaternium-67, Potassium Cocoate, Citric Acid, Fructooligosaccharides, Saccharide Hydrolysate, Disodium EDTA, Pullulan, 1,2-Hexanediol, Allantoin, Panthenol, Sea Water, Sodium Acetate, Butylene Glycol, Chamomilla Recutita (Matricaria) Flower Oil, Caprylic/Capric Triglyceride, Beta-Glucan, Phosphatidylcholine, Hyaluronic Acid, Ethylhexylglycerin, Ceramide NP, Glycine, Hydrolyzed Hyaluronic Acid, Glutamic Acid, Serine, Sodium Hyaluronate, Lysine, Alanine, Arginine, Threonine, Proline",
    "scent": [
     "no",
     "Round Lab page",
     "https://roundlab.com/products/1025-dokdo-cleanser"
-   ]
+   ],
+   "ingredientsFrom": [
+    "Round Lab",
+    "https://roundlab.com/products/1025-dokdo-cleanser"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-05": {
    "brandFrom": "United States",
@@ -51,12 +56,17 @@
     "amount": 237,
     "unit": "ml"
    },
-   "ingredients": null,
+   "ingredients": "Aqua/Water/Eau, Cocamidopropyl Hydroxysultaine, Glycerin, Sodium Lauroyl Sarcosinate, Niacinamide, Gluconolactone, Peg-150 Pentaerythrityl Tetrastearate, Sodium Methyl Cocoyl Taurate, Zea Mays Oil/Corn Oil, Ceramide NP, Ceramide AP, Ceramide EOP, Carbomer, Calcium Gluconate, Sodium Chloride, Salicylic Acid, Sodium Benzoate, Sodium Lauroyl Lactylate, Cholecalciferol, Cholesterol, Phenoxyethanol, Disodium Edta, Tetrasodium Edta, Hydrolyzed Hyaluronic Acid, Phytosphingosine, Xanthan Gum, Ethylhexylglycerin",
    "scent": [
     "no",
     "CeraVe page",
     "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
-   ]
+   ],
+   "ingredientsFrom": [
+    "cerave.com",
+    "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-06": {
    "brandFrom": "France",
@@ -88,13 +98,18 @@
     "usd": 20.9,
     "store": "celimax",
     "url": "https://celimax.com/products/celimax-the-real-noni-acne-bubble-cleanser-155ml",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 155,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Noni Fruit Extract, Cocamidopropyl Betaine, Water, Butylene Glycol, Glycerin, Potassium Cocoyl Glycinate, Lauramide Dea, Sodium Chloride, Disodium Cocoamphodiacetate, Sodium Cocoyl Glutamate, Panthenol, 1,2-Hexanediol, Methylpropanediol, Allantoin, Salicylic Acid, Caprylyl Glycol, Sodium Benzoate, Dipotassium Glycyrrhizate, Rosemary Leaf Oil, Camellia Sinensis Leaf Extract, Centella Asiatica Leaf Extract, Cladosiphon Okamuranus Extract, Decyl Glucoside, Buteth-3, Piroctone Olamine, Disodium EDTA, Citric Acid, Melia Azadirachta Leaf Extract, Coffea Arabica Seed Extract, Sodium Benzotriazolyl Butylphenol Sulfonate, Melia Azadirachta Flower Extract, Prunus Mume Fruit Extract, Honeysuckle Flower Extract, Scutellaria Baicalensis Root Extract, Bergamot Leaf Extract, Pinus Densiflora Leaf Extract, Tributyl Citrate, Cocoa Extract, Dextrin, Pinus Palustris Leaf Extract, Ulmus Davidiana Root Extract, Evening Primrose Flower Extract, Pueraria Lobata Root Extract",
+   "ingredientsFrom": [
+    "celimax",
+    "https://celimax.com/products/celimax-the-real-noni-acne-bubble-cleanser-155ml"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-53": {
    "brandFrom": "South Korea",
@@ -127,16 +142,28 @@
     "https://tirtir.global/products/milk-skin-toner"
    ],
    "price": {
-    "usd": 25.0,
+    "usd": 3.5,
     "store": "TIRTIR",
     "url": "https://tirtir.global/products/milk-skin-toner",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 150,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Aqua/Water/Eau, Glycerin, Butylene Glycol, Niacinamide, Anthemis Nobilis (Chamomile) Flower Extract, Styrene/VP Copolymer, 1,2-Hexanediol, Caprylyl Glycol, Oryza Sativa (Rice) Bran Extract, Hamamelis Virginiana (Witch Hazel) Extract, Allantoin, Panthenol, Betaine, Sodium PCA, Adenosine, Disodium EDTA, Sodium Dodoxynol-40 Sulfate, Arginine, Sodium Hyaluronate, Carbomer, Illicium Verum (Anise) Fruit Extract, Alchemilla Vulgaris Extract, Amaranthus Caudatus Seed Extract, Cynara Scolymus (Artichoke) Leaf Extract, Avena Sativa (Oat) Kernel Extract, Olea Europaea (Olive) Leaf Extract, Chamomilla Recutita (Matricaria) Flower Extract, Mentha Piperita (Peppermint) Leaf Extract, Sambucus Nigra Flower Extract, Rosmarinus Officinalis (Rosemary) Leaf Extract, Ulmus Davidiana Root Extract, Camellia Sinensis Leaf Extract, Centella Asiatica Extract, Glycyrrhiza Glabra (Licorice) Root Extract, Veronica Officinalis Extract, Scutellaria Baicalensis Root Extract, Polygonum Cuspidatum Root Extract, Beta-Glucan, Sorbic Acid, Chamaecyparis Obtusa Leaf Extract, Ceramide NP, Laminaria Japonica Extract, Copper Tripeptide-1, Acetyl Hexapeptide-8",
+   "ingredientsFrom": [
+    "TIRTIR",
+    "https://tirtir.global/products/milk-skin-toner"
+   ],
+   "priceHistory": [
+    {
+     "usd": 25,
+     "store": "TIRTIR",
+     "checked": "2026-12-30"
+    }
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-10": {
    "brandFrom": "South Korea",
@@ -150,21 +177,26 @@
     "https://anua.com/products/heartleaf-77-soothing-toner"
    ],
    "price": {
-    "usd": 23.0,
+    "usd": 23,
     "store": "Anua",
     "url": "https://anua.com/products/heartleaf-77-soothing-toner",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 250,
     "unit": "ml"
    },
-   "ingredients": null,
+   "ingredients": "Houttuynia Cordata Flower/Leaf/Stem Water, Water, 1,2-Hexanediol, Glycerin, Betaine, Butylene Glycol, Isopentyldiol, Panthenol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Disodium EDTA, Tromethamine, Centella Asiatica Extract, Arctium Lappa Root Extract, Phellinus Linteus Extract, Portulaca Oleracea Extract, Chamomilla Recutita (Matricaria) Flower Extract, Vitex Agnus-Castus Extract, Sodium Hyaluronate, Hydroxypropyltrimonium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Potassium Hyaluronate",
    "scent": [
     "no",
     "Anua page",
     "https://anua.com/products/heartleaf-77-soothing-toner"
-   ]
+   ],
+   "ingredientsFrom": [
+    "Anua",
+    "https://anua.com/products/heartleaf-77-soothing-toner"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-11": {
    "brandFrom": "South Korea",
@@ -177,9 +209,19 @@
     "YesStyle",
     "https://www.yesstyle.com/en/isntree-hyaluronic-acid-toner-200ml/info.html/pid.1113252153"
    ],
-   "price": null,
+   "price": {
+    "usd": 12.35,
+    "store": "yesstyle.com",
+    "url": "https://www.yesstyle.com/en/isntree-hyaluronic-acid-toner-200ml/info.html/pid.1113252153",
+    "checked": "2026-12-31"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Water, Propanediol, 1,2-Hexanediol, Sodium Hyaluronate, Trehalose, Sodium PCA, Glycerin, Hyaluronic Acid, Aloe Barbadensis Leaf Extract, Althaea Rosea Root Extract, Betula Alba Juice, Portulaca Oleracea Extract, Hydrolyzed Sodium Hyaluronate, Beta-Glucan, Panthenol, Pantylene Glycol, Caprylyl Glycol, Butylene Glycol",
+   "ingredientsFrom": [
+    "yesstyle.com",
+    "https://www.yesstyle.com/en/isntree-hyaluronic-acid-toner-200ml/info.html/pid.1113252153"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-12": {
    "brandFrom": "South Korea",
@@ -195,14 +237,18 @@
     "usd": 20.89,
     "store": "EQQUALBERRY",
     "url": "https://eqqualberryglobal.com/products/swimming-pool-toner-300ml",
-    "checked": "2026-12-30",
-    "stock": "out"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 300,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Aqua/Water/Eau, Butylene Glycol, Glycerin, Propanediol, 1,2-Hexanediol, Protease, Betaine, Panthenol, Xanthan Gum, Allantoin, Euterpe Oleracea Fruit Extract, Styrene/VP Copolymer, Pentylene Glycol, Vaccinium Macrocarpon (Cranberry) Fruit Extract, Sambucus Nigra Fruit Extract, Sodium Hyaluronate, Rubus Fruticosus (Blackberry) Fruit Extract, Beta-Glucan, Vaccinium Angustifolium (Blueberry) Fruit Extract, Rubus Idaeus (Raspberry) Fruit Extract, Caprylyl Glycol, Fructan",
+   "ingredientsFrom": [
+    "EQQUALBERRY",
+    "https://eqqualberryglobal.com/products/swimming-pool-toner-300ml"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-13": {
    "brandFrom": "South Korea",
@@ -230,9 +276,20 @@
     "Kiokii",
     "https://kiokii.com/en-us/products/teatree-trouble-pad"
    ],
-   "price": null,
+   "price": {
+    "usd": 20.39,
+    "store": "kiokii.com",
+    "url": "https://kiokii.com/en-us/products/teatree-trouble-pad",
+    "checked": "2026-12-31",
+    "stock": "out"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Water, Butylene Glycol, Methylpropanediol, 1,2-Hexanediol, Hydroxyacetophenone, Melaleuca Alternifolia (Tea Tree) Leaf Water, Lactobacillus Ferment, Dipotassium Glycyrrhizate, Sodium Citrate, Allantoin, Octyldodeceth-16, Glycerin, Citric Acid, Disodium EDTA, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Hydrogenated Lecithin, Melaleuca Alternifolia (Tea Tree) Leaf Extract, Melaleuca Alternifolia (Tea Tree) Extract, Mangifera Indica (Mango) Fruit Extract",
+   "ingredientsFrom": [
+    "kiokii.com",
+    "https://kiokii.com/en-us/products/teatree-trouble-pad"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-15": {
    "brandFrom": "United States",
@@ -246,7 +303,12 @@
     "Paula's Choice",
     "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201-2010.html"
    ],
-   "price": null,
+   "price": {
+    "usd": 37,
+    "store": "paulaschoice.com",
+    "url": "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201-2010.html",
+    "checked": "2026-12-31"
+   },
    "size": null,
    "ingredients": null
   },
@@ -260,9 +322,20 @@
     "Soko Glam",
     "https://sokoglam.com/products/celimax-the-real-noni-moisture-balancing-toner"
    ],
-   "price": null,
+   "price": {
+    "usd": 25,
+    "store": "sokoglam.com",
+    "url": "https://sokoglam.com/products/celimax-the-real-noni-moisture-balancing-toner",
+    "checked": "2026-12-31",
+    "stock": "out"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Water, Butylene Glycol, 1,2-Hexanediol, Hydroxyethyl Urea, Morinda Citrifolia Fruit Extract, Propanediol, Chlorphenesin, C12-14 Alketh-12, Glycine, Betaine, Serine, Glutamic Acid, Allantoin, Disodium EDTA, Aspartic Acid, Melia Azadirachta Leaf Extract, Leucine, Alanine, Lysine, Rosmarinus Officinalis (Rosemary) Leaf Oil, Arginine, Tyrosine, Phenylalanine, Proline, Threonine, Valine, Isoleucine, Melia Azadirachta Flower Extract, Histidine, Theobroma Cacao (Cocoa) Seed Extract, Cysteine, Methionine, Dextrin, Caprylic/Capric Triglyceride, Morinda Citrifolia Seed Oil",
+   "ingredientsFrom": [
+    "sokoglam.com",
+    "https://sokoglam.com/products/celimax-the-real-noni-moisture-balancing-toner"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-18": {
    "brandFrom": "South Korea",
@@ -293,16 +366,21 @@
     "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum"
    ],
    "price": {
-    "usd": 26.0,
+    "usd": 26,
     "store": "numbuzin",
     "url": "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 30,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Water, Butylene Glycol, Niacinamide, Panthenol, Tranexamic Acid, 1,2-Hexanediol, Neopentyl Glycol Dicaprate, Caprylic/Capric Triglyceride, Sorbitol, Vaccinium Vitis-Idaea Fruit Extract, Behenyl Alcohol, Pentylene Glycol, Glycerin, Chondrus Crispus Extract, Butyrospermum Parkii (Shea) Butter, 3-O-Ethyl Ascorbic Acid, Saccharum Officinarum (Sugarcane) Extract, Carbomer, Alpha-Arbutin, Bisabolol, Tromethamine, Ethylhexylglycerin, Bifida Ferment Lysate, Adenosine, Hydrogenated Lecithin, Allantoin, Sodium Hyaluronate, Xanthan Gum, Glutathione, Disodium EDTA, Melia Azadirachta Flower Extract, Ocimum Sanctum Leaf Extract, Melia Azadirachta Leaf Extract, Ceramide NP, Curcuma Longa (Turmeric) Root Extract, Corallina Officinalis Extract, Beta-Glucan, Dipotassium Glycyrrhizate, Tocopherol, Ascorbic Acid, Ascorbyl Glucoside, Tocopheryl Acetate, Hydroxypropyl Cyclodextrin, Ubiquinone, Thioctic Acid, Tremella Fuciformis (Mushroom) Extract, Potassium Hydroxide",
+   "ingredientsFrom": [
+    "numbuzin",
+    "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-20": {
    "brandFrom": "South Korea",
@@ -316,9 +394,19 @@
     "EQQUALBERRY",
     "https://eqqualberryglobal.com/products/vitamin-illuminating-serum"
    ],
-   "price": null,
+   "price": {
+    "usd": 21.24,
+    "store": "eqqualberryglobal.com",
+    "url": "https://eqqualberryglobal.com/products/vitamin-illuminating-serum",
+    "checked": "2026-12-31"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Malpighia Glabra (Acerola) Fruit Water(400,000ppm), Aqua/Water/Eau, Butylene Glycol, Glycerin, Cetyl Ethylhexanoate, Niacinamide(40,000ppm), 1,2-Hexanediol, Arbutin, Hydrogenated Lecithin, Pentaerythrityl Tetrabehenate, Diethoxyethyl Succinate, Betaine, Ceramide NP, Hydroxyethyl Urea, Caprylic/Capric Triglyceride, Melia Azadirachta Leaf Extract, Cetearyl Alcohol, Squalane, Melia Azadirachta Flower Extract, Panthenol(2,940ppm), Curcuma Longa (Turmeric) Root Extract, Tocopherol(2,000ppm), Carbomer, Butyrospermum Parkii (Shea) Butter, Tromethamine, Xanthan Gum, Allantoin, Ethylhexylglycerin, 2,3-Butanediol, Ocimum Sanctum Leaf Extract, Disodium EDTA, Sodium Hyaluronate, Sodium Carboxymethyl Beta-Glucan, Corallina Officinalis Extract, Malpighia Glabra (Acerola) Fruit Extract, Glyceryl Stearate, Hydrolyzed Hyaluronic Acid, Hydrolyzed Sodium Hyaluronate, Hyaluronic Acid, Hydroxypropyltrimonium Hyaluronate, Potassium Hyaluronate, Rubus Fruticosus (Blackberry) Fruit Extract, Vaccinium Macrocarpon (Cranberry) Fruit Extract, Vaccinium Angustifolium (Blueberry) Fruit Extract, Rubus Idaeus (Raspberry) Fruit Extract, Sambucus Nigra Fruit Extract, Ceramide NS, Ceramide AS, Ceramide AP, Cholesterol, Ferulic Acid, Glutathione, Tranexamic Acid, Adenosine, 3-O-Ethyl Ascorbic Acid(10ppm), Pentylene Glycol, Sodium Hyaluronate Crosspolymer, Sodium Acetylated Hyaluronate, Ceramide EOP",
+   "ingredientsFrom": [
+    "eqqualberryglobal.com",
+    "https://eqqualberryglobal.com/products/vitamin-illuminating-serum"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-22": {
    "brandFrom": "South Korea",
@@ -338,16 +426,21 @@
     "https://torriden.us/products/dive-in-serum"
    ],
    "price": {
-    "usd": 24.0,
+    "usd": 24,
     "store": "Torriden",
     "url": "https://torriden.us/products/dive-in-serum",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 50,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Water, Butylene Glycol, Glycerin, Dipropylene Glycol, 1,2-Hexanediol, Panthenol, Sodium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Allantoin, Trehalose, Betaine, Propanediol, Portulaca Oleracea Extract, Hamamelis Virginiana (Witch Hazel) Leaf Extract, Madecassoside, Madecassic Acid, Ceramide NP, Beta-Glucan, Malachite Extract, Cholesterol, Pentylene Glycol, Glyceryl Acrylate/Acrylic Acid Copolymer, PVM/MA Copolymer, Polyglyceryl-10 Laurate, Xanthan Gum, Tromethamine, Carbomer, Ethylhexylglycerin, Scutellaria Baicalensis Root Extract, Paeonia Suffruticosa Root Extract",
+   "ingredientsFrom": [
+    "Torriden",
+    "https://torriden.us/products/dive-in-serum"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-23": {
    "brandFrom": "South Korea",
@@ -377,16 +470,21 @@
     "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"
    ],
    "price": {
-    "usd": 6.0,
+    "usd": 6,
     "store": "The Ordinary",
     "url": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 30,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Aqua (Water), Niacinamide, Pentylene Glycol, Zinc PCA, Dimethyl Isosorbide, Tamarindus Indica Seed Gum, Xanthan Gum, Isoceteth-20, Ethoxydiglycol, Phenoxyethanol, Chlorphenesin.",
+   "ingredientsFrom": [
+    "The Ordinary",
+    "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-26": {
    "brandFrom": "South Korea",
@@ -447,9 +545,19 @@
     "numbuzin",
     "https://us.numbuzin.com/products/no-3-skin-softening-serum-1"
    ],
-   "price": null,
+   "price": {
+    "usd": 14,
+    "store": "numbuzin.com",
+    "url": "https://us.numbuzin.com/products/no-3-skin-softening-serum-1",
+    "checked": "2026-12-31"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Bifida Ferment Lysate, Galactomyces Ferment Filtrate, Butylene Glycol, Methyl Gluceth-20, Water, Niacinamide, PEG-90, 1,2-Hexanediol, Glycerin, Squalane, Alteromonas Ferment Extract, Silk Extract, Goat Milk Extract, Sodium Hyaluronate, Panthenol, Adenosine, Glycereth-26, Xanthan Gum, Polyglyceryl-3 Distearate, Glyceryl Stearate SE, Glyceryl Stearate Citrate, Polyglyceryl-3 Methylglucose Distearate, Carbomer, Tromethamine, Ethylhexylglycerin, Caprylyl Glycol, TROPOLONE, Disodium EDTA",
+   "ingredientsFrom": [
+    "numbuzin.com",
+    "https://us.numbuzin.com/products/no-3-skin-softening-serum-1"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-30": {
    "brandFrom": "South Korea",
@@ -470,16 +578,21 @@
     "https://anua.com/products/azelaic-acid-10-hyaluron-redness-soothing-serum"
    ],
    "price": {
-    "usd": 22.0,
+    "usd": 22,
     "store": "Ulta",
     "url": "https://www.ulta.com/p/azelaic-acid-10-hyaluron-redness-soothing-serum-pimprod2049597",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 30,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Water, Azelaic Acid, Propylene Glycol, Sodium Hydroxide, Dipropylene Glycol, 1,2 Hexanediol, Panthenol, Hydroxyethylcellulose, Betaine Salicylate, Glycerin, Biosaccharide Gum 1, Ethylhexylglycerin, Allantoin, Dipotassium Glycyrrhizate, Melia Azadirachta Leaf Extract, Camellia Sinensis Leaf Water, Sodium Hyaluronate, Melia Azadirachta Flower Extract, Niacinamide, Aloe Barbadensis Leaf Juice, Beta-Glucan, Centella Asiatica Extract, Centella Asiatica Leaf Extract, Centella Asiatica Root Extract, Madecassoside, Asiaticoside, Asiatic Acid, Madecassic Acid, Squalane, Zinc PCA, Butylene Glycol, Pentylene Glycol, Caprylyl, Capryl Glucoside, Hydrogenated Lecithin, Ceramide NP.",
+   "ingredientsFrom": [
+    "Ulta",
+    "https://www.ulta.com/p/azelaic-acid-10-hyaluron-redness-soothing-serum-pimprod2049597"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-31": {
    "brandFrom": "South Korea",
@@ -499,7 +612,12 @@
    ],
    "price": null,
    "size": null,
-   "ingredients": null
+   "ingredients": "Water, Glycerin, Dipropylene Glycol, Propanediol, Centella Asiatica Extract(34,860ppm), Butylene Glycol, Niacinamide, 1,2-Hexanediol, Sodium Hyaluronate, Panthenol, Madecassoside, Asiaticoside, Madecassic Acid, Asiatic Acid, Centella Asiatica Callus Extracellular Vesicles(10ppm), Allantoin, Palmitoyl Tetrapeptide-7, Palmitoyl Hexapeptide-12, Palmitoyl Tripeptide-1, Palmitoyl Dipeptide-10, Carbomer, Polyglyceryl-10 Laurate, Polyglyceryl-10 Myristate, Hydrolyzed Jojoba Esters, Tromethamine, Ethylhexylglycerin, Xanthan Gum, Dipotassium Glycyrrhizate, Adenosine, Disodium EDTA, Sucrose Stearate, Glyceryl Stearate, Hydrogenated lecithin, Polyglyceryl-10 Stearate, Ceramide NP, Camellia Sinensis Leaf Extract, Pancratium Maritimum Extract",
+   "ingredientsFrom": [
+    "purito.com",
+    "https://purito.com/product/wonder-releaf-centella-serum-unscented/"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-32": {
    "brandFrom": "South Korea",
@@ -517,13 +635,18 @@
     "usd": 21.9,
     "store": "Ulta",
     "url": "https://www.ulta.com/p/advanced-snail-92-all-in-one-cream-pimprod2038492?sku=2610464",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 100,
     "unit": "g"
    },
-   "ingredients": null
+   "ingredients": "Snail Secretion Filtrate, Betaine, Caprylic/capric, Triglyceride, Cetearyl Olivate, Sorbitan Olivate, Cetearyl Alcohol, Carbomer, Arginine, Dimethicone, Sodium Polyacrylate, Phenoxyethanol, Sodium Hyaluronate, Stearic Acid, Allantoin, Panthenol, Xanthan Gum, Ethyl Hexanediol, Adenosine.",
+   "ingredientsFrom": [
+    "Ulta",
+    "https://www.ulta.com/p/advanced-snail-92-all-in-one-cream-pimprod2038492?sku=2610464"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-33": {
    "brandFrom": "United States",
@@ -544,12 +667,17 @@
     "checked": "2026-12-30"
    },
    "size": null,
-   "ingredients": null,
+   "ingredients": "AQUA / WATER / EAU, GLYCERIN, CETEARYL ALCOHOL, CAPRYLIC/CAPRIC TRIGLYCERIDE, CETYL ALCOHOL, CETEARETH-20, PETROLATUM, POTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CARBOMER, DIMETHICONE, BEHENTRIMONIUM METHOSULFATE, SODIUM LAUROYL LACTYLATE, SODIUM HYALURONATE, CHOLESTEROL, PHENOXYETHANOL, DISODIUM EDTA, DIPOTASSIUM PHOSPHATE, TOCOPHEROL, PHYTOSPHINGOSINE, XANTHAN GUM, ETHYLHEXYLGLYCERIN",
    "scent": [
     "no",
     "CeraVe page",
     "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream"
-   ]
+   ],
+   "ingredientsFrom": [
+    "CeraVe",
+    "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-34": {
    "brandFrom": "South Korea",
@@ -594,17 +722,22 @@
     "https://us.amazon.com/SKIN1004-Hyalu-Cica-Water-Fit-Serum-Sunscreen/dp/B0FXH5LHN8"
    ],
    "price": {
-    "usd": 26.0,
+    "usd": 26,
     "store": "Ulta",
     "url": "https://www.ulta.com/p/madagascar-centella-hyalu-cica-water-fit-sun-serum-uv-spf50-pimprod2055614",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "note": "This is the US version. The Korean version has different sunscreen filters."
    },
    "size": {
     "amount": 50,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Water, Butyloctyl Salicylate, Propanediol, Polymethylsilsesquioxane, C20-22 Alkyl Phosphate, C20-22 Alcohols, Panthenol, 1,2-Hexanediol, Caprylyl Methicone, Pentylene Glycol, Dimethicone/Vinyl Dimethicone Crosspolymer, Cetyl Alcohol, Vp/Eicosene Copolymer, Glyceryl Stearate, Tromethamine, Polyacrylate Crosspolymer-6, Ammonium Acryloyldimethyltaurate/Vp Copolymer, Silica, Butylene Glycol, Centella Asiatica Extract, Ethylhexylglycerin, Hydrolyzed Sodium Hyaluronate, Sodium Hyaluronate, Tocopherol, Glycerin, Portulaca Oleracea Extract, Camellia Sinensis Leaf Extract, Hyaluronic Acid, Oryza Sativa (Rice) Extract, Avena Sativa (Oat) Meal Extract, Glycine Max (Soybean) Seed Extract.",
+   "ingredientsFrom": [
+    "Ulta",
+    "https://www.ulta.com/p/madagascar-centella-hyalu-cica-water-fit-sun-serum-uv-spf50-pimprod2055614"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-38": {
    "brandFrom": "South Korea",
@@ -621,15 +754,20 @@
     "usd": 24.99,
     "store": "Round Lab",
     "url": "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": null,
-   "ingredients": null,
+   "ingredients": "Water, Butyloctyl Salicylate, Dipropylene Glycol, Benzotriazolyl Dodecyl p-Cresol, Ethylhexyl Methoxycrylene, Vinyl Dimethicone, Tripropylene Glycol, Sorbitol, 1,2-Hexanediol, Silica, Diethylhexyl 2,6-Naphthalate, Aminomethyl Propanol, Betula Platyphylla Japonica Juice, Diglycerin, Behenyl Alcohol, Pentylene Glycol, Polyglyceryl-3 Methylglucose Distearate, Panthenol, Butylene Glycol, Poly C10-30 Alkyl Acrylate, Dimethiconol, Polyphenylsilsesquioxane, Dimethicone/Vinyl Dimethicone Crosspolymer, Tromethamine, Hydroxyacetophenone, Polyacrylic Acid, Palmitic Acid, Stearic Acid, Artemisia Annua Extract, Methylpropanediol, Polyether-1, Sphingomonas Ferment Extract, Sodium Stearoyl Glutamate, Polyacrylate Crosspolymer-6, Bacillus Ferment, Sodium Hyaluronate, Glycerin, Anthemis Nobilis Flower Oil, Pinus Sylvestris Leaf Oil, Aloe Barbadensis Leaf Extract, Dioscorea Japonica Root Extract, Ethylhexylglycerin, Laminaria Japonica Extract, Ulmus Davidiana Root Extract, Viola Mandshurica Flower Extract, Glyceryl Glucoside, Arginine, Caprylic Acid, Cetearyl Alcohol, Cetearyl Olivate, Sorbitan Olivate, Hydrogenated Lecithin, Betulin, Carbomer, Hydroxypropyltrimonium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Sodium DNA, Hyaluronic Acid, Glycine, Glutamic Acid, Hydrolyzed Sodium Hyaluronate, Sodium Hyaluronate Crosspolymer, Potassium Hyaluronate",
    "scent": [
     "no",
     "Round Lab page",
     "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50"
-   ]
+   ],
+   "ingredientsFrom": [
+    "Round Lab",
+    "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-54": {
    "brandFrom": "South Korea",
@@ -646,9 +784,19 @@
     "Round Lab",
     "https://roundlab.com/products/birch-moisturizing-uv-sunscreen?amp=&variant=43645688021206"
    ],
-   "price": null,
+   "price": {
+    "usd": 28,
+    "store": "roundlab.com",
+    "url": "https://roundlab.com/products/birch-moisturizing-uv-sunscreen?amp=&variant=43645688021206",
+    "checked": "2026-12-31"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Inactive Ingredients: Water, Butyloctyl Salicylate, Propanediol, Acrylates Copolymer, Butylene Glycol, Caprylyl Methicone, Polyglyceryl-3 Distearate, Benzotriazolyl Dodecyl P-Cresol, Niacinamide, Diethylhexyl 2,6-Naphthalate, Polymethylsilsesquioxane, Glycerin, Calcium Aluminum Borosilicate, 1,2-Hexanediol, Poly C10-30 Alkyl Acrylate, Pentylene Glycol, Cetearyl Alcohol, Tromethamine, Methylpropanediol, Glyceryl Stearate Citrate, Betula Platyphylla Japonica Juice, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Carbomer, Ethylhexylglycerin, Artemisia Annua Extract, Anthemis Nobilis Flower Oil, Sodium Stearoyl Glutamate, Glyceryl Polymethacrylate, Triethoxycaprylylsilane, Pinus Sylvestris Leaf Oil, Sparassis Crispa Extract, Polyether-1, Allantoin, Dipropylene Glycol, Glyceryl Glucoside, Biosaccharide Gum-1, Tocopherol, Portulaca Oleracea Extract, Sodium Hyaluronate, Hyaluronic Acid, Ascorbic Acid",
+   "ingredientsFrom": [
+    "roundlab.com",
+    "https://roundlab.com/products/birch-moisturizing-uv-sunscreen?amp=&variant=43645688021206"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-39": {
    "brandFrom": "United States",
@@ -663,14 +811,19 @@
     "usd": 10.99,
     "store": "Black Girl Sunscreen",
     "url": "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "note": "This is the lowest price on the page. We took it as the 2 oz size."
    },
    "size": {
     "amount": 59,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Acrylates/C12-22 Alkyl Methacrylate Copolymer, Aloe Barbadensis Leaf Juice, Butylphthalimide, Carbomer, Daucus Carota Sativa (Carrot) Seed Oil, Disodium EDTA, Ethylhexylglycerin, Helianthus Anuus (Sunflower) Seed Oil, Hydroxypropyl Methylcellulose, Isopropylphthalimide, Lecithin, Persea Gratissima (Avocado) Oil, Phenoxyethanol, Propylene Glycol, Simmondsia Chinensis (Jojoba) Seed Oil, Sodium Hydroxide, Sorbitan Oleate, Theobroma Cacao (Cocoa) Seed Butter, Tocopheryl Acetate, Water.",
+   "ingredientsFrom": [
+    "Black Girl Sunscreen",
+    "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-40": {
    "brandFrom": "United States",
@@ -685,9 +838,20 @@
     "EltaMD",
     "https://eltamd.com/products/eltamd-uv-sheer-broad-spectrum-spf-50"
    ],
-   "price": null,
+   "price": {
+    "usd": 38,
+    "store": "eltamd.com",
+    "url": "https://eltamd.com/products/eltamd-uv-sheer-broad-spectrum-spf-50",
+    "checked": "2026-12-31",
+    "stock": "out"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Inactive Ingredients: Water, Butyloctyl Salicylate, Coco-Caprylate/Caprate, Isohexadecane, Butylene Glycol, Isododecane, Phenoxyethanol, Polyhydroxystearic Acid, Triethoxycaprylylsilane, Polyacrylate Crosspolymer-6, Acacia Senegal Gum, Polysilicone-11, Xanthan Gum, Tetrahexyldecyl Ascorbate, Ethylhexylglycerin, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Squalane, Disodium EDTA, Polysorbate 60, Sodium Hyaluronate, Sorbitan Isostearate.",
+   "ingredientsFrom": [
+    "eltamd.com",
+    "https://eltamd.com/products/eltamd-uv-sheer-broad-spectrum-spf-50"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-41": {
    "brandFrom": "South Korea",
@@ -704,7 +868,7 @@
     "usd": 21.96,
     "store": "ISNTREE",
     "url": "https://isntree-global.com/products/isntree-hyaluronic-acid-watery-sun-gel-50ml",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "stock": "out",
     "note": "The page says it is not sold in the US."
    },
@@ -712,7 +876,12 @@
     "amount": 50,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": "Water, Butylene Glycol, Ethylhexyl Salicylate, Homosalate, Dibutyl Adipate, Niacinamide, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Cyclopentasiloxane, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Polysilicone-15, Diethylamino Hydroxybenzoyl Hexyl Benzoate, 1,2-Hexanediol, Pentylene Glycol, Pinus Pinaster Bark Extract, Ceramide NP, Centella Asiatica Extract, Glycerin, Portulaca Oleracea Extract, Houttuynia Cordata Extract, Olea Europaea (Olive) Fruit Oil, Ficus Carica (Fig) Fruit Extract, Sodium Hyaluronate, Ceteth-10, Hydrogenated Lecithin, Decyl Glucoside, Propanediol, Tocopherol, Astaxanthin, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Ascorbyl Propyl Hyaluronate, Hydrolyzed Hyaluronic Acid, Hydroxypropyltrimonium Hyaluronate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Acetylated Hyaluronate, Hydrolyzed Sodium Hyaluronate, Adenosine, Xanthan Gum, Cetyl PEG/PPG-10/1 Dimethicone, Tromethamine, Carbomer, Propylene Glycol, Ethylhexylglycerin",
+   "ingredientsFrom": [
+    "ISNTREE",
+    "https://isntree-global.com/products/isntree-hyaluronic-acid-watery-sun-gel-50ml"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-42": {
    "brandFrom": "South Korea",
@@ -775,21 +944,26 @@
     "https://www.theinkeylist.com/products/caffeine-eye-cream"
    ],
    "price": {
-    "usd": 14.0,
+    "usd": 14,
     "store": "The INKEY List",
     "url": "https://www.theinkeylist.com/products/caffeine-eye-cream",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 15,
     "unit": "ml"
    },
-   "ingredients": null,
+   "ingredients": "Water (Aqua / Eau), Glycerin, Dicaprylyl Carbonate, Propanediol, Polyglyceryl-6 Distearate, Cetyl Alcohol, Glyceryl Behenate, Phenoxyethanol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Jojoba Esters, Albizia Julibrissin Bark Extract, Squalane, Caffeine, Polyglyceryl-3 Beeswax, Phospholipids, Ethylhexylglycerin, Xanthan Gum, Glycine Soja (Soybean) Oil, Polysorbate 60, Sodium Phytate, Glycolipids, Sorbitan Isostearate, Butylene Glycol, Citric Acid, Glycine Soja (Soybean) Sterols, Leuconostoc/Radish Root Ferment Filtrate, Hyaluronic Acid, Sodium Benzoate, Tocopherol, Carbomer, Darutoside, Sodium Lactate, Polysorbate 20, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-1.",
    "scent": [
     "no",
     "The INKEY List page",
     "https://www.theinkeylist.com/products/caffeine-eye-cream"
-   ]
+   ],
+   "ingredientsFrom": [
+    "The INKEY List",
+    "https://www.theinkeylist.com/products/caffeine-eye-cream"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-47": {
    "brandFrom": "United States",
@@ -805,16 +979,23 @@
     "https://mytopicals.com/products/faded-brightening-clearing-serum"
    ],
    "price": {
-    "usd": 28.0,
+    "usd": 12,
     "store": "Topicals",
     "url": "https://mytopicals.com/products/faded-brightening-clearing-serum",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 30,
     "unit": "ml"
    },
-   "ingredients": null
+   "ingredients": null,
+   "priceHistory": [
+    {
+     "usd": 28,
+     "store": "Topicals",
+     "checked": "2026-12-30"
+    }
+   ]
   },
   "m-51": {
    "brandFrom": "United States",
@@ -845,18 +1026,23 @@
     "usd": 21.99,
     "store": "RoC",
     "url": "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/",
-    "checked": "2026-12-30"
+    "checked": "2026-12-31"
    },
    "size": {
     "amount": 30,
     "unit": "ml"
    },
-   "ingredients": null,
+   "ingredients": "Water (Aqua/Eau), Dimethicone, Glycerin, Ethylhexyl Hydroxystearate, IsodecylNeopentanoate, Tetrahydroxypropyl Ethylenediamine, Stearyl Alcohol, Cetearyl Alcohol, Glyceryl Stearate, PEG-100 Stearate, Ceteareth-20, Steareth-10, Retinol, Dihydroxy Methylchromone, Magnesium Aspartate, Zinc Gluconate, Copper Gluconate, Andrographis Paniculata Leaf Extract, Butyrospermum Parkii (Shea) Butter, Glycolic Acid, Ascorbic Acid, Squalane, Xanthan Gum, Tocopherol, Propanediol, Methyl Methacrylate Crosspolymer, Phenylpropanol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Sorbitan Isostearate, Polysorbate 20, Polysorbate 60, Tapioca Starch, Pentylene Glycol, Polymethylsilsesquioxane, Caprylyl Glycol, Disodium EDTA, Citric Acid, Fragrance (Parfum), Linalyl Acetate, Trimethylbenzenepropanol, Tetramethyl Acetyloctahydronaphthalenes.​",
    "scent": [
     "yes",
     "RoC page",
     "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/"
-   ]
+   ],
+   "ingredientsFrom": [
+    "RoC",
+    "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-50": {
    "brandFrom": "France",
@@ -869,9 +1055,19 @@
     "RoC",
     "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1"
    ],
-   "price": null,
+   "price": {
+    "usd": 21.99,
+    "store": "rocskincare.com",
+    "url": "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1",
+    "checked": "2026-12-31"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Water (Aqua/Eau), Dimethicone, Glycerin, Dimethicone/Vinyl Dimethicone Crosspolymer, PEG-12 Dimethicone, Propylene Glycol Dibenzoate, Propanediol, Ammonium Acryloyldimethyltaurate/VP Copolymer, Cetyl Dimethicone, Retinol, Dihydroxy Methylchromone, Allantoin, Ascorbic Acid, Bisabolol, Farnesol, Copper Gluconate, Zinc Gluconate, Magnesium Aspartate, 1,2-Hexanediol, Zea Mays (Corn) Starch, Pentylene Glycol, Butylene Glycol, Polyvinyl Alcohol, Hydrolyzed Rice Bran Protein, Ascorbyl Palmitate, Tocopherol, Acrylamide/Sodium Acryloyldimethyltaurate Copolymer, Polysorbate 20, Polyglycerin-10, C15-19 Alkane, Polyglyceryl-10 Laurate, Sorbitan Oleate, Tetrasodium Glutamate Diacetate, Hydroxyphenyl Propamidobenzoic Acid, Caprylyl Glycol, Octadecyl Di-t-butyl-4-hydroxyhydrocinnamate, Caprylhydroxamic Acid, Fragrance (Parfum), Linalyl Acetate, Trimethylbenzenepropanol, Tetramethyl Acetyloctahydronaphthalenes.",
+   "ingredientsFrom": [
+    "rocskincare.com",
+    "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1"
+   ],
+   "ingredientsChecked": "2026-12-31"
   },
   "m-55": {
    "brandFrom": "",
@@ -901,9 +1097,19 @@
     "Ulta",
     "https://www.ulta.com/p/st-barts-hair-body-mist-pimprod2049054?pr_rd_page=8"
    ],
-   "price": null,
+   "price": {
+    "usd": 28,
+    "store": "ulta.com",
+    "url": "https://www.ulta.com/p/st-barts-hair-body-mist-pimprod2049054?pr_rd_page=8",
+    "checked": "2026-12-31"
+   },
    "size": null,
-   "ingredients": null
+   "ingredients": "Water/Aqua/Eau, Alcohol Denat., Polysorbate 20, Fragrance / Parfum, Phenoxyethanol, Benzyl Salicylate, Coumarin, Hydroxycitronellal, Limonene, Linalool, Isoeugenol.",
+   "ingredientsFrom": [
+    "ulta.com",
+    "https://www.ulta.com/p/st-barts-hair-body-mist-pimprod2049054?pr_rd_page=8"
+   ],
+   "ingredientsChecked": "2026-12-31"
   }
  }
 }

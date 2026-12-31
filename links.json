@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:31:01.795Z",
+ "checked": "2026-12-31T00:31:15.196Z",
  "items": {
   "m-04": {
    "state": "unknown",
@@ -12,19 +12,32 @@
    "asin": "B08CQ9T6KN"
   },
   "m-06": {
-   "state": "unknown",
+   "state": "ok",
    "name": "La Roche-Posay Toleriane Hydrating Gentle Face Cleanser",
-   "asin": "B01N7T7JKJ"
+   "asin": "B01N7T7JKJ",
+   "tested": "2026-12-31",
+   "title": "La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser, with Niacinamide"
   },
   "m-07": {
-   "state": "unknown",
-   "name": "celimax Noni Bubble Cleanser",
-   "asin": "B0BD58FLZM"
+   "state": "ok",
+   "name": "celimax The Real Noni Acne Bubble Cleanser",
+   "asin": "B0BD58FLZM",
+   "tested": "2026-12-31",
+   "title": "celimax Noni Bubble Cleanser, 5.24 fl.oz"
+  },
+  "m-53": {
+   "state": "ok",
+   "name": "beplain Mung Bean pH-Balanced Cleansing Foam",
+   "asin": "B0DR8W36FL",
+   "tested": "2026-12-31",
+   "title": "beplain Mung Bean pH-Balanced Cleansing Foam for Sensitive Skin, 2.7 fl oz"
   },
   "m-09": {
-   "state": "unknown",
+   "state": "ok",
    "name": "TIRTIR Milk Skin Rice Toner",
-   "asin": "B0CG1H8YRS"
+   "asin": "B0CG1H8YRS",
+   "tested": "2026-12-31",
+   "title": "TIRTIR Milk Skin Rice Toner - Deep Moisturizing, Hydrating and Refreshing for face, Niacinamide, Ceramide, Rice Bran Extract, Nature-Oriented Ingredients, Korea"
   },
   "m-10": {
    "state": "unknown",
@@ -32,19 +45,30 @@
    "asin": "B08CMS8P67"
   },
   "m-11": {
-   "state": "unknown",
+   "state": "ok",
    "name": "ISNTREE Hyaluronic Acid Toner",
-   "asin": "B07Y32L357"
+   "asin": "B07Y32L357",
+   "tested": "2026-12-31",
+   "title": "IsNtree Hyaluronic Acid Toner 200ml 6.76 fl.oz | Provides Moisture to Dry Skin | Refreshes & hydrates The Skin | Korean Skincare"
   },
   "m-12": {
-   "state": "unknown",
+   "state": "ok",
    "name": "EQQUALBERRY Swimming Pool Toner",
-   "asin": "B0CMC6S4BM"
+   "asin": "B0CMC6S4BM",
+   "tested": "2026-12-31",
+   "title": "EQQUALBERRY Swimming Pool Toner - Korean Toner for Daily Exfoliating & Deep Hydration with Natural Enzyme Protease & Hyaluronic Acid, For Sensitive Skin, 10.14 "
   },
   "m-13": {
-   "state": "unknown",
+   "state": "ok",
    "name": "I'm From Mugwort Essence",
-   "asin": "B07FP453RC"
+   "asin": "B07FP453RC",
+   "tested": "2026-12-31",
+   "title": "I'm From Mugwort Essence | Vegan Extract - Soothe Sensitive and Irritated Skin, Redness Relief, Refreshing, Korean Hydrating Toner | 5.41 Fl Oz, All Skin Types,"
+  },
+  "m-52": {
+   "state": "unknown",
+   "name": "MEDIHEAL Teatree Trouble Care Toner Pad",
+   "asin": "B0BHV8XGG5"
   },
   "m-15": {
    "state": "unknown",
@@ -53,7 +77,7 @@
   },
   "m-16": {
    "state": "unknown",
-   "name": "Celimax Noni Moisture Balancing Toner",
+   "name": "celimax The Real Noni Moisture Balancing Toner",
    "asin": "B0861XSGLF"
   },
   "m-18": {
@@ -111,12 +135,12 @@
   },
   "m-31": {
    "state": "unknown",
-   "name": "PURITO Centella Unscented Serum",
+   "name": "PURITO Wonder Releaf Centella Serum Unscented",
    "asin": "B0CST174J1"
   },
   "m-32": {
    "state": "unknown",
-   "name": "COSRX Snail Mucin 92 Repair Cream",
+   "name": "COSRX Advanced Snail 92 All in One Cream",
    "asin": "B01LEJ5MSK"
   },
   "m-33": {
@@ -126,7 +150,7 @@
   },
   "m-34": {
    "state": "unknown",
-   "name": "AESTURA Atobarrier Cream",
+   "name": "AESTURA Atobarrier 365 Cream",
    "asin": "B09YDCCJBJ"
   },
   "m-35": {
@@ -135,13 +159,14 @@
    "asin": "B004KELK4C"
   },
   "m-37": {
-   "state": "gone",
-   "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF50+"
-  },
-  "m-38": {
    "state": "unknown",
-   "name": "ROUND LAB Birch Juice Moisturizing Sunscreen SPF50+",
-   "asin": "B09DGPRM22"
+   "name": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+",
+   "asin": "B0HTFRVNC1"
+  },
+  "m-54": {
+   "state": "unknown",
+   "name": "ROUND LAB Birch Juice Moisturizing UV LOCK SPF 45",
+   "asin": "B0FQ531HJL"
   },
   "m-39": {
    "state": "unknown",
@@ -150,13 +175,8 @@
   },
   "m-40": {
    "state": "unknown",
-   "name": "EltaMD UV Sheer Face Sunscreen SPF 50+",
+   "name": "EltaMD UV Sheer Broad-Spectrum SPF 50+",
    "asin": "B09XJHK59B"
-  },
-  "m-41": {
-   "state": "unknown",
-   "name": "ISNTREE Hyaluronic Acid Daily Sun Gel",
-   "asin": "B0C7B55GS3"
   },
   "m-42": {
    "state": "unknown",
@@ -196,6 +216,52 @@
    "state": "unknown",
    "name": "RoC Retinol Correxion Deep Wrinkle Face Serum",
    "asin": "B00387F42G"
+  },
+  "m-55": {
+   "state": "unknown",
+   "name": "AQUIA Hypochlorous Acid Spray",
+   "asin": "B0F5QS4B8H"
+  },
+  "m-56": {
+   "state": "unknown",
+   "name": "OUAI St. Barts Hair and Body Mist",
+   "asin": "B0D24BJ7H6"
   }
+ },
+ "accounts": {
+  "doctor.nicolej": "ok",
+  "drchizikeji": "ok",
+  "drjuliansass": "ok",
+  "drjennyliu": "ok",
+  "dermguru": "ok",
+  "drwhitneybowe": "ok",
+  "dermatologysurgeon": "ok",
+  "thenotoriousnef": "ok",
+  "lordthivi": "ok",
+  "monica.raviii": "ok",
+  "friedamako": "ok",
+  "kristingl": "ok",
+  "charinecheungg": "ok",
+  "diegomoone": "ok",
+  "sweetskinsorbet": "ok",
+  "sunnyfromsunnybread": "ok",
+  "anua_global": "ok",
+  "biodance_global": "ok",
+  "danessamyricksbeauty": "ok",
+  "eqqualberry_global": "ok",
+  "fentybeauty": "ok",
+  "genabelle_official": "ok",
+  "heveblue": "ok",
+  "houseofhur": "ok",
+  "manyo_official": "ok",
+  "mediheal_usa": "ok",
+  "numbuzin_official": "gone",
+  "ouithepeople": "ok",
+  "paulaschoice": "ok",
+  "purito_official": "ok",
+  "roundlab.us": "ok",
+  "skin1004_official": "ok",
+  "topicals": "ok",
+  "torriden.officialshop": "ok"
  }
 }
