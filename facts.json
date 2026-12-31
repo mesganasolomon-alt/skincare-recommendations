@@ -1,0 +1,909 @@
+{
+ "updated": "2026-12-30",
+ "note": "key = main ingredients the brand or store names, not a full list. price, size and ingredients stay null until someone checks them.",
+ "items": {
+  "m-04": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha",
+    "ceramide"
+   ],
+   "name": "ROUND LAB 1025 Dokdo Cleanser",
+   "keyFrom": [
+    "Round Lab",
+    "https://roundlab.com/products/1025-dokdo-cleanser"
+   ],
+   "price": {
+    "usd": 17.0,
+    "store": "Round Lab",
+    "url": "https://roundlab.com/products/1025-dokdo-cleanser",
+    "checked": "2026-12-30"
+   },
+   "size": null,
+   "ingredients": null,
+   "scent": [
+    "no",
+    "Round Lab page",
+    "https://roundlab.com/products/1025-dokdo-cleanser"
+   ]
+  },
+  "m-05": {
+   "brandFrom": "United States",
+   "key": [
+    "salicylic",
+    "ceramide",
+    "ha",
+    "niacinamide"
+   ],
+   "name": "CeraVe Renewing SA Cleanser",
+   "keyFrom": [
+    "CeraVe",
+    "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
+   ],
+   "price": {
+    "usd": 12.37,
+    "store": "Walmart",
+    "url": "https://www.walmart.com/c/kp/cerave-facial-moisturizers",
+    "checked": "2026-12-30",
+    "note": "From a Walmart list page, for the 8 oz size. CeraVe sells it for $15.99."
+   },
+   "size": {
+    "amount": 237,
+    "unit": "ml"
+   },
+   "ingredients": null,
+   "scent": [
+    "no",
+    "CeraVe page",
+    "https://www.cerave.com/skincare/cleansers/renewing-sa-cleanser"
+   ]
+  },
+  "m-06": {
+   "brandFrom": "France",
+   "key": [
+    "niacinamide",
+    "ceramide"
+   ],
+   "name": "La Roche-Posay Toleriane Hydrating Gentle Face Cleanser",
+   "keyFrom": [
+    "La Roche-Posay",
+    "https://www.laroche-posay.us/our-products/face/face-wash/toleriane-hydrating-gentle-facial-cleanser-tolerianehydratinggentlefacialcleanser.html"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-07": {
+   "brandFrom": "South Korea",
+   "key": [
+    "noni",
+    "salicylic:0.5%"
+   ],
+   "name": "celimax The Real Noni Acne Bubble Cleanser",
+   "keyFrom": [
+    "celimax",
+    "https://celimax.com/products/celimax-the-real-noni-acne-bubble-cleanser-155ml"
+   ],
+   "price": {
+    "usd": 20.9,
+    "store": "celimax",
+    "url": "https://celimax.com/products/celimax-the-real-noni-acne-bubble-cleanser-155ml",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 155,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-53": {
+   "brandFrom": "South Korea",
+   "key": [
+    "mungbean",
+    "greentea",
+    "centella",
+    "ceramide"
+   ],
+   "name": "beplain Mung Bean pH-Balanced Cleansing Foam",
+   "keyFrom": [
+    "Olive Young",
+    "https://global.oliveyoung.com/product/detail?prdtNo=GA210001977"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-09": {
+   "brandFrom": "South Korea",
+   "key": [
+    "rice",
+    "niacinamide:2%",
+    "ceramide",
+    "panthenol"
+   ],
+   "name": "TIRTIR Milk Skin Rice Toner",
+   "keyFrom": [
+    "TIRTIR",
+    "https://tirtir.global/products/milk-skin-toner"
+   ],
+   "price": {
+    "usd": 25.0,
+    "store": "TIRTIR",
+    "url": "https://tirtir.global/products/milk-skin-toner",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 150,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-10": {
+   "brandFrom": "South Korea",
+   "key": [
+    "heartleaf:77%",
+    "ha"
+   ],
+   "name": "Anua Heartleaf 77 Soothing Toner",
+   "keyFrom": [
+    "Anua",
+    "https://anua.com/products/heartleaf-77-soothing-toner"
+   ],
+   "price": {
+    "usd": 23.0,
+    "store": "Anua",
+    "url": "https://anua.com/products/heartleaf-77-soothing-toner",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 250,
+    "unit": "ml"
+   },
+   "ingredients": null,
+   "scent": [
+    "no",
+    "Anua page",
+    "https://anua.com/products/heartleaf-77-soothing-toner"
+   ]
+  },
+  "m-11": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha"
+   ],
+   "feel": "Watery",
+   "name": "ISNTREE Hyaluronic Acid Toner",
+   "keyFrom": [
+    "YesStyle",
+    "https://www.yesstyle.com/en/isntree-hyaluronic-acid-toner-200ml/info.html/pid.1113252153"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-12": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha"
+   ],
+   "name": "EQQUALBERRY Swimming Pool Toner",
+   "keyFrom": [
+    "EQQUALBERRY",
+    "https://eqqualberryglobal.com/products/swimming-pool-toner-300ml"
+   ],
+   "price": {
+    "usd": 20.89,
+    "store": "EQQUALBERRY",
+    "url": "https://eqqualberryglobal.com/products/swimming-pool-toner-300ml",
+    "checked": "2026-12-30",
+    "stock": "out"
+   },
+   "size": {
+    "amount": 300,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-13": {
+   "brandFrom": "South Korea",
+   "key": [
+    "mugwort"
+   ],
+   "feel": "Watery",
+   "name": "I'm From Mugwort Essence",
+   "keyFrom": [
+    "Wishtrend",
+    "https://wishtrend.com/collections/im-from/products/mugwort-essence"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-52": {
+   "brandFrom": "South Korea",
+   "key": [
+    "teatree"
+   ],
+   "feel": "Soaked pads",
+   "name": "MEDIHEAL Teatree Trouble Care Toner Pad",
+   "keyFrom": [
+    "Kiokii",
+    "https://kiokii.com/en-us/products/teatree-trouble-pad"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-15": {
+   "brandFrom": "United States",
+   "key": [
+    "salicylic:2%",
+    "greentea"
+   ],
+   "feel": "Liquid",
+   "name": "Paula's Choice 2% BHA Liquid Exfoliant",
+   "keyFrom": [
+    "Paula's Choice",
+    "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201-2010.html"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-16": {
+   "brandFrom": "South Korea",
+   "key": [
+    "noni:about 80%"
+   ],
+   "name": "celimax The Real Noni Moisture Balancing Toner",
+   "keyFrom": [
+    "Soko Glam",
+    "https://sokoglam.com/products/celimax-the-real-noni-moisture-balancing-toner"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-18": {
+   "brandFrom": "South Korea",
+   "key": [
+    "vitc:5%"
+   ],
+   "feel": "Light",
+   "name": "Dear, Klairs Freshly Juiced Vitamin Drop",
+   "keyFrom": [
+    "Skinrecipe",
+    "https://www.skinrecipe.eu/p/dear-klairs-freshly-juiced-vitamin-drop-35ml/"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-19": {
+   "brandFrom": "South Korea",
+   "key": [
+    "glutathione",
+    "vitc",
+    "niacinamide:5%",
+    "tranexamic:4%"
+   ],
+   "name": "numbuzin No.5+ Vitamin Concentrated Serum",
+   "keyFrom": [
+    "numbuzin",
+    "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum"
+   ],
+   "price": {
+    "usd": 26.0,
+    "store": "numbuzin",
+    "url": "https://us.numbuzin.com/products/no-5-vitamin-concentrated-serum",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 30,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-20": {
+   "brandFrom": "South Korea",
+   "key": [
+    "acerola:40%",
+    "niacinamide:4%",
+    "arbutin:2%"
+   ],
+   "name": "EQQUALBERRY Vitamin Illuminating Serum",
+   "keyFrom": [
+    "EQQUALBERRY",
+    "https://eqqualberryglobal.com/products/vitamin-illuminating-serum"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-22": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha",
+    "panthenol",
+    "allantoin"
+   ],
+   "feel": "Light",
+   "scent": [
+    "no",
+    "Miscu's note"
+   ],
+   "name": "Torriden DIVE-IN Low-Molecular Hyaluronic Acid Serum",
+   "keyFrom": [
+    "Torriden",
+    "https://torriden.us/products/dive-in-serum"
+   ],
+   "price": {
+    "usd": 24.0,
+    "store": "Torriden",
+    "url": "https://torriden.us/products/dive-in-serum",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 50,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-23": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha",
+    "niacinamide"
+   ],
+   "name": "numbuzin No.6 Deep Sleep Mask Serum",
+   "keyFrom": [
+    "Masksheets",
+    "https://www.masksheets.com/products/no-6-deep-sleep-mask-serum"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-24": {
+   "brandFrom": "Canada",
+   "key": [
+    "niacinamide:10%",
+    "zinc:1%"
+   ],
+   "feel": "Watery",
+   "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+   "keyFrom": [
+    "The Ordinary",
+    "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"
+   ],
+   "price": {
+    "usd": 6.0,
+    "store": "The Ordinary",
+    "url": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 30,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-26": {
+   "brandFrom": "South Korea",
+   "key": [
+    "niacinamide:5%",
+    "rice"
+   ],
+   "feel": "Light",
+   "name": "AXIS-Y Dark Spot Correcting Glow Serum",
+   "keyFrom": [
+    "Product manual",
+    "https://manuals.plus/asin/B091238V7N"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-27": {
+   "brandFrom": "South Korea",
+   "key": [
+    "vitc",
+    "niacinamide"
+   ],
+   "feel": "Light gel",
+   "name": "numbuzin No.5 Goodbye Blemish Serum",
+   "keyFrom": [
+    "numbuzin",
+    "https://us.numbuzin.com/products/no-5-goodbye-blemish-serum-1"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-28": {
+   "brandFrom": "United States",
+   "key": [
+    "tranexamic",
+    "niacinamide:4%"
+   ],
+   "feel": "Light",
+   "name": "Good Molecules Discoloration Correcting Serum",
+   "keyFrom": [
+    "Good Molecules",
+    "https://www.goodmolecules.com/s/good-molecules-blemish-scar-and-discoloration-duo"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-29": {
+   "brandFrom": "South Korea",
+   "key": [
+    "niacinamide",
+    "panthenol"
+   ],
+   "name": "numbuzin No.3 Skin Softening Serum",
+   "keyFrom": [
+    "numbuzin",
+    "https://us.numbuzin.com/products/no-3-skin-softening-serum-1"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-30": {
+   "brandFrom": "South Korea",
+   "key": [
+    "azelaic:10%",
+    "ha",
+    "centella"
+   ],
+   "feel": "Light",
+   "scent": [
+    "no",
+    "Ulta product page",
+    "https://www.ulta.com/p/p-pimprod2049597"
+   ],
+   "name": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+   "keyFrom": [
+    "Anua",
+    "https://anua.com/products/azelaic-acid-10-hyaluron-redness-soothing-serum"
+   ],
+   "price": {
+    "usd": 22.0,
+    "store": "Ulta",
+    "url": "https://www.ulta.com/p/azelaic-acid-10-hyaluron-redness-soothing-serum-pimprod2049597",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 30,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-31": {
+   "brandFrom": "South Korea",
+   "key": [
+    "centella",
+    "niacinamide",
+    "panthenol"
+   ],
+   "scent": [
+    "no",
+    "Product name says unscented"
+   ],
+   "name": "PURITO Wonder Releaf Centella Serum Unscented",
+   "keyFrom": [
+    "PURITO",
+    "https://purito.com/product/wonder-releaf-centella-serum-unscented/"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-32": {
+   "brandFrom": "South Korea",
+   "key": [
+    "snail:92%",
+    "ha"
+   ],
+   "feel": "Gel cream",
+   "name": "COSRX Advanced Snail 92 All in One Cream",
+   "keyFrom": [
+    "Ulta",
+    "https://www.ulta.com/p/advanced-snail-92-all-in-one-cream-pimprod2038492?sku=2610464"
+   ],
+   "price": {
+    "usd": 21.9,
+    "store": "Ulta",
+    "url": "https://www.ulta.com/p/advanced-snail-92-all-in-one-cream-pimprod2038492?sku=2610464",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 100,
+    "unit": "g"
+   },
+   "ingredients": null
+  },
+  "m-33": {
+   "brandFrom": "United States",
+   "key": [
+    "ceramide",
+    "ha"
+   ],
+   "feel": "Rich",
+   "name": "CeraVe Moisturizing Cream",
+   "keyFrom": [
+    "CeraVe",
+    "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream"
+   ],
+   "price": {
+    "usd": 14.99,
+    "store": "CeraVe",
+    "url": "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream",
+    "checked": "2026-12-30"
+   },
+   "size": null,
+   "ingredients": null,
+   "scent": [
+    "no",
+    "CeraVe page",
+    "https://www.cerave.com/en-us/skincare/moisturizers/moisturizing-cream"
+   ]
+  },
+  "m-34": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ceramide"
+   ],
+   "feel": "Rich",
+   "name": "AESTURA Atobarrier 365 Cream",
+   "keyFrom": [
+    "Sephora",
+    "https://www.sephora.com/ca/en/product/atobarrier365-cream-with-ceramides-niacinamide-for-skin-moisture-barrier-repair-P515494?skuId=3041779"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-35": {
+   "brandFrom": "France",
+   "key": [
+    "shea"
+   ],
+   "feel": "Creamy",
+   "name": "Embryolisse Lait-Crème Concentré",
+   "keyFrom": [
+    "Adore Beauty",
+    "https://www.adorebeauty.com.au/p/embryolisse/embryolisse-lait-creme-concentrate-moisturiser.html"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-37": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha",
+    "centella"
+   ],
+   "feel": "Light and watery",
+   "name": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+",
+   "keyFrom": [
+    "SKIN1004 on Amazon",
+    "https://us.amazon.com/SKIN1004-Hyalu-Cica-Water-Fit-Serum-Sunscreen/dp/B0FXH5LHN8"
+   ],
+   "price": {
+    "usd": 26.0,
+    "store": "Ulta",
+    "url": "https://www.ulta.com/p/madagascar-centella-hyalu-cica-water-fit-sun-serum-uv-spf50-pimprod2055614",
+    "checked": "2026-12-30",
+    "note": "This is the US version. The Korean version has different sunscreen filters."
+   },
+   "size": {
+    "amount": 50,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-38": {
+   "brandFrom": "South Korea",
+   "key": [
+    "birch"
+   ],
+   "feel": "Light serum",
+   "name": "ROUND LAB Birch Juice Moisturizing Sun Serum SPF50+",
+   "keyFrom": [
+    "Round Lab",
+    "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50"
+   ],
+   "price": {
+    "usd": 24.99,
+    "store": "Round Lab",
+    "url": "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50",
+    "checked": "2026-12-30"
+   },
+   "size": null,
+   "ingredients": null,
+   "scent": [
+    "no",
+    "Round Lab page",
+    "https://roundlab.com/products/birch-juice-moisturizing-sun-serum-spf50"
+   ]
+  },
+  "m-54": {
+   "brandFrom": "South Korea",
+   "key": [
+    "birch"
+   ],
+   "feel": "Lotion",
+   "scent": [
+    "no",
+    "Miscu's note"
+   ],
+   "name": "ROUND LAB Birch Juice Moisturizing UV LOCK SPF 45",
+   "keyFrom": [
+    "Round Lab",
+    "https://roundlab.com/products/birch-moisturizing-uv-sunscreen?amp=&variant=43645688021206"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-39": {
+   "brandFrom": "United States",
+   "key": [],
+   "feel": "Rich",
+   "name": "Black Girl Sunscreen",
+   "keyFrom": [
+    "Black Girl Sunscreen",
+    "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/"
+   ],
+   "price": {
+    "usd": 10.99,
+    "store": "Black Girl Sunscreen",
+    "url": "https://blackgirlsunscreen.com/product/black-girl-sunscreen-spf-30/",
+    "checked": "2026-12-30",
+    "note": "This is the lowest price on the page. We took it as the 2 oz size."
+   },
+   "size": {
+    "amount": 59,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-40": {
+   "brandFrom": "United States",
+   "key": [
+    "zincoxide:15%",
+    "vitc",
+    "ha"
+   ],
+   "feel": "Sheer",
+   "name": "EltaMD UV Sheer Broad-Spectrum SPF 50+",
+   "keyFrom": [
+    "EltaMD",
+    "https://eltamd.com/products/eltamd-uv-sheer-broad-spectrum-spf-50"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-41": {
+   "brandFrom": "South Korea",
+   "key": [
+    "ha"
+   ],
+   "feel": "Watery gel",
+   "name": "ISNTREE Hyaluronic Acid Watery Sun Gel SPF50+",
+   "keyFrom": [
+    "ISNTREE",
+    "https://isntree-global.com/products/isntree-hyaluronic-acid-watery-sun-gel-50ml"
+   ],
+   "price": {
+    "usd": 21.96,
+    "store": "ISNTREE",
+    "url": "https://isntree-global.com/products/isntree-hyaluronic-acid-watery-sun-gel-50ml",
+    "checked": "2026-12-30",
+    "stock": "out",
+    "note": "The page says it is not sold in the US."
+   },
+   "size": {
+    "amount": 50,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-42": {
+   "brandFrom": "South Korea",
+   "key": [
+    "greentea",
+    "centella"
+   ],
+   "feel": "Light, dewy",
+   "name": "innisfree Daily UV Defense Sunscreen SPF 36",
+   "keyFrom": [
+    "Cult Beauty",
+    "https://cultbeauty.co.uk/p/innisfree-daily-uv-defense-sunscreen-50ml/15227999"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-43": {
+   "brandFrom": "South Korea",
+   "key": [
+    "heartleaf",
+    "panthenol"
+   ],
+   "feel": "Silky",
+   "name": "Anua Heartleaf Silky Moisture Mild Sunscreen SPF 50+",
+   "keyFrom": [
+    "Beauty Bay",
+    "https://videos.beautybay.com/p/anua/heartleaf-silky-moisture-suncream"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-45": {
+   "brandFrom": "United States",
+   "key": [
+    "caffeine",
+    "peptide",
+    "ha"
+   ],
+   "feel": "Light gel",
+   "name": "Good Molecules Yerba Mate Wake Up Eye Gel",
+   "keyFrom": [
+    "Good Molecules",
+    "https://www.goodmolecules.com/s/good-molecules-yerba-mate-wake-up-eye-gel-15ml-2-pack"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-46": {
+   "brandFrom": "United Kingdom",
+   "key": [
+    "caffeine"
+   ],
+   "feel": "Light",
+   "name": "The INKEY List Caffeine Eye Cream",
+   "keyFrom": [
+    "The INKEY List",
+    "https://www.theinkeylist.com/products/caffeine-eye-cream"
+   ],
+   "price": {
+    "usd": 14.0,
+    "store": "The INKEY List",
+    "url": "https://www.theinkeylist.com/products/caffeine-eye-cream",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 15,
+    "unit": "ml"
+   },
+   "ingredients": null,
+   "scent": [
+    "no",
+    "The INKEY List page",
+    "https://www.theinkeylist.com/products/caffeine-eye-cream"
+   ]
+  },
+  "m-47": {
+   "brandFrom": "United States",
+   "key": [
+    "niacinamide",
+    "kojic",
+    "tranexamic",
+    "azelaic"
+   ],
+   "name": "Topicals Faded Brightening & Clearing Serum",
+   "keyFrom": [
+    "Topicals",
+    "https://mytopicals.com/products/faded-brightening-clearing-serum"
+   ],
+   "price": {
+    "usd": 28.0,
+    "store": "Topicals",
+    "url": "https://mytopicals.com/products/faded-brightening-clearing-serum",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 30,
+    "unit": "ml"
+   },
+   "ingredients": null
+  },
+  "m-51": {
+   "brandFrom": "United States",
+   "key": [
+    "tretinoin"
+   ],
+   "name": "Tretinoin from Nurx (prescription)",
+   "keyFrom": [
+    "Nurx",
+    "https://www.nurx.com/retinoid/tretinoin-cream-05-retin-a/"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-49": {
+   "brandFrom": "France",
+   "key": [
+    "retinol"
+   ],
+   "feel": "Cream",
+   "name": "RoC Retinol Correxion Deep Wrinkle Night Cream",
+   "keyFrom": [
+    "RoC",
+    "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/?bvstate=pg%3A4%2Fct%3Ar"
+   ],
+   "price": {
+    "usd": 21.99,
+    "store": "RoC",
+    "url": "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/",
+    "checked": "2026-12-30"
+   },
+   "size": {
+    "amount": 30,
+    "unit": "ml"
+   },
+   "ingredients": null,
+   "scent": [
+    "yes",
+    "RoC page",
+    "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-night-cream-1/"
+   ]
+  },
+  "m-50": {
+   "brandFrom": "France",
+   "key": [
+    "retinol"
+   ],
+   "feel": "Light and silky",
+   "name": "RoC Retinol Correxion Deep Wrinkle Face Serum",
+   "keyFrom": [
+    "RoC",
+    "https://www.rocskincare.com/products/retinol-correxion-deep-wrinkle-serum-1"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-55": {
+   "brandFrom": "",
+   "key": [
+    "hocl"
+   ],
+   "feel": "Mist",
+   "name": "AQUIA Hypochlorous Acid Spray",
+   "keyFrom": [
+    "Amazon",
+    "https://www.amazon.com/dp/B0F5QS4B8H"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  },
+  "m-56": {
+   "brandFrom": "United States",
+   "key": [],
+   "feel": "Mist",
+   "scent": [
+    "yes",
+    "Product page"
+   ],
+   "name": "OUAI St. Barts Hair and Body Mist",
+   "keyFrom": [
+    "Ulta",
+    "https://www.ulta.com/p/st-barts-hair-body-mist-pimprod2049054?pr_rd_page=8"
+   ],
+   "price": null,
+   "size": null,
+   "ingredients": null
+  }
+ }
+}

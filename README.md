@@ -69,7 +69,11 @@ The matcher does not diagnose skin conditions.
 
 The Apify key lives in Settings, Secrets and variables, Actions, under the name `APIFY_TOKEN`. Never put the key in a file.
 
-To change hashtags, edit the `TAGS` lists in `tiktok.yml`.
+Each morning the robot takes the next hashtag in `TAGS` and gets its most liked videos from the past month, from any creator. Each evening it visits one creator from the `WHO` list. Pressing "Run workflow" does the morning job with the next hashtag.
+
+It also saves what is said in each video, from TikTok's own captions. The AI reads it. The page does not show it, because the words belong to the creator. Some videos have no captions.
+
+To change hashtags, edit the `TAGS` list in `tiktok.yml`.
 
 If you prefer a no-code widget, paste its embed code into `feed.html`.
 
@@ -77,7 +81,9 @@ If you prefer a no-code widget, paste its embed code into `feed.html`.
 
 1. A visitor clicks "Ask AI about this" on a video.
 2. The page sends the caption and the question to the helper on Cloudflare.
-3. The helper asks an open AI model (Llama 3.3) and sends the answer back.
+3. The helper reads `videos.json`, finds the loaded TikToks that fit the question by words and by meaning, and picks the best parts of their scripts.
+4. It asks an open AI model, gpt-oss-120b, and sends the answer back. If that model fails, it tries Llama 3.3, then GLM 4.7 Flash. All of them share the free 10,000 neurons a day, which is about 40 questions. To change models, edit `MODELS`.
+5. Code checks the answer. It removes any @name that is not in the data, and it links only the videos the answer names.
 
 The address of the helper is in `ai.json`. Only this site may use it. There is no key to hide.
 
@@ -87,7 +93,22 @@ It runs on the Claude version of the page. Save a result there, then use "Copy f
 
 ## The skin type quiz
 
+### Explore, My Skincare and product cards
+
+- `explore.js` runs search, product pages, comparison, ingredients and the match score. `mine.js` runs My Skincare. `explore.css` styles both.
+- `facts.json` holds prices, sizes and main ingredients. To fix a price by hand, change `usd`, `store`, `url` and `checked`. `ingredients.json` holds the ingredient library.
+- `MENU` in `index.html` holds the menu groups.
+- The TikTok robot asks the AI helper to make product cards from the scripts, up to 10 videos a run. The link robot looks for prices and ingredient lists on brand pages each month.
+- Run `python3 check_data.py` to find mistakes in the data.
+- `DEVLOG.md` says what is done and what is next.
+
+### Find your sunscreen
+
+On the White cast check tab. `SUNN` holds the buttons and which products each one shows. `SUNF` says how each of Miscu's sunscreens feels and who it suits. `SASS` holds picks from Dr. Julian Sass's shop page. Do not copy scores from his database. Link to it instead.
+
 ### Pictures in the quiz
+
+The site opens on the quiz. Photos show only on answers that are hard to picture. Six of them are in this repo, next to `index.html`: `quiz-oily.jpg`, `quiz-combination.jpg`, `quiz-nose.jpg`, `quiz-pores.jpg`, `quiz-redness.jpg` and `quiz-breakouts.jpg`. To change one, upload a new photo with the same name. `OWN` in `index.html` holds the credits. `PICS` says which answer gets a photo, and `REALPIC` says which photo it is.
 
 - `SP` holds the skin drawings. They are original. `TONES` holds the four skin tones, and the drawings change when someone picks a tone.
 - `PICS` says which drawing goes with which answer.
@@ -109,7 +130,7 @@ The quiz is modeled on the GoodRx skin type quiz by Sarah Gupta, MD, reviewed by
 
 ## The comment sorter
 
-After the evening run, a Hugging Face model sorts new comments by topic: `Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7` (MIT license, works in Korean and English). It runs on GitHub for free. To change the topics, edit the `TOPICS` list in `tiktok.yml`. No training is needed.
+After each run, a Hugging Face model reads the new videos and comments: `MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7`, in the `Xenova` version made for JavaScript (MIT license, works in Korean and English). It runs on GitHub for free. For each video it decides if it is about Korean skincare, if it looks like an ad, what kind of video it is and which skin concerns it covers. For each comment it picks a topic. To change what it looks for, edit `KIND`, `ABOUT` and `TOPICS` in `tiktok.yml`. No training is needed.
 
 ## The link checker
 
@@ -200,8 +221,8 @@ Photos for the pads and the Korea cards come from the `photos` folder. Name the 
 
 ## Live search and white cast checks
 
-- `skin-ai-worker.js` looks at 2 things for each question: up to 2 TikTok videos by creators, and advice pages from the health sites in `ADVICE`. The creators in the `WHO` list come first. It throws out ads, brand accounts, shops and videos that never mention the issue. It cannot see view counts, so the 10,000 view rule applies only to the feed on the site. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
-- Each question uses 2 of 1,000 free searches a month. When they run out, the AI still answers without live search.
+- `skin-ai-worker.js` uses the TikToks loaded on the site first. It searches TikTok only when fewer than 2 loaded videos fit. It searches the health sites in `ADVICE` when a question needs advice. The creators in the `WHO` list come first. It throws out ads, brand accounts, shops and videos that never mention the issue. It cannot see view counts, so the 10,000 view rule applies only to the feed on the site. Add a Cloudflare secret named `TAVILY_KEY` to turn it on. Never put the key in a file here.
+- Each question uses 0, 1 or 2 of 1,000 free searches a month. When they run out, the AI still answers without live search.
 - `AD`, `BRANDISH` and `VIDEO` in the worker file decide which videos count.
 - The code counts the posts that mention a cast. The AI does not count them.
 - `products.json` holds a `cast` note for sunscreens: `level` is `low`, `some`, `high` or `unclear`, with sources.

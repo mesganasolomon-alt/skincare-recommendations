@@ -1,0 +1,627 @@
+{
+ "updated": "2026-12-30",
+ "items": {
+  "niacinamide": {
+   "name": "Niacinamide",
+   "inci": "Niacinamide",
+   "also": [
+    "vitamin b3",
+    "nicotinamide"
+   ],
+   "job": "Conditions skin",
+   "helps": [
+    "red",
+    "dark"
+   ],
+   "level": "agree",
+   "says": "In a 2025 study, a panel of dermatologists agreed on it for redness and dark spots.",
+   "watch": "",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ],
+    [
+     "Review of melasma creams (PMC9122278)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122278/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "azelaic": {
+   "name": "Azelaic acid",
+   "inci": "Azelaic Acid",
+   "also": [
+    "azelaic"
+   ],
+   "job": "Helps clear skin and fade marks",
+   "helps": [
+    "acne",
+    "dark"
+   ],
+   "level": "agree",
+   "says": "In a 2025 study, a panel of dermatologists agreed on it for acne and dark spots.",
+   "watch": "Some people feel tingling at first.",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ],
+    [
+     "Review of melasma creams (PMC9122278)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122278/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "salicylic": {
+   "name": "Salicylic acid",
+   "inci": "Salicylic Acid",
+   "also": [
+    "bha",
+    "beta hydroxy acid"
+   ],
+   "job": "Exfoliates inside the pore",
+   "helps": [
+    "acne",
+    "oily"
+   ],
+   "level": "agree",
+   "says": "In a 2025 study, a panel of dermatologists agreed on it for acne and oily skin.",
+   "watch": "It is a strong step. Do not stack it with other acids on the same night.",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "vitc": {
+   "name": "Vitamin C",
+   "inci": "Ascorbic Acid, and other forms",
+   "also": [
+    "ascorbic acid",
+    "vitamin c"
+   ],
+   "job": "Antioxidant",
+   "helps": [
+    "lines",
+    "dark"
+   ],
+   "level": "agree",
+   "says": "In a 2025 study, a panel of dermatologists agreed on it for fine lines and dark spots.",
+   "watch": "The study is about the ingredient. Other forms of vitamin C may not work the same way.",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "retinol": {
+   "name": "Retinol",
+   "inci": "Retinol",
+   "also": [
+    "retinoid",
+    "vitamin a"
+   ],
+   "job": "Speeds up skin renewal",
+   "helps": [
+    "lines",
+    "acne",
+    "dark",
+    "pores",
+    "oily"
+   ],
+   "level": "agree",
+   "says": "In a 2025 study, a panel of dermatologists agreed on retinoids for lines, acne, dark spots, large pores and oily skin.",
+   "watch": "Night only. It makes skin burn more easily. Do not use it if you are pregnant or trying to be.",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ],
+    [
+     "AAD: retinoid or retinol",
+     "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "tretinoin": {
+   "name": "Tretinoin",
+   "inci": "Tretinoin (a prescription medicine)",
+   "also": [
+    "retin-a",
+    "retinoic acid"
+   ],
+   "job": "Prescription vitamin A",
+   "helps": [
+    "lines",
+    "acne",
+    "dark"
+   ],
+   "level": "agree",
+   "says": "It is a retinoid. In a 2025 study, a panel of dermatologists agreed on retinoids for lines, acne and dark spots.",
+   "watch": "Prescription only. Night only. Ask your prescriber about pregnancy.",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ],
+    [
+     "AAD: retinoid or retinol",
+     "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "zincoxide": {
+   "name": "Zinc oxide",
+   "inci": "Zinc Oxide",
+   "also": [
+    "mineral filter",
+    "mineral sunscreen"
+   ],
+   "job": "Mineral sunscreen filter",
+   "helps": [
+    "sun",
+    "red",
+    "lines"
+   ],
+   "level": "agree",
+   "says": "In a 2025 study, a panel of dermatologists agreed on mineral sunscreen for fine lines and redness.",
+   "watch": "It is a white powder, so it can leave a white cast on brown and deep skin.",
+   "src": [
+    [
+     "Dermatologist agreement study, 2025",
+     "https://vivo.weill.cornell.edu/display/pubid40233838"
+    ],
+    [
+     "Marie Claire, with scientists",
+     "https://www.marieclaire.com/beauty/skincare/best-mineral-sunscreen-no-white-cast/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "tranexamic": {
+   "name": "Tranexamic acid",
+   "inci": "Tranexamic Acid",
+   "also": [
+    "txa"
+   ],
+   "job": "Helps fade marks",
+   "helps": [
+    "dark"
+   ],
+   "level": "some",
+   "says": "A review says it is well tolerated for melasma, and that more trials are needed.",
+   "watch": "",
+   "src": [
+    [
+     "Review of melasma creams (PMC9122278)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122278/"
+    ],
+    [
+     "Review of melasma care (PMC11128260)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128260/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "kojic": {
+   "name": "Kojic acid",
+   "inci": "Kojic Acid",
+   "also": [],
+   "job": "Helps fade marks",
+   "helps": [
+    "dark"
+   ],
+   "level": "some",
+   "says": "A review says it can help melasma as an extra next to the main treatment.",
+   "watch": "Another review prefers tranexamic acid because it is safer.",
+   "src": [
+    [
+     "Review of melasma creams (PMC9122278)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122278/"
+    ],
+    [
+     "Review of melasma care (PMC11128260)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128260/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "arbutin": {
+   "name": "Arbutin",
+   "inci": "Arbutin or Alpha-Arbutin",
+   "also": [
+    "alpha arbutin",
+    "alpha-arbutin"
+   ],
+   "job": "Helps fade marks",
+   "helps": [
+    "dark"
+   ],
+   "level": "some",
+   "says": "A review lists it among natural ingredients that showed some effect on dark spots. It also says the research is limited.",
+   "watch": "",
+   "src": [
+    [
+     "Review of natural ingredients for dark spots (PMC5843359)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843359"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "centella": {
+   "name": "Centella (cica)",
+   "inci": "Centella Asiatica Extract",
+   "also": [
+    "cica",
+    "tiger grass",
+    "gotu kola"
+   ],
+   "job": "Soothes and adds moisture",
+   "helps": [
+    "red",
+    "sensitive"
+   ],
+   "level": "some",
+   "says": "A K-beauty review reports more moisture and better skin repair. Many of the studies are small.",
+   "watch": "",
+   "src": [
+    [
+     "K-beauty review, JCAD",
+     "https://jcadonline.com/k-beauty-deciphering-the-global-sensation/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "snail": {
+   "name": "Snail mucin",
+   "inci": "Snail Secretion Filtrate",
+   "also": [
+    "snail"
+   ],
+   "job": "Adds moisture",
+   "helps": [
+    "dry",
+    "texture"
+   ],
+   "level": "some",
+   "says": "A K-beauty review cites studies on eye wrinkles, texture and healing. It says human studies are often small.",
+   "watch": "",
+   "src": [
+    [
+     "K-beauty review, JCAD",
+     "https://jcadonline.com/k-beauty-deciphering-the-global-sensation/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "ha": {
+   "name": "Hyaluronic acid",
+   "inci": "Sodium Hyaluronate or Hyaluronic Acid",
+   "also": [
+    "hyaluron",
+    "sodium hyaluronate"
+   ],
+   "job": "Holds water",
+   "helps": [
+    "dry"
+   ],
+   "level": "guide",
+   "says": "The American Academy of Dermatology tells people with dry skin to look for it.",
+   "watch": "",
+   "src": [
+    [
+     "AAD: tips for dry skin",
+     "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "shea": {
+   "name": "Shea butter",
+   "inci": "Butyrospermum Parkii (Shea) Butter",
+   "also": [
+    "shea"
+   ],
+   "job": "Softens and seals",
+   "helps": [
+    "dry"
+   ],
+   "level": "guide",
+   "says": "The American Academy of Dermatology tells people with dry skin to look for it.",
+   "watch": "",
+   "src": [
+    [
+     "AAD: tips for dry skin",
+     "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "ceramide": {
+   "name": "Ceramides",
+   "inci": "Ceramide NP, AP or EOP",
+   "also": [
+    "ceramide"
+   ],
+   "job": "Supports the skin barrier",
+   "helps": [
+    "dry",
+    "sensitive"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "panthenol": {
+   "name": "Panthenol",
+   "inci": "Panthenol",
+   "also": [
+    "vitamin b5",
+    "pro-vitamin b5"
+   ],
+   "job": "Adds moisture and soothes",
+   "helps": [
+    "dry",
+    "sensitive"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "hocl": {
+   "name": "Hypochlorous acid",
+   "inci": "Hypochlorous Acid",
+   "also": [
+    "hocl"
+   ],
+   "job": "Helps keep skin clean",
+   "helps": [
+    "acne"
+   ],
+   "level": "guide",
+   "says": "Cleveland Clinic says it may help limit breakouts after a workout.",
+   "watch": "On your face, use only a spray made for skin. The cleaning kind is different.",
+   "src": [
+    [
+     "Cleveland Clinic",
+     "https://health.clevelandclinic.org/hypochlorous-acid-skin-care/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "heartleaf": {
+   "name": "Heartleaf",
+   "inci": "Houttuynia Cordata Extract",
+   "also": [
+    "houttuynia"
+   ],
+   "job": "Used to soothe",
+   "helps": [
+    "red",
+    "sensitive"
+   ],
+   "level": "early",
+   "says": "A medical training site found no human trials that test it alone on skin.",
+   "watch": "",
+   "src": [
+    [
+     "Empire Medical Training on herbal skincare",
+     "https://www.empiremedicaltraining.com/blog/hanbang-korean-herbal-skincare-evidence/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "mugwort": {
+   "name": "Mugwort",
+   "inci": "Artemisia Extract",
+   "also": [
+    "artemisia",
+    "ssuk"
+   ],
+   "job": "Used to soothe",
+   "helps": [
+    "red",
+    "sensitive"
+   ],
+   "level": "early",
+   "says": "A medical training site found no human trials that test it alone on skin.",
+   "watch": "",
+   "src": [
+    [
+     "Empire Medical Training on herbal skincare",
+     "https://www.empiremedicaltraining.com/blog/hanbang-korean-herbal-skincare-evidence/"
+    ]
+   ],
+   "checked": "2026-12-30"
+  },
+  "teatree": {
+   "name": "Tea tree",
+   "inci": "Melaleuca Alternifolia (Tea Tree) Extract or Oil",
+   "also": [
+    "tea tree"
+   ],
+   "job": "Used on breakout-prone skin",
+   "helps": [
+    "acne"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "caffeine": {
+   "name": "Caffeine",
+   "inci": "Caffeine",
+   "also": [],
+   "job": "Used on puffy eyes",
+   "helps": [
+    "eyes"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "rice": {
+   "name": "Rice bran",
+   "inci": "Oryza Sativa (Rice) Bran Extract",
+   "also": [
+    "rice"
+   ],
+   "job": "Conditions skin",
+   "helps": [
+    "dry",
+    "dull"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "glutathione": {
+   "name": "Glutathione",
+   "inci": "Glutathione",
+   "also": [],
+   "job": "Antioxidant",
+   "helps": [
+    "dull"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "noni": {
+   "name": "Noni",
+   "inci": "Morinda Citrifolia Fruit Extract",
+   "also": [],
+   "job": "Conditions skin",
+   "helps": [
+    "dry"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "greentea": {
+   "name": "Green tea",
+   "inci": "Camellia Sinensis Leaf Extract",
+   "also": [],
+   "job": "Antioxidant",
+   "helps": [
+    "sensitive"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "mungbean": {
+   "name": "Mung bean",
+   "inci": "Vigna Radiata Seed Extract",
+   "also": [],
+   "job": "Gently polishes skin",
+   "helps": [
+    "texture"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "birch": {
+   "name": "Birch juice",
+   "inci": "Betula Platyphylla Japonica Juice",
+   "also": [
+    "birch"
+   ],
+   "job": "Adds moisture",
+   "helps": [
+    "dry"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "zinc": {
+   "name": "Zinc PCA",
+   "inci": "Zinc PCA",
+   "also": [],
+   "job": "Used on oily skin",
+   "helps": [
+    "oily"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "allantoin": {
+   "name": "Allantoin",
+   "inci": "Allantoin",
+   "also": [],
+   "job": "Soothes",
+   "helps": [
+    "sensitive"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "peptide": {
+   "name": "Peptides",
+   "inci": "Many kinds",
+   "also": [
+    "peptide"
+   ],
+   "job": "Conditions skin",
+   "helps": [
+    "lines"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  },
+  "acerola": {
+   "name": "Acerola",
+   "inci": "Malpighia Glabra (Acerola) Fruit Extract",
+   "also": [],
+   "job": "A fruit with vitamin C",
+   "helps": [
+    "dull"
+   ],
+   "level": "none",
+   "says": "",
+   "watch": "",
+   "src": [],
+   "checked": ""
+  }
+ }
+}
