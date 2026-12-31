@@ -48,7 +48,7 @@ jobs:
           const words = t => new Set(String(t).toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'for', 'with', 'spf', 'serum', 'cream', 'toner', 'cleanser', 'sunscreen'].includes(w)));
           const sameProduct = (a, b) => { const x = [...words(a)], y = words(b); return !x.length || x.filter(w => y.has(w)).length / x.length >= 0.4; };
 
-          const out = {}, jobs = [];
+          const out = {}, jobs = [], notes = [];
           for (const p of products) {
             out[p.id] = { state: 'unknown', name: p.name };
             try {
@@ -73,7 +73,8 @@ jobs:
                 o.title = String(row.title).slice(0, 160);
                 o.state = !sameProduct(j.name, row.title) ? 'different' : row.inStock === false ? 'out' : row.inStock === true ? 'ok' : 'unknown';
               }
-            } catch (e) { console.log('Batch skipped:', e.message); }
+              notes.push(`Amazon sent ${rows.length} rows for ${set.length} products.${rows[0]?.error ? ' First problem: ' + String(rows[0].errorDescription || rows[0].error).slice(0, 140) : ''}`);
+            } catch (e) { notes.push('Amazon check skipped: ' + e.message.slice(0, 200)); }
           }
 
           // TikTok's free embed address says whether an account exists.
@@ -91,7 +92,7 @@ jobs:
           const rows = Object.values(out).sort((a, b) => order.indexOf(a.state) - order.indexOf(b.state));
           const report = ['| Product | Result | Amazon title |', '|---|---|---|', ...rows.map(r => `| ${r.name} | ${say[r.state]} | ${(r.title || '').replace(/\|/g, '/')} |`)].join('\n');
           console.log(rows.map(r => `${say[r.state]}: ${r.name}`).join('\n'));
-          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n');
+          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, notes.map(n => '- ' + n + '\n').join('') + '\n' + report + '\n');
           SCRIPT
           node /tmp/links.mjs
       - name: Look for free product photos
@@ -136,13 +137,83 @@ jobs:
           fs.writeFileSync('free-photos.json', JSON.stringify({ checked: new Date().toISOString(), items }, null, 1) + '\n');
           SCRIPT
           node /tmp/photos.mjs
+      - name: Check prices and ingredient lists
+        continue-on-error: true
+        run: |
+          cat > /tmp/prices.mjs <<'SCRIPT'
+          import fs from 'node:fs';
+          // Reads the brand or store page of each product, once a month. It costs nothing.
+          // It saves the price, the size and the ingredient list in facts.json, with the store and the date. It keeps old prices, and it notes when an ingredient list changes.
+          const NO = /(^|\.)(amazon\.com|a\.co|oliveyoung\.com|manuals\.plus|sephora\.com|adorebeauty\.com\.au|cultbeauty\.co\.uk|beautybay\.com|skinrecipe\.eu)$/, SKIP = u => NO.test(new URL(u).hostname);   // stores that do not allow this, or do not sell in US dollars
+          const UA = 'SkincareRecommendations/1.0 (github.com/mesganasolomon-alt/skincare-recommendations)', today = new Date().toISOString().slice(0, 10);
+          const products = JSON.parse(fs.readFileSync('products.json', 'utf8')), F = JSON.parse(fs.readFileSync('facts.json', 'utf8'));
+          const get = u => fetch(u, { headers: { 'user-agent': UA, accept: 'text/html,application/json' }, signal: AbortSignal.timeout(25000) });
+          // Asks robots.txt first. If the site says no, we stay out.
+          const rules = new Map();
+          async function allowed(u) {
+            const { origin, pathname } = new URL(u);
+            if (!rules.has(origin)) try {
+              const r = await get(origin + '/robots.txt'), t = r.ok ? await r.text() : ''; let on = false, no = [];
+              for (const l of t.split('\n')) { const [k, ...v] = l.split('#')[0].split(':'), val = v.join(':').trim(); if (/^user-agent$/i.test(k.trim())) on = val === '*'; else if (on && /^disallow$/i.test(k.trim()) && val) no.push(val); }
+              rules.set(origin, no);
+            } catch { rules.set(origin, []); }
+            return !rules.get(origin).some(p => new RegExp('^' + p.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*')).test(pathname));
+          }
+          const flat = o => (Array.isArray(o) ? o.flatMap(flat) : o && typeof o === 'object' ? [o, ...flat(o['@graph'] || []), ...flat(o.hasVariant || [])] : []);
+          const clean = h => h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<\/(p|div|li|h\d|summary|button|span)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/&[a-z]+;|&#\d+;/gi, ' ');
+          // An ingredient list is a line with at least 8 commas and some words every list has.
+          function listOf(html) {
+            const lines = clean(html).split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(l => l.length > 90 && l.length < 5000 && (l.match(/,/g) || []).length >= 8);
+            const known = /\b(water|aqua|glycerin|butylene glycol|phenoxyethanol|1,2-hexanediol|tocopherol|xanthan gum|dimethicone|disodium edta|ethylhexylglycerin|carbomer|propanediol|pentylene glycol)\b/gi;
+            const best = lines.map(l => ({ l, n: new Set((l.match(known) || []).map(x => x.toLowerCase())).size })).filter(x => x.n >= 3).sort((a, b) => b.n - a.n)[0];
+            return best ? best.l.replace(/^(full )?ingredients?( list)?\s*:?\s*/i, '').slice(0, 4000) : '';
+          }
+          const say = [];
+          for (const p of products) {
+            const f = F.items[p.id]; if (!f || f.name !== p.name) continue;
+            const urls = [...new Set([f.price?.url, p.src?.[1], p.url].filter(u => /^https:/.test(u || '') && !SKIP(u)))];
+            let price = null, list = '', size = null, why = urls.length ? '' : 'no page we can read';
+            for (const u of urls) try {
+              if (!(await allowed(u))) { why = 'the site asks robots to stay out'; continue; }
+              const r = await get(u); await new Promise(d => setTimeout(d, Number(process.env.WAIT ?? 2500)));
+              if (!r.ok) { why = 'page said ' + r.status; continue; }
+              const html = await r.text(), host = new URL(u).hostname.replace(/^(www|us)\./, ''), store = f.price?.url && new URL(f.price.url).hostname === new URL(u).hostname ? f.price.store : host;
+              const ld = [...html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].flatMap(m => { try { return flat(JSON.parse(m[1])); } catch { return []; } }).filter(o => /Product/.test(String(o['@type'])));
+              const offers = ld.flatMap(o => (Array.isArray(o.offers) ? o.offers : [o.offers])).filter(Boolean).flatMap(o => [o, ...(Array.isArray(o.offers) ? o.offers : [])]);
+              const usd = offers.filter(o => o.priceCurrency === 'USD').map(o => ({ usd: Number(o.price ?? o.lowPrice), out: /OutOfStock|SoldOut/i.test(String(o.availability)) })).filter(o => o.usd > 1 && o.usd < 300);
+              const meta = Number(html.match(/(?:og|product):price:amount"[^>]*content="([\d.]+)"/)?.[1]), cur = html.match(/(?:og|product):price:currency"[^>]*content="(\w+)"/)?.[1];
+              const got = usd.length ? usd.reduce((a, b) => (b.usd < a.usd ? b : a)) : cur === 'USD' && meta > 1 ? { usd: meta, out: false } : null;
+              if (got && !price) { price = { usd: got.usd, store, url: u, checked: today, ...(got.out ? { stock: 'out' } : {}), ...(f.price?.note && f.price.url === u ? { note: f.price.note } : {}) }; const s = (ld[0]?.name + ' ' + (html.match(/<title[^>]*>([^<]*)/i)?.[1] || '')).match(/(\d{2,3}(?:\.\d+)?) ?(ml|g)\b/i); if (s) size = { amount: Number(s[1]), unit: s[2].toLowerCase() }; }
+              if (!list) { list = listOf(html); if (list) f.ingredientsFrom = [store, u]; }
+              if (price && list) break;
+            } catch (e) { why = e.message.slice(0, 80); }
+            if (price) {
+              if (f.price && f.price.store === price.store && f.price.usd !== price.usd) f.priceHistory = [...(f.priceHistory || []), { usd: f.price.usd, store: f.price.store, checked: f.price.checked }].slice(-24);
+              f.price = price; if (size && !f.size) f.size = size;
+            }
+            if (list) {
+              const norm = t => t.toLowerCase().replace(/[^a-z0-9,]/g, '');
+              if (f.ingredients && norm(f.ingredients) !== norm(list)) { f.ingredientsBefore = f.ingredients; f.ingredientsChanged = today; }
+              f.ingredients = list; f.ingredientsChecked = today;
+            }
+            say.push(`| ${p.name} | ${price ? '$' + price.usd.toFixed(2) + ' at ' + price.store : 'none'} | ${list ? 'yes' : 'no'} | ${price && list ? '' : why || 'not found on the page'} |`);
+          }
+          F.updated = today;
+          fs.writeFileSync('facts.json', JSON.stringify(F, null, 1) + '\n');
+          const report = ['', '| Product | Price | Ingredient list | Note |', '|---|---|---|---|', ...say].join('\n');
+          console.log(report);
+          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n');
+          SCRIPT
+          [ -f facts.json ] && node /tmp/prices.mjs
       - name: Save the result
         run: |
           git config user.name "link-robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add links.json
           [ -f free-photos.json ] && git add free-photos.json
+          [ -f facts.json ] && git add facts.json
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Check product links"
           git pull --rebase
           git push
+
