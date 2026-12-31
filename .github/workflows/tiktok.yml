@@ -1,10 +1,10 @@
-# Gets new Korean skincare TikToks twice a day and saves them in videos.json
+# Gets the biggest Korean skincare TikToks and what is said in them, and saves them in videos.json
 name: Update TikToks
 
 on:
   schedule:
-    - cron: "17 13 * * *"   # once in the morning (US Eastern)
-    - cron: "17 23 * * 1-6" # once in the evening (US Eastern). Sunday is for the Olive Young robot
+    - cron: "17 13 * * *"   # morning (US Eastern): the biggest videos under one Korean skincare hashtag
+    - cron: "17 23 * * 1-6" # evening (US Eastern): one of your creators, and comments. Sunday is for the Olive Young robot
   workflow_dispatch:         # adds a "Run workflow" button
 
 permissions:
@@ -15,33 +15,30 @@ concurrency: save-to-repo
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
       - name: Get videos from Apify
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          EVENT: ${{ github.event_name }}
         run: |
           cat > /tmp/get.mjs <<'SCRIPT'
           import fs from 'node:fs';
 
-          // CHANGE THESE: hashtags to follow. Each evening takes one hashtag. Trend checks get every second turn, and melanin-rich skin gets half of the rest.
-          const TAGS = {
-            // Hashtags doctors use. A hashtag does not prove someone is a doctor.
-            doctor: ['피부과전문의', 'dermtok', 'koreandermatologist', '피부과의사추천', 'dermatologistrecommended', '피부과의사', 'dermreacts', '약국화장품', 'dermatologistapproved', '피부과화장품', 'dermapproved', 'boardcertifieddermatologist', 'skindoctor'],
-            // Korean beauty, Olive Young and brands
-            kbeauty: ['koreanskincare', 'oliveyoung', 'torriden', '올리브영추천템', 'aestura', 'kbeauty', 'roundlab', '스킨케어추천', 'illiyoon', 'mediheal', 'glassskin', 'drg', '내돈내산', 'zeroid', 'dalba', 'kbeautyroutine', 'rejuran', 'beplain', 'skincarerecommendations', 'snature', 'wellage', 'biohealboh'],
-            // White cast and melanin-rich skin
-            melanin: ['blackgirlkoreanskincare', 'sunscreenfordarkskin', 'koreanskincareblackgirl', 'nowhitecast', 'melaninskincare', 'brownskinsunscreen', 'blackgirlskincare', 'zerowhitecast', 'blackskincare', 'melaninsunscreen', 'browngirlskincare', 'whitecast', 'blackgirlskincareroutine', 'skincareforblackwomen', 'darkskinskincare', '백탁없는선크림', 'skinofcolor'],
-            // Videos that question a trend. Only ones with words like "myth" or "worth it" are kept.
-            trend: ['dermreacts', 'skincaremyths', 'skincaretrends', 'dermatologistreacts', 'viralskincare', 'pdrn', 'collagenmask', 'spicule', 'skincaremythbusting'],
-            // Skin concerns and skin types
-            concern: ['피부장벽', '여드름관리', 'skinbarrier', '수부지', '기미잡티', '홍조관리', 'acneproneskin', '건성피부', '민감성피부', '트러블진정', '지성피부', 'barrierrepair', '색소침착', '속건조', '슬로우에이징', '탄력관리', 'hyperpigmentationtreatment', 'darkspotcare', 'pih'],
-          };
-          const PER_TAG = 5;     // Morning: 3 of your creators, 5 videos each. Evening: 1 more creator, 1 hashtag and 5 comments. Fits the free $5.
-          // Every third evening is a white cast night: no new videos, 15 comments instead.
-          const COMMENTS = 5, CAST_NIGHT = 15;
-          const KEEP = 90;       // videos to keep on the site
+          // CHANGE THESE: Korean skincare hashtags. Each morning takes the next one and gets its most liked videos from the past month.
+          // The second word is the group on the site: kbeauty, melanin, doctor, concern or trend.
+          const TAGS = [
+            ['koreanskincare', 'kbeauty'], ['blackgirlkoreanskincare', 'melanin'], ['kbeauty', 'kbeauty'], ['koreanskincareroutine', 'kbeauty'], ['koreansunscreen', 'melanin'],
+            ['glassskin', 'kbeauty'], ['koreandermatologist', 'doctor'], ['koreanskincareproducts', 'kbeauty'], ['koreanskincareforblackwomen', 'melanin'], ['oliveyoung', 'kbeauty'],
+            ['koreanskincaretips', 'concern'], ['kbeautytok', 'kbeauty'], ['kbeautyforblackwomen', 'melanin'], ['pdrn', 'trend'], ['koreanbeauty', 'kbeauty'],
+            ['koreanskincareforacne', 'concern'], ['koreantoner', 'kbeauty'], ['koreansunscreenfordarkskin', 'melanin'], ['스킨케어추천', 'kbeauty'], ['koreanskincareviral', 'kbeauty'],
+          ];
+          const PER_TAG = 12;    // Morning: 12 big videos. Evening: 5 videos from 1 creator, 4 missing scripts and 5 comments. Fits the free $5.
+          const PER_CREATOR = 5, FILL = 4;
+          const COMMENTS = 5, CAST_NIGHT = 15;   // Every third evening is a white cast night with 15 comments.
+          const KEEP = 90, KEEP_MINE = 30;   // videos to keep on the site, and how many of them can be from your creators
+          const SCRIPT = 3000;   // letters to keep from what is said in a video. The site gives this to the AI and does not show it.
 
           // Videos that mention these stay off the site.
           const RISKY = /lemon|toothpaste|baking soda|mole remov|skin (whiten|bleach|lighten)|glutathione (drip|inject|iv|shot)|mercury|derma ?roll|micro ?needl|\btca\b|melanotan|nasal tan|hydrogen peroxide|diy (pdrn|botox|filler|inject)|self.?inject|at.?home inject|레몬|치약|베이킹소다|점 ?빼기|수은|더마롤러|셀프 ?(주사|시술|필링)|자가 ?(주사|시술)/i;
@@ -54,62 +51,112 @@ jobs:
 
           const token = process.env.APIFY_TOKEN;
           if (!token) throw new Error('APIFY_TOKEN is missing. Add it in Settings, Secrets and variables, Actions.');
-          const now = new Date(), day = Math.floor(now / 86400000), evening = now.getUTCHours() >= 18, castNight = evening && day % 3 === 0;
-          const group = {};
-          const half = Math.floor(day / 2), g = day % 2 ? 'trend' : ['melanin', 'kbeauty', 'melanin', 'doctor', 'melanin', 'concern'][half % 6];
-          if (evening && !castNight) group[TAGS[g][(g === 'trend' ? half : Math.floor(half / (g === 'melanin' ? 2 : 6))) % TAGS[g].length]] = g;
-          // Your creators come first. The list is read from "const WHO" in index.html, so you edit it in one place.
+          // Words that show a video is about Korean skincare. If none is there, the Hugging Face model decides in a later step.
+          const KOREAN = /korea|k-?beauty|k-?skin|glass ?skin|olive ?young|[가-힣]|cosrx|anua|torriden|round ?lab|beauty ?of ?joseon|tirtir|mediheal|medicube|skin ?1004|numbuzin|aestura|isntree|laneige|innisfree|biodance|celimax|haruharu|some ?by ?mi|illiyoon|mixsoon|axis-?y|purito|pyunkang|dr\.? ?jart|sulwhasoo|heimish|beplain|manyo|d.?alba|eqqual/i;
+
+          const now = new Date(), day = Math.floor(now / 86400000), evening = process.env.EVENT !== 'workflow_dispatch' && now.getUTCHours() >= 18, castNight = evening && day % 3 === 0;
+          // "Run workflow" always does the morning job. Each press takes the next hashtag.
+          let file = {};
+          try { file = JSON.parse(fs.readFileSync('videos.json', 'utf8')); } catch {}
+          const turn = (file.turn ?? -1) + (evening ? 0 : 1), [tag, tagGroup] = TAGS[Math.max(0, turn) % TAGS.length];
+          // Your creators. The list is read from "const WHO" in index.html, so you edit it in one place.
           const page = fs.existsSync('index.html') ? fs.readFileSync('index.html', 'utf8') : '';
           const WHO = [...(page.match(/const WHO=\[([\s\S]*?)\];/)?.[1] || '').matchAll(/\btt:'([\w.]+)'/g)].map(m => m[1]);
-          const creators = WHO.length && !castNight ? [...new Set((evening ? [3] : [0, 1, 2]).map(n => WHO[(day * 4 + n) % WHO.length]))] : [];
-          const tags = Object.keys(group);
+          const creators = WHO.length && evening ? [WHO[day % WHO.length]] : [];
           // Accounts that belong to a brand are promotion, so they stay out.
           const plain = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
           const BRANDS = [...[...(page.match(/const BR=\[([\s\S]*?)\n?\];/)?.[1] || '').matchAll(/\{n:['"]([^'"]+)/g)].map(m => m[1]), ...[...(page.match(/const B=\{(.*)/)?.[1] || '').matchAll(/(?:^|,)'?([\w .]+)'?:\//g)].map(m => m[1]), 'medicube'].map(plain).filter(n => n.length > 3);
           const isBrand = w => BRANDS.some(n => plain(w).startsWith(n) || plain(w).endsWith(n));
           const good = v => v.plays >= MIN.views && v.likes >= MIN.likes && (v.comments === undefined || v.comments >= MIN.comments) && !PAID.test(v.text) && !isBrand(v.who);
 
-          // max stops one request from spending more than half a cent per item.
+          // max stops one request from spending more than planned.
           const apify = async (robot, max, input) => {
-            const r = await fetch(`https://api.apify.com/v2/acts/clockworks~${robot}/run-sync-get-dataset-items?timeout=280&maxTotalChargeUsd=${max}`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` }, body: JSON.stringify(input) });
-            if (!r.ok) throw new Error(`Apify said ${r.status}: ${(await r.text()).slice(0, 300)}`);
+            const go = () => fetch(`https://api.apify.com/v2/acts/clockworks~${robot}/run-sync-get-dataset-items?timeout=290&maxTotalChargeUsd=${max.toFixed(3)}`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${token}` }, body: JSON.stringify(input) });
+            let r = await go();
+            // A short outage gets one more try after 20 seconds.
+            if (r.status === 429 || r.status >= 500) { console.log(`Apify said ${r.status}. Trying once more.`); await new Promise(s => setTimeout(s, 20000)); r = await go(); }
+            if (!r.ok) {
+              const why = { 401: 'The APIFY_TOKEN secret is wrong or old.', 402: 'Your free Apify credit is used up for this month.', 403: 'Apify refused. Your free credit may be used up, or the token may be old.' }[r.status] || '';
+              throw new Error(`Apify said ${r.status}. ${why} ${(await r.text()).slice(0, 300)}`);
+            }
             return r.json();
           };
-          const none = { shouldDownloadVideos: false, shouldDownloadCovers: false, shouldDownloadSubtitles: false, shouldDownloadSlideshowImages: false };
+          // Captions are free. Asking Apify to listen to a video costs much more, so we never do.
+          const none = { shouldDownloadVideos: false, shouldDownloadCovers: false, shouldDownloadSlideshowImages: false, downloadSubtitlesOptions: 'DOWNLOAD_SUBTITLES' };
+          const ROBOT = 'tiktok-scraper';
           let errors = 0;
-          const tryGet = async (...a) => { try { return await apify(...a); } catch (e) { errors++; console.log('Skipped: ' + e.message); return []; } };
-          let file = {};
-          try { file = JSON.parse(fs.readFileSync('videos.json', 'utf8')); } catch {}
-          // The first visit to a creator gets their most watched videos. After that it gets the newest ones.
-          const met = file.met || [], mine = [];
-          for (const [sort, list] of [['popular', creators.filter(c => !met.includes(c))], ['latest', creators.filter(c => met.includes(c))]]) if (list.length) {
-            const a = await tryGet('tiktok-profile-scraper', list.length * PER_TAG * 0.005, { profiles: list, resultsPerPage: PER_TAG, profileSorting: sort, excludePinnedPosts: true, ...none });
-            if (a.length && sort === 'popular') met.push(...list);
-            mine.push(...a);
+          // Prints a line, and shows it on the page of this run too.
+          const note = t => { console.log(t); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '- ' + t + '\n'); };
+          const tryGet = async (...a) => { try { return (await apify(...a)).filter(v => v && v.id); } catch (e) { errors++; note('Skipped: ' + e.message); return []; } };
+
+          // What is said in the video, from TikTok's own captions. English first, then Korean.
+          const scriptOf = async v => {
+            const l = v.videoMeta?.subtitleLinks || [], rank = x => (/^(eng|en)/i.test(x.language) ? 0 : /^(kor|ko)/i.test(x.language) ? 1 : 2) + (/asr/i.test(x.source) ? 0 : 0.5);
+            for (const x of [...l].sort((a, b) => rank(a) - rank(b)).filter(x => rank(x) < 2).slice(0, 2)) for (const u of [x.downloadLink, x.tiktokLink]) if (/^https:\/\//.test(u || '')) try {
+              const r = await fetch(u, { signal: AbortSignal.timeout(15000), headers: new URL(u).hostname === 'api.apify.com' ? { authorization: `Bearer ${token}` } : {} });
+              if (!r.ok) continue;
+              const t = await r.text();
+              if (!/-->/.test(t)) continue;
+              const lines = t.split(/\r?\n/).map(q => q.replace(/<[^>]+>/g, '').trim()).filter(q => q && !/-->|^WEBVTT|^\d+$|^(NOTE|STYLE|Kind:|Language:)/.test(q));
+              const text = lines.filter((q, i) => q !== lines[i - 1]).join(' ').replace(/\s+/g, ' ').slice(0, SCRIPT);
+              if (text.length > 20) return text;
+            } catch {}
+            return '';
+          };
+
+          const met = file.met || [];
+          let mine = [], found = [];
+          if (creators.length) {
+            // The first visit to a creator gets their most watched videos. After that it gets the newest ones.
+            const isNew = !met.includes(creators[0]);
+            mine = await tryGet(ROBOT, PER_CREATOR * 0.0037 + 0.002, { profiles: creators, resultsPerPage: PER_CREATOR, profileSorting: isNew ? 'popular' : 'latest', excludePinnedPosts: true, ...none });
+            if (mine.length && isNew) met.push(...creators);
           }
-          const found = tags.length ? await tryGet('tiktok-hashtag-scraper', tags.length * PER_TAG * 0.005, { hashtags: tags, resultsPerPage: PER_TAG, ...none }) : [];
-          if (errors && !mine.length && !found.length) throw new Error('Apify sent nothing. Read the "Skipped" line above.');
+          if (!evening) {
+            found = await tryGet(ROBOT, PER_TAG * 0.0063 + 0.002, { searchQueries: ['#' + tag], videoSearchSorting: 'MOST_LIKED', videoSearchDateFilter: 'PAST_MONTH', resultsPerPage: PER_TAG, ...none });
+            if (!found.length) found = await tryGet(ROBOT, PER_TAG * 0.0037 + 0.002, { hashtags: [tag], resultsPerPage: PER_TAG, ...none });
+          }
+          // Older videos that have no script yet get one, a few each evening.
+          const fill = evening ? (file.videos || []).filter(v => v.script === undefined).sort((a, b) => b.plays - a.plays).slice(0, FILL) : [];
+          const filled = fill.length ? await tryGet(ROBOT, fill.length * 0.0037 + 0.002, { postURLs: fill.map(v => v.url), resultsPerPage: 1, ...none }) : [];
+          if (errors && !mine.length && !found.length && !filled.length) { console.log('::error::Apify sent nothing. Read the "Skipped" line on the page of this run.'); process.exit(1); }
           const got = [...mine, ...found], isMine = v => WHO.includes(String(v.authorMeta?.name || '').toLowerCase());
 
-          // Apify says which hashtag it searched. If that is missing, use the video's own hashtags.
-          const clean = t => String(t || '').replace(/^#/, '').toLowerCase();
-          const from = v => tags.find(t => t === clean(v.searchHashtag?.name) || t === clean(v.input)) || tags.find(t => (v.hashtags || []).some(h => clean(h.name) === t)) || tags.find(t => clean(v.text).includes('#' + t)) || '';
-
-          const fresh = got
+          const picked = got
             .filter(v => /^https:\/\/www\.tiktok\.com\/@[^/]+\/video\/\d+/.test(v.webVideoUrl || '') && !v.isAd && !v.isSponsored && !v.authorMeta?.ttSeller)
             .filter(v => isMine(v) || !v.authorMeta?.commerceUserInfo?.commerceUser)   // business accounts, unless you follow them
             .filter(v => !PAID.test(v.text || ''))
-            .filter(v => SKIN.test(v.text || '') && !RISKY.test(v.text))
+            .filter(v => !RISKY.test(v.text || ''))
             .filter(v => /^(en|ko|un)?$/.test(v.textLanguage || ''))   // English videos, plus Korean ones that get translated
-            .map(v => ({ id: String(v.id), url: v.webVideoUrl, who: '@' + (v.authorMeta?.name || ''), text: String(v.text).slice(0, 600), plays: v.playCount || 0, likes: v.diggCount || 0, comments: v.commentCount || 0, date: v.createTimeISO || '', tag: from(v), group: isMine(v) ? 'creator' : group[from(v)] || '' }))
-            .filter(good)
-            .filter(v => v.group !== 'trend' || DOUBT.test(v.text));   // trend videos must question the trend
+            .map(v => ({ id: String(v.id), url: v.webVideoUrl, who: '@' + (v.authorMeta?.name || ''), text: String(v.text).slice(0, 600), plays: v.playCount || 0, likes: v.diggCount || 0, comments: v.commentCount || 0, date: v.createTimeISO || '', tag: isMine(v) ? '' : tag, group: isMine(v) ? 'creator' : tagGroup, raw: v }))
+            .filter(good);
+          const fresh = [];
+          for (const { raw, ...v } of picked) {
+            v.script = await scriptOf(raw);
+            const all = v.text + ' ' + v.script;
+            if (!SKIN.test(all) || RISKY.test(v.script)) continue;
+            if (v.group === 'trend' && !DOUBT.test(all)) v.group = 'kbeauty';   // only videos that question a trend count as a trend check
+            if (v.group !== 'creator' && !KOREAN.test(all)) v.check = true;     // the model decides
+            fresh.push(v);
+          }
 
           const old = file.videos || [];
+          for (const v of old) {
+            const r = filled.find(x => String(x.id) === v.id);
+            if (r) { v.script = await scriptOf(r); v.plays = r.playCount || v.plays; v.likes = r.diggCount || v.likes; delete v.kind; delete v.about; }
+            else if (fill.includes(v)) v.script = '';
+            if (v.group !== 'creator' && !WHO.includes(v.who.slice(1).toLowerCase()) && v.kind === undefined && !KOREAN.test(v.text + ' ' + (v.script || ''))) v.check = true;
+          }
           const seen = new Set();
           const dropped = old.filter(v => !good(v)).map(v => v.url);   // older videos must pass the rule too
-          const videos = [...fresh, ...old.filter(good)].filter(v => !seen.has(v.id) && seen.add(v.id)).sort((a, b) => (b.group === 'creator') - (a.group === 'creator')).slice(0, KEEP);   // your creators stay longest
-          console.log(`${[...creators.map(c => '@' + c), ...tags.map(t => '#' + t)].join(' ')}: Apify sent ${got.length}, ${fresh.length} passed the rule, ${dropped.length} old ones removed, site now has ${videos.length}.`);
+          const videos = [...fresh, ...old.filter(good)].filter(v => !seen.has(v.id) && seen.add(v.id));
+          // Trending means many views for how old the video is. index.html has the same sum.
+          const heat = v => v.plays / Math.pow(Math.max(0, (now - new Date(v.date || 0)) / 86400000) + 3, 1.2);
+          videos.sort((a, b) => heat(b) - heat(a));
+          let n = 0;
+          const stay = videos.filter(v => v.group !== 'creator' || ++n <= KEEP_MINE).slice(0, KEEP);
+          videos.length = 0; videos.push(...stay);
+          note(`${creators.length ? '@' + creators[0] : '#' + tag}: Apify sent ${got.length}, ${fresh.length} passed the rule, ${fresh.filter(v => v.script).length} have a script, ${filled.length} older ones checked for a script, ${dropped.length} old ones removed, site now has ${videos.length}.`);
 
           // Evening: read comments on one product video, sunscreen first. No usernames are saved. The next step sorts them by topic.
           let said = (file.said || []).filter(c => !dropped.includes(c.url)), read = file.read || [], talk = (file.talk || []).filter(c => !dropped.includes(c.url));
@@ -130,8 +177,8 @@ jobs:
               console.log(`Read ${c.length} comments. ${add.length} mention white cast.`);
             } catch (e) { console.log('Comments skipped: ' + e.message); }
           }
-          if (!fresh.length && !dropped.length && read.length === (file.read || []).length && !mine.length) { console.log('Nothing new to save.'); process.exit(0); }
-          fs.writeFileSync('videos.json', JSON.stringify({ updated: new Date().toISOString(), videos, said, talk, read, met }, null, 1) + '\n');
+          if (!fresh.length && !dropped.length && read.length === (file.read || []).length && !mine.length && !filled.length && !found.length) { console.log('Nothing new to save.'); process.exit(0); }
+          fs.writeFileSync('videos.json', JSON.stringify({ updated: new Date().toISOString(), videos, said, talk, read, met, turn }, null, 1) + '\n');
           SCRIPT
           node /tmp/get.mjs
       - uses: actions/cache@v4
@@ -151,7 +198,8 @@ jobs:
           const korean = t => /[가-힣]/.test(t || '');
           const todo = [...data.videos, ...(data.said || []), ...(data.talk || [])].filter(x => korean(x.text) && x.en === undefined).slice(0, 120);
           for (const c of data.talk || []) if (c.topic === 'none' && /접촉성|피부염|뒤집|따가|따끔|화끈/.test(c.text)) c.topic = 'irritation';
-          if (todo.length) {
+          const talkKo = data.videos.filter(v => korean(v.script) && v.scriptEn === undefined).slice(0, 8);
+          if (todo.length || talkKo.length) {
             const model = await pipeline('translation', 'Xenova/opus-mt-ko-en', { dtype: 'q8' });
             const done = new Map();
             for (const x of todo) {
@@ -169,20 +217,33 @@ jobs:
               x.en = done.get(x.text);
               console.log(x.text.slice(0, 50).replace(/\n/g, ' '), ' => ', x.en.slice(0, 90));
             }
+            // Korean scripts, in short pieces.
+            for (const v of talkKo) {
+              const out = [];
+              for (const l of (v.script.match(/.{1,110}(\s|$)/g) || []).slice(0, 16)) {
+                const en = String((await model(l.trim(), { max_new_tokens: 90 }))[0]?.translation_text || '').trim(), w = en.toLowerCase().split(/\s+/);
+                if (en && !korean(en) && new Set(w).size / w.length > 0.5) out.push(en);
+              }
+              v.scriptEn = out.join(' ').slice(0, 2500);
+              console.log('Script', v.who, v.scriptEn.slice(0, 90));
+            }
           }
           fs.writeFileSync(FILE, JSON.stringify(data, null, 1) + '\n');
           SCRIPT
           node translate.mjs
-      - name: Sort comments with a Hugging Face model
+      - name: Read videos and comments with a Hugging Face model
         continue-on-error: true
         run: |
-          grep -q '"topic": "new"' videos.json || { echo "No new comments to sort."; exit 0; }
           mkdir -p /tmp/hf && cd /tmp/hf && npm init -y >/dev/null && npm install --no-audit --no-fund @huggingface/transformers@3.7.5
           cat > sort.mjs <<'SCRIPT'
           import fs from 'node:fs';
           import { pipeline, env } from '@huggingface/transformers';
 
-          // CHANGE THESE: the topics to look for. The model needs no training, so you can edit the words.
+          // The model is MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7, in the version that runs in JavaScript. It reads English and Korean.
+          const MODEL = 'Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7';
+          // CHANGE THESE: what the model looks for. It needs no training, so you can edit the words.
+          const KIND = { advice: 'gives skincare tips', review: 'reviews a skincare product', routine: 'shows a skincare routine', ad: 'is a paid advertisement', other: 'has nothing to do with skincare' };
+          const ABOUT = { acne: 'acne or pimples', dark: 'dark spots', dry: 'dry skin', oily: 'oily skin', red: 'redness', sensitive: 'sensitive skin', lines: 'wrinkles', dull: 'glowing skin', pores: 'pores', texture: 'rough skin texture', eyes: 'dark circles', sun: 'sunscreen' };
           const TOPICS = {
             works: 'helped my skin',
             breakout: 'caused pimples or breakouts',
@@ -193,21 +254,71 @@ jobs:
             price: 'is too expensive or hard to find',
             other: 'is not about a skincare product',
           };
-          const SURE = 0.75;   // how sure the model must be, from 0 to 1
+          const SURE = 0.75, VERY = 0.95;   // how sure the model must be, from 0 to 1
+          const PER_RUN = 16;               // videos to read in one run
 
-          env.cacheDir = '/tmp/hf/models';
           const FILE = process.env.GITHUB_WORKSPACE + '/videos.json';
           const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-          const read = await pipeline('zero-shot-classification', 'Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7', { dtype: 'q8' });
-          for (const c of data.talk.filter(c => c.topic === 'new')) {
-            const r = await read(c.text, Object.values(TOPICS), { hypothesis_template: 'This product {}.', multi_label: true });
-            c.topic = r.scores[0] >= SURE ? Object.keys(TOPICS).find(k => TOPICS[k] === r.labels[0]) : 'unsure';
-            console.log(c.topic.padEnd(11), r.scores[0].toFixed(2), c.text.slice(0, 80));
+          const comments = (data.talk || []).filter(c => c.topic === 'new'), videos = data.videos.filter(v => v.kind === undefined || v.check).slice(0, PER_RUN);
+          if (!comments.length && !videos.length) { console.log('Nothing new to read.'); process.exit(0); }
+          env.cacheDir = '/tmp/hf/models';
+          const read = await pipeline('zero-shot-classification', MODEL, { dtype: 'q8' });
+          const ask = async (text, labels, template) => { const r = await read(text, Object.values(labels), { hypothesis_template: template, multi_label: true }); return r.labels.map((l, i) => [Object.keys(labels).find(k => labels[k] === l), r.scores[i]]); };
+
+          const out = new Set();
+          for (const v of videos) try {
+            // The caption, then what is said in the video.
+            const words = [(v.en || v.text).replace(/#\S+/g, ' '), v.scriptEn || v.script || ''].join('. ').replace(/\s+/g, ' ').slice(0, 1100) + ' ' + (v.text.match(/#[^\s#]+/g) || []).slice(0, 8).join(' ');
+            if (v.check) {
+              const [[, sure]] = await ask(words, { korean: 'Korean skincare or Korean beauty products' }, 'This video is about {}.');
+              delete v.check;
+              if (sure < SURE) { out.add(v.id); console.log('Not Korean skincare', sure.toFixed(2), v.who); continue; }
+            }
+            const kinds = await ask(words, KIND, 'This video {}.'), sure = Object.fromEntries(kinds);
+            if (v.group !== 'creator' && (sure.ad >= VERY && kinds[0][0] === 'ad' || sure.other >= VERY && kinds[0][0] === 'other')) { out.add(v.id); console.log('Left out as', kinds[0][0], kinds[0][1].toFixed(2), v.who); continue; }
+            const best = kinds.find(([k]) => !['ad', 'other'].includes(k));
+            v.kind = best[1] >= SURE ? best[0] : '';
+            v.about = (await ask(words, ABOUT, 'This video is about {}.')).filter(([, n]) => n >= 0.85).slice(0, 3).map(([k]) => k);
+            console.log((v.kind || 'unsure').padEnd(8), v.about.join(', ').padEnd(28), v.who);
+          } catch (e) { console.log('Could not read', v.who, e.message); }
+          data.videos = data.videos.filter(v => !out.has(v.id));
+
+          for (const c of comments) {
+            const [[topic, sure]] = await ask(c.text, TOPICS, 'This product {}.');
+            c.topic = sure >= SURE ? topic : 'unsure';
+            console.log(c.topic.padEnd(11), sure.toFixed(2), c.text.slice(0, 80));
           }
-          data.talk = data.talk.filter(c => c.topic !== 'other');
+          data.talk = (data.talk || []).filter(c => c.topic !== 'other');
           fs.writeFileSync(FILE, JSON.stringify(data, null, 1) + '\n');
           SCRIPT
           node sort.mjs
+      - name: Make product cards from the scripts
+        continue-on-error: true
+        run: |
+          cat > /tmp/cards.mjs <<'SCRIPT'
+          import fs from 'node:fs';
+          // Your AI helper on Cloudflare reads each script once and sends back the products in it. It uses your free daily amount.
+          const PER_RUN = 10;    // videos to read in one run
+          const FILE = 'videos.json', say = t => { console.log(t); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '- ' + t + '\n'); };
+          const url = JSON.parse(fs.readFileSync('ai.json', 'utf8')).url, data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
+          const todo = data.videos.filter(v => v.cards === undefined && ((v.scriptEn || v.script || '').length > 80 || (v.en || v.text || '').length > 140)).slice(0, PER_RUN);
+          let made = 0, read = 0;
+          for (const v of todo) {
+            let r, j = {};
+            try {
+              r = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(60000), headers: { 'content-type': 'application/json', origin: 'https://' + (process.env.GITHUB_REPOSITORY_OWNER || '') + '.github.io' }, body: JSON.stringify({ task: 'card', video: { who: v.who, text: v.en ? v.en + ' ' + v.text : v.text, script: v.scriptEn || v.script || '' } }) });
+              j = await r.json();
+            } catch (e) { say('Cards stopped: ' + e.message); break; }
+            if (r.status === 400) { say('Cards need the new skin-ai-worker.js. Paste it in Cloudflare, then run this again.'); break; }
+            if (r.status === 429) { say('The free AI is used up for today. The next run goes on.'); break; }
+            if (!Array.isArray(j.items)) { console.log('Could not read', v.who); continue; }
+            v.cards = j.items; read++; made += j.items.length;
+            console.log(v.who.padEnd(26), j.items.map(i => i.product).join(', ') || 'no product named');
+          }
+          say(`Product cards: read ${read} videos and found ${made} products.`);
+          fs.writeFileSync(FILE, JSON.stringify(data, null, 1) + '\n');
+          SCRIPT
+          node /tmp/cards.mjs
       - name: Save the new list
         run: |
           git config user.name "tiktok-robot"
@@ -215,5 +326,5 @@ jobs:
           git add -A videos.json 2>/dev/null || true
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Update TikToks"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          echo "::error::Could not save. Run the workflow again." && exit 1
