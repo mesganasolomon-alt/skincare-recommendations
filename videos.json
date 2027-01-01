@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:36:29.550Z",
+ "updated": "2027-01-01T03:50:40.006Z",
  "videos": [
   {
    "id": "7722532362172501249",
@@ -26,6 +26,22 @@
    "date": "2026-12-27T09:53:12.000Z",
    "tag": "skincare",
    "kind": "advice",
+   "about": [],
+   "cards": []
+  },
+  {
+   "id": "7718185304666000646",
+   "url": "https://www.tiktok.com/@tapioshka/video/7718185304666000646",
+   "who": "@tapioshka",
+   "text": "Dark Spot Correcting Glow Serum \nWB: WW1271162\nOzon: 2423479680. @axisy_cis #axisy #уходоваякорейскаякосметика #ниацинамид #уходзакожейлица #бьютиблог ",
+   "plays": 1305222,
+   "likes": 48192,
+   "comments": 827,
+   "date": "2026-12-11T23:01:01.000Z",
+   "tag": "kbeauty",
+   "group": "kbeauty",
+   "script": "",
+   "kind": "review",
    "about": [],
    "cards": []
   },
@@ -304,6 +320,21 @@
    "about": []
   },
   {
+   "id": "7723647040470682887",
+   "url": "https://www.tiktok.com/@koreababe1/video/7723647040470682887",
+   "who": "@koreababe1",
+   "text": "Learned the hard way 😢 #kskincare #koreanskincare #kbeauty #pinkskincare #wonyoungism ",
+   "plays": 43204,
+   "likes": 4686,
+   "comments": 44,
+   "date": "2026-12-26T16:15:29.000Z",
+   "tag": "kbeauty",
+   "group": "kbeauty",
+   "script": "",
+   "kind": "routine",
+   "about": []
+  },
+  {
    "id": "7401511340105420074",
    "url": "https://www.tiktok.com/@drjennyliu/video/7401511340105420074",
    "who": "@drjennyliu",
@@ -391,21 +422,6 @@
    "about": []
   },
   {
-   "id": "7724331454452288776",
-   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7724331454452288776",
-   "who": "@sunnyfromsunnybread",
-   "text": "I do give you guys affordable recommendations but for certain ingredients this is the reality 🙏 \n\nKnow what your skin needs and buy accordingly and f&₩k it’s not an AD !!!! \n\nHope this explains why I use certain products that is more expensive than others! ",
-   "plays": 18500,
-   "likes": 1031,
-   "comments": 30,
-   "date": "2026-12-28T12:31:19.000Z",
-   "tag": "",
-   "group": "creator",
-   "kind": "routine",
-   "about": [],
-   "cards": []
-  },
-  {
    "id": "7339200599084338474",
    "url": "https://www.tiktok.com/@dermatologysurgeon/video/7339200599084338474",
    "who": "@dermatologysurgeon",
@@ -465,6 +481,21 @@
    ]
   },
   {
+   "id": "7724331454452288776",
+   "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7724331454452288776",
+   "who": "@sunnyfromsunnybread",
+   "text": "I do give you guys affordable recommendations but for certain ingredients this is the reality 🙏 \n\nKnow what your skin needs and buy accordingly and f&₩k it’s not an AD !!!! \n\nHope this explains why I use certain products that is more expensive than others! ",
+   "plays": 18500,
+   "likes": 1031,
+   "comments": 30,
+   "date": "2026-12-28T12:31:19.000Z",
+   "tag": "",
+   "group": "creator",
+   "kind": "routine",
+   "about": [],
+   "cards": []
+  },
+  {
    "id": "7585497117276327175",
    "url": "https://www.tiktok.com/@sunnyfromsunnybread/video/7585497117276327175",
    "who": "@sunnyfromsunnybread",
@@ -477,6 +508,22 @@
    "group": "creator",
    "en": "I will tag the products so you guys can read their ingredients! But buy whatever that fits your budget. US centella toner and sunscreen. Really, yeah. US 345 cream.",
    "kind": "review",
+   "about": [],
+   "cards": []
+  },
+  {
+   "id": "7719176299574463764",
+   "url": "https://www.tiktok.com/@mi_seorin/video/7719176299574463764",
+   "who": "@mi_seorin",
+   "text": "Exposing Korean beauty that is unnecessary, part 3! \\ud83d\\udcb8\nAnything, you recently wasted money on? \\ud83d\\ude47\\ud83c\\udffb‍♀️\n\n#k#koreanskincarek#kbeautys#skincares#skincaretrapf#fakeskincare",
+   "plays": 63110,
+   "likes": 4839,
+   "comments": 21,
+   "date": "2026-12-14T15:06:31.000Z",
+   "tag": "kbeauty",
+   "group": "kbeauty",
+   "script": "",
+   "kind": "",
    "about": [],
    "cards": []
   },
@@ -663,6 +710,11 @@
      "feeling": "disliked",
      "cast": "cast"
     }
+   ],
+   "kind": "",
+   "about": [
+    "sensitive",
+    "sun"
    ]
   },
   {
@@ -675,7 +727,9 @@
    "comments": 1797,
    "date": "2021-03-18T23:01:23.000Z",
    "tag": "",
-   "group": "creator"
+   "group": "creator",
+   "kind": "advice",
+   "about": []
   },
   {
    "id": "7538498844691139854",
@@ -735,6 +789,10 @@
      "feeling": "liked",
      "cast": ""
     }
+   ],
+   "kind": "advice",
+   "about": [
+    "sun"
    ]
   }
  ],
@@ -862,5 +920,5 @@
   "dermatologysurgeon",
   "drjuliansass"
  ],
- "turn": 1
+ "turn": 2
 }
